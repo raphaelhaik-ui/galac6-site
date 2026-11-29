@@ -53,7 +53,8 @@ def main(lang):
         if k not in d:
             pb.append('clé manquante : ' + k)
     for k in d:
-        if k not in src:
+        # Les clés ld.app.* (données structurées des pages tarifs) ne sont pas dans _source.json
+        if k not in src and not k.startswith('ld.app.'):
             pb.append('clé en trop : ' + k)
     for k, v in d.items():
         if k not in src:

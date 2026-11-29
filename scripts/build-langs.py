@@ -590,6 +590,29 @@ def page_ld(soup, group, lang, url, home_name, crumb_name):
     return {'@context': 'https://schema.org', '@graph': graph}
 
 
+def app_ld(lang, need, url):
+    """Application et offres des pages de tarifs traduites (29/11/2026) : même identifiant et mêmes prix que tarifs.html,
+    textes dans les clés ld.app.* des dictionnaires."""
+    def offer(name, desc, price, unit=None, code=None):
+        o = {'@type': 'Offer', 'name': need('ld.app.' + name), 'description': need('ld.app.' + desc),
+             'price': price, 'priceCurrency': 'EUR', 'url': url}
+        if unit:
+            o['priceSpecification'] = {'@type': 'UnitPriceSpecification', 'price': price, 'priceCurrency': 'EUR',
+                                       'unitText': need('ld.app.unit.' + unit),
+                                       'referenceQuantity': {'@type': 'QuantitativeValue', 'value': 1, 'unitCode': code}}
+        return o
+    return {'@type': 'SoftwareApplication', '@id': SITE + '/#app', 'name': 'Galac6', 'url': SITE + '/',
+            'applicationCategory': 'EducationalApplication', 'operatingSystem': need('ld.app.os'), 'inLanguage': 'fr',
+            'description': ORG_DESC.get(lang, ORG_DESC['en']),
+            'offers': [offer('free.name', 'free.desc', '0'),
+                       offer('eleve.year', 'eleve.desc', '69', 'year', 'ANN'),
+                       offer('eleve.month', 'eleve.desc', '7.99', 'month', 'MON'),
+                       offer('fam.year', 'fam.desc', '99', 'year', 'ANN'),
+                       offer('fam.month', 'fam.desc', '11.99', 'month', 'MON'),
+                       offer('pack.name', 'pack.desc', '19')],
+            'publisher': {'@id': SITE + '/#organization'}}
+
+
 def ld_script(ld):
     return ('<script type="application/ld+json" id="g6-ld">\n%s\n  </script>'
             % json.dumps(ld, ensure_ascii=False, indent=2))
@@ -949,6 +972,8 @@ def build_page(group, lang, D, countries, errors):
             el['aria-label'] = need(RAW_FR[norm(el['aria-label'])])
     for el in soup.select('.en-only'):
         el['class'] = [c for c in el['class'] if c != 'en-only']
+        if not el['class']:  # pas d'attribut class vide
+            del el['class']
         if el.get('style', '').replace(' ', '').startswith('display:none'):
             del el['style']
     for el in soup.select('.fr-only'):
@@ -1016,6 +1041,8 @@ def build_page(group, lang, D, countries, errors):
     if group == 'vote':  # page de vote : fil d'Ariane au nom du titre principal (audit SEO du 03/11/2026)
         crumb = norm(soup.h1.get_text()) if soup.h1 else 'Galac6'
     ld = page_ld(soup, group, lang, url, need('gen.home'), crumb)
+    if ld and group == 'tarifs':
+        ld['@graph'].append(app_ld(lang, need, url))
     if ld:
         tag = BeautifulSoup(ld_script(ld), 'html.parser').script
         canon_last = head.find_all('link', attrs={'rel': 'alternate'})

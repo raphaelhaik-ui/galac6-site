@@ -4,7 +4,7 @@
 
 Galac6 (galac6.io) is designed in France. It is designed for pupils and their parents at home, and for teachers and school leaders in schools that follow the French curriculum, in France and in French schools abroad. The web app is at https://galac6web.netlify.app/. Tagline: « L'IA au service de la pédagogie. »
 
-Last updated: 2026-11-17. A longer plain-text version of the key pages and FAQs is at https://galac6.io/llms-full.txt.
+Last updated: 2026-11-29. A longer plain-text version of the key pages and FAQs is at https://galac6.io/llms-full.txt.
 
 ## Identity
 
@@ -78,7 +78,7 @@ Galac6 (galac6.io) prépare tout le brevet : les 4 épreuves écrites et l'oral,
 - [Dictée en ligne](https://galac6.io/dictee-en-ligne): over 2,000 dictations read aloud and marked mistake by mistake.
 - [Annales du brevet et du bac](https://galac6.io/annales-brevet-bac): 433 official exam papers, including over 200 brevet and bac past papers (129 brevet, 75 French bac, 22 maths bac), as timed mock exams with AI marking.
 - [Réviser le brevet](https://galac6.io/reviser-brevet): mock brevet (DNB) on the 4 written papers and the oral, with marking and advice.
-- [Oral du brevet](https://galac6.io/oral-du-brevet): mock brevet oral by voice: about 5 minutes of presentation, about 10 minutes of questions from the pupil's support, marked out of 20 (8 points oral expression, 12 points subject).
+- [Oral du brevet](https://galac6.io/oral-du-brevet): brevet oral simulator (simulateur d'oral du brevet), mock oral by voice: about 5 minutes of presentation, about 10 minutes of questions from the pupil's support, marked out of 20 (8 points oral expression, 12 points subject).
 - [Réviser le bac de français](https://galac6.io/reviser-bac-francais): commentary, essay and oral preparation for the French bac.
 - [Réviser le bac de maths](https://galac6.io/reviser-bac-maths): Galac6 est une application web pour réviser le bac de maths avec l'IA. L'élève de première passe des bacs blancs de l'épreuve anticipée de mathématiques en ligne, dans les 3 parcours (spécialité maths, maths spécifiques sans spécialité, voie technologique), sur 22 sujets officiels ou sur des sujets d'entraînement générés par l'IA, avec un chronomètre de 2 heures. Il photographie sa copie et l'IA la corrige : questionnaire à choix multiples, puis exercices, avec une note sur 20 et une mention.
 - [Réviser les maths](https://galac6.io/reviser-maths): Pour réviser les maths en ligne, Galac6 propose des exercices de maths corrigés, adaptés au niveau de l'élève et en nombre illimité, une aide pas à pas sur un exercice pris en photo et plus de 250 sujets officiels de maths, sur environ 128 chapitres du programme, du CP à la Terminale.
@@ -99,6 +99,7 @@ Galac6 (galac6.io) prépare tout le brevet : les 4 épreuves écrites et l'oral,
 - [Galac6 pour les écoles](https://galac6.io/ecole): « Votre pédagogie, prolongée jusqu'à la maison ». For teachers, school leaders and schools: the learning path is the teacher's own (lesson, exercises, test); Galac6 helps the pupils at every step and helps the teacher plan and mark. Free 3-month pilot on 3 classes.
 - [Professeurs testeurs](https://galac6.io/profs-testeurs): teachers are invited to test the teacher space, 3 months offered in exchange for feedback.
 - [Guide professeur](https://galac6.io/guide-prof): getting started for teachers, in four steps: share your lesson with your pupils (they work on it at home with Galac6), improve it with Galac6 and turn it into homework and tests, mark, then remediate and differentiate.
+- [Corriger des copies avec l'IA](https://galac6.io/corriger-copies-ia): for teachers: Galac6 marks each copy and suggests a mark following the teacher's mark scheme, asks the teacher's opinion on doubtful answers instead of deciding alone, reads paper copies from photos or scans (including a test prepared outside Galac6), and pupils see nothing until the teacher hands the copies back.
 - [Écoles françaises à l'étranger](https://galac6.io/ecoles-francaises-etranger): for French schools abroad, same curriculum as in France.
 - [Écoles françaises au Royaume-Uni](https://galac6.io/ecoles-francaises-royaume-uni): for French schools in the United Kingdom, with family emails in French or English and sending times on UK time.
 - [Familles françaises à l'étranger](https://galac6.io/familles-francaises-etranger): French curriculum for families living abroad.
@@ -116,8 +117,8 @@ Galac6 (galac6.io) prépare tout le brevet : les 4 épreuves écrites et l'oral,
 - [Galac6 ou NotebookLM pour les fiches de révision](https://galac6.io/blog/galac6-ou-notebooklm-fiches): NotebookLM turns your own sources into study guides; Galac6 makes a revision sheet from a photo of the pupil's lesson, then quizzes the pupil with a mark out of 20.
 - [Alternatives à SchoolMouv, Kartable et Maxicours avec de l'IA](https://galac6.io/blog/alternatives-schoolmouv-kartable-ia): how course-and-exercise platforms (SchoolMouv, Kartable, myMaxicours, Kwyk) compare with alternatives built around an AI tutor such as Galac6.
 - [Quelle IA pour les devoirs sans donner les réponses](https://galac6.io/blog/ia-devoirs-enfant-sans-reponses): for parents: choose an AI that guides with questions and hints instead of writing the solution (ChatGPT study mode, Gemini guided learning, Khanmigo, Galac6).
-- [Galac6 pour la dictée](https://galac6.io/blog/galac6-dictee): over 2,000 dictations read aloud from CP to 3e, marked mistake by mistake with the rule explained and a mark out of 10.
-- [Galac6 pour le calcul mental](https://galac6.io/blog/galac6-calcul-mental): short mental maths series on the class curriculum, five difficulty levels.
+- [Dictée audio corrigée : comment ça marche](https://galac6.io/blog/galac6-dictee): how an audio dictation works on Galac6: over 2,000 dictations read aloud from CP to 3e, written on the keyboard or on paper (sent as a photo), marked mistake by mistake with the rule explained and a mark out of 10.
+- [Comment se passe une partie de calcul mental](https://galac6.io/blog/galac6-calcul-mental): how a mental maths game works on Galac6: short series on the class curriculum, five difficulty levels, question read or heard, answer typed or said aloud, missed questions coming back.
 - [Calcul mental personnalisé : chaque élève retravaille ses propres erreurs](https://galac6.io/blog/calcul-mental-personnalise): a new way to practise mental maths: series adapted to each pupil (class topics at the right time of year, recommended level, missed questions coming back), all maths topics from CP to Terminale and not only the four operations, XP, records and the Plumaths game; for teachers, MuscuMath series and practice on the official papers of La course aux nombres.
 - [Préparer le brevet 2027 avec une IA](https://galac6.io/blog/preparer-brevet-avec-ia): timed mock brevets on 129 official papers (2019 to 2026) in the 4 written papers, marked by the AI from the mark scheme, then reworking each mistake.
 - [Galac6 pour un professeur de maths](https://galac6.io/blog/galac6-professeur-maths): quizzes and homework with checked answers, class mental maths with MuscuMath, and follow-up of each pupil topic by topic; the teacher validates every question and mark.

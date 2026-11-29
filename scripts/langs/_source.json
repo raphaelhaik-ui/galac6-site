@@ -1010,7 +1010,7 @@
  },
  "ecole.gains.prep.l4": {
   "fr": "<span><strong>Plus de 400 sujets officiels</strong> au total : brevet, bac de français, bac de maths, Concours général</span>",
-  "en": "<span><strong>Over 400 official exam papers</strong> in total: brevet, French and maths baccalauréat, Concours général</span>",
+  "en": "<span><strong>Over 400 official past exam papers</strong> in total: brevet, French and maths baccalauréat, Concours général</span>",
   "pages": [
    "ecole"
   ]
@@ -1317,8 +1317,8 @@
   ]
  },
  "ecole.side.pilot.desc": {
-  "fr": "3 mois gratuits sur 3 classes, sans engagement.",
-  "en": "3 free months on 3 classes, with no commitment.",
+  "fr": "Pilote gratuit de 3 mois sur 3 classes, sans engagement.",
+  "en": "Free 3-month pilot on 3 classes, with no commitment.",
   "pages": [
    "ecole"
   ]
@@ -1954,8 +1954,8 @@
   ]
  },
  "fam.hero.subtitle2": {
-  "fr": "Galac6 part de ce que sait votre enfant, notion par notion, pour lui proposer un parcours à son niveau. L'IA ne fait pas ses devoirs à sa place : elle le guide par des questions, de la leçon au contrôle. Et vous suivez où il en est.",
-  "en": "Galac6 starts from what your child knows, topic by topic, to offer a path at their level. The AI does not do their homework for them: it guides them with questions, from the lesson to the test. And you see where they stand.",
+  "fr": "Galac6 (galac6.io) part de ce que sait votre enfant, notion par notion, pour lui proposer un parcours à son niveau. L'IA ne fait pas ses devoirs à sa place : elle le guide par des questions, de la leçon au contrôle. Et vous suivez où il en est.",
+  "en": "Galac6 (galac6.io) starts from what your child knows, topic by topic, to offer a path at their level. The AI does not do their homework for them: it guides them with questions, from the lesson to the test. And you see where they stand.",
   "pages": [
    "familles"
   ]
@@ -4966,8 +4966,8 @@
   ]
  },
  "method.s7.l3": {
-  "fr": "<a href=\"/annales-brevet-bac\">Les annales du brevet et du bac</a> : 433 sujets officiels, dont 129 sujets de brevet et 75 de bac de français. Un sujet d'entraînement créé par l'IA est toujours présenté comme tel.",
-  "en": "<a href=\"/annales-brevet-bac\">Past brevet and bac papers</a>: 433 official papers, including 129 brevet papers and 75 French bac papers. A practice paper created by the AI is always presented as such.",
+  "fr": "<a href=\"/annales-brevet-bac\">Les annales du brevet et du bac</a> : plus de 400 sujets officiels (433 à ce jour), dont 129 sujets de brevet et 75 de bac de français. Un sujet d'entraînement créé par l'IA est toujours présenté comme tel.",
+  "en": "<a href=\"/annales-brevet-bac\">Past brevet and bac papers</a>: over 400 official papers (433 to date), including 129 brevet papers and 75 French bac papers. A practice paper created by the AI is always presented as such.",
   "pages": [
    "methode"
   ]
@@ -5923,8 +5923,8 @@
   ]
  },
  "sch.hero.sub4": {
-  "fr": "Votre cours, vos exercices, vos contrôles : le parcours pédagogique est le vôtre. Galac6 aide vos élèves à chaque étape, et vous aide aussi.",
-  "en": "Your lessons, your exercises, your tests: the learning path is yours. Galac6 helps your pupils at every step, and helps you too.",
+  "fr": "Votre cours, vos exercices, vos contrôles : le parcours pédagogique est le vôtre. Galac6 (galac6.io) aide vos élèves à chaque étape, et vous aide aussi.",
+  "en": "Your lessons, your exercises, your tests: the learning path is yours. Galac6 (galac6.io) helps your pupils at every step, and helps you too.",
   "pages": [
    "ecole"
   ]
@@ -6136,7 +6136,8 @@
   "fr": "Écoles françaises au Royaume-Uni",
   "en": "French schools in the United Kingdom",
   "pages": [
-   "ecole"
+   "ecole",
+   "familles"
   ]
  },
  "sch.side.pilot.desc": {
@@ -7015,8 +7016,8 @@
   ]
  },
  "tarifs.sub": {
-  "fr": "Une formule Découverte pour essayer toutes les fonctionnalités en quantité limitée, un abonnement illimité pour un enfant ou pour toute la famille. Pour les écoles, un devis selon le nombre d'élèves.",
-  "en": "A Discovery plan to try every feature in limited amounts, and an unlimited subscription for one child or for the whole family. For schools, a quote based on the number of pupils.",
+  "fr": "Galac6 (galac6.io) propose une formule Découverte pour essayer toutes les fonctionnalités en quantité limitée, et un abonnement illimité pour un enfant ou pour toute la famille. Pour les écoles, un devis selon le nombre d'élèves.",
+  "en": "Galac6 (galac6.io) offers a Discovery plan to try every feature in limited amounts, and an unlimited subscription for one child or for the whole family. For schools, a quote based on the number of pupils.",
   "pages": [
    "tarifs"
   ]

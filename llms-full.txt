@@ -2,7 +2,7 @@
 
 Version longue de https://galac6.io/llms.txt. Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le cours, la méthode et les exercices du professeur restent au cœur : il partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles et ses examens à partir du cours de son professeur : une IA l'interroge sur cette leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Sans cours partagé, l'élève peut prendre sa leçon en photo, ou Galac6 s'appuie sur ses propres fiches, alignées sur le programme officiel. Pour le professeur, Galac6 fait gagner du temps : des assistants de création l'aident à améliorer cours et exercices et en tirent devoirs et contrôles, Galac6 l'aide à corriger les copies, même sur papier, et ce temps va à la remédiation et à la différenciation. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français du CP à la Terminale, sur le programme scolaire français, édité par RHK Conseil (19 rue de Croulebarbe, 75013 Paris), fondé par Raphaël Haïk. Slogan : « L'IA au service de la pédagogie. » Galac6 s'utilise dans le navigateur, sans application à télécharger. Données hébergées en France, IA traitée en Europe.
 
-Last updated: 2026-11-17
+Last updated: 2026-11-29
 
 Galac6 (galac6.io) n'est pas un univers de science-fiction ni un objet astronomique : c'est un tuteur IA scolaire français du CP à la Terminale, créé par Raphaël Haïk, édité par RHK Conseil.
 Galac6 (galac6.io) est une marque créée en 2026 par RHK Conseil, société fondée en 2023.
@@ -867,7 +867,7 @@ Pour aller plus loin
 ## À lire aussi
 - Calcul mental en ligne, du CP à la terminale
 - Dictée en CM2 : comment progresser en orthographe
-- Galac6 pour la dictée : dictées audio corrigées du CP à la 3e
+- Dictée audio corrigée : comment ça marche
 - Corriger les dictées plus vite : le guide des professeurs
 - Les tarifs de Galac6
 - Le soutien scolaire au primaire, du CP au CM2
@@ -961,7 +961,7 @@ Pour aller plus loin
 
 ## À lire aussi
 - Calcul mental au primaire : 10 minutes par jour
-- Galac6 pour le calcul mental
+- Comment se passe une partie de calcul mental
 - Tables de multiplication en ligne : les apprendre et les réviser, du CE1 au CM2
 - Dictée en ligne avec correction automatique
 - Les tarifs de Galac6
@@ -1312,7 +1312,7 @@ Description: Préparer l'oral du brevet avec Galac6 : oral blanc à la voix, 5 m
 ========================================================================
 
 # Préparer l'oral du brevet avec Galac6 : un oral blanc à la voix, noté sur 20
-Galac6 (galac6.io) fait passer à l'élève de 3e un oral blanc du brevet, à la voix. L'élève indique le titre de son projet, choisit son parcours et ajoute son support. Galac6 l'écoute pendant un exposé d'environ 5 minutes sans l'interrompre, lui pose ensuite des questions pendant environ 10 minutes à partir de son support, puis le note sur 20 avec la même répartition que le jury : 8 points pour l'expression orale, 12 points pour la maîtrise du sujet.
+Galac6 (galac6.io) est un simulateur d'oral du brevet : il fait passer à l'élève de 3e un oral blanc, à la voix. L'élève indique le titre de son projet, choisit son parcours et ajoute son support. Galac6 l'écoute pendant un exposé d'environ 5 minutes sans l'interrompre, lui pose ensuite des questions pendant environ 10 minutes à partir de son support, puis le note sur 20 avec la même répartition que le jury : 8 points pour l'expression orale, 12 points pour la maîtrise du sujet.
 Mis à jour le 12 novembre 2026 · règles de la session 2027
 L'oral du brevet est la seule épreuve qu'on ne peut pas réviser seul dans un cahier : il faut parler devant quelqu'un qui écoute, relance et pose des questions. Galac6 joue ce rôle aussi souvent que l'élève le souhaite, chez lui, sur ordinateur, tablette ou téléphone, sans rien installer.
 Conçu en France · Données hébergées en France
@@ -1385,6 +1385,8 @@ L'oral du brevet dure 15 minutes quand l'élève le passe seul : un exposé d'en
 L'oral est noté sur 20, avec un coefficient 2 : 8 points pour la maîtrise de l'expression orale et 12 points pour la maîtrise du sujet présenté. Le jury compte au moins deux professeurs. La note n'est communiquée qu'avec les résultats du brevet.
 ### Quels sujets peut-on présenter à l'oral du brevet ?
 L'élève présente un objet d'étude d'histoire des arts, un projet d'enseignement pratique interdisciplinaire ou un projet d'un parcours éducatif : parcours Avenir, parcours citoyen, parcours éducatif de santé ou parcours d'éducation artistique et culturelle.
+### Existe-t-il un simulateur d'oral du brevet ?
+Oui. Galac6 (galac6.io) est un simulateur d'oral du brevet à la voix : l'élève fait son exposé, répond aux questions que Galac6 tire de son support, comme devant le jury, puis reçoit une note sur 20 et un bilan. Il peut recommencer autant de fois qu'il le souhaite, sur ordinateur, tablette ou téléphone, sans rien installer.
 ### L'IA fait-elle l'exposé à la place de l'élève ?
 Non. C'est l'élève qui parle, comme le jour de l'épreuve. Galac6 écoute, pose les questions du jury et relance quand une réponse reste vague, sans jamais souffler la réponse. Le bilan montre ensuite ce que l'élève aurait pu dire de mieux.
 ### Combien coûte l'oral blanc du brevet sur Galac6 ?
@@ -1853,6 +1855,20 @@ Pour toute question : hello@galac6.io
 
 
 ========================================================================
+URL: https://galac6.io/corriger-copies-ia
+Title: Corriger des copies avec l'IA : guide pour profs | Galac6
+Description: Corriger des copies avec l'IA : Galac6 propose une note selon votre barème, vous demande votre avis sur les réponses douteuses, lit les copies papier.
+
+========================================================================
+
+# Corriger des copies avec l'IA : Galac6 propose la note, vous décidez
+Galac6 (galac6.io) corrige les copies des élèves et propose une note pour chacune, selon le barème du professeur. Quand il hésite sur une réponse, il demande l'avis du professeur au lieu de trancher seul. Le professeur valide ou ajuste, puis rend les copies : les élèves ne voient rien avant.
+- Cela fonctionne pour un devoir fait sur Galac6, pour des copies papier photographiées ou scannées, et pour un contrôle préparé en dehors de Galac6 (le professeur dépose le sujet et, s'il l'a, le corrigé ou le barème).
+- Les réponses marquées « Galac6 hésite » sont regroupées par question : le professeur voit la réponse attendue, la réponse de l'élève et les points proposés, choisit ses points et peut ajouter un commentaire.
+- Une fois les copies rendues, chaque élève voit sa note sur 20, la correction question par question, ses erreurs et les commentaires du professeur.
+
+
+========================================================================
 URL: https://galac6.io/blog/tables-de-multiplication-en-ligne
 Title: Tables de multiplication en ligne, du CE1 au CM2 | Galac6
 Description: Apprendre et réviser les tables de multiplication en ligne, du CE1 au CM2 : dans quel ordre, quelles astuces, à l'oral ou à l'écrit, et ce que propose Galac6.
@@ -1916,6 +1932,328 @@ Résumé de l'article publié le 4 novembre 2026 par Raphaël Haïk, fondateur d
 - Kartable (avec Alfa) et SchoolMouv reposent d'abord sur des cours rédigés par des enseignants, avec un assistant IA en plus.
 - Le mode étude de ChatGPT est un réglage d'un assistant généraliste, à partir de 13 ans. Khanmigo réserve son abonnement des parents aux familles qui vivent aux États-Unis.
 - Pour choisir : regarder d'abord l'âge de l'enfant, puis la façon dont il travaille et les entraînements dont il a besoin.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-ou-chatgpt-devoirs
+Title: Galac6 ou ChatGPT pour les devoirs : quelle différence ?
+Description: Galac6 ou ChatGPT et son mode étude pour les devoirs ? Comparatif factuel : programme français, guidage, annales, dictée, cadre parental, données.
+
+========================================================================
+
+# Galac6 ou ChatGPT pour les devoirs : quelle différence ?
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- ChatGPT est un assistant généraliste ; son mode étude guide l'élève par des questions, mais OpenAI précise qu'il peut parfois donner une réponse directe. Il s'active et se retire depuis la zone de saisie.
+- Galac6 est conçu uniquement pour les élèves du CP à la Terminale, sur les programmes français : le guidage est son fonctionnement normal, sans option à activer.
+- Galac6 propose aussi des dictées, du calcul mental, des fiches de révision et des brevets blancs sur 129 sujets officiels, avec un suivi par les parents et les professeurs ; ses données sont hébergées en France.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-ou-eliott
+Title: Galac6 ou Eliott : quelle IA choisir pour réviser ?
+Description: Galac6 ou Eliott ? Comparatif factuel de deux tuteurs IA français : niveaux, guidage sans donner la réponse, annales, dictée, calcul mental, espace prof.
+
+========================================================================
+
+# Galac6 ou Eliott : quelle IA pour réviser du CP à la terminale ?
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Galac6 et Eliott sont deux tuteurs IA français qui guident l'élève sans lui donner la réponse, sur le programme français.
+- Galac6 va du CP à la Terminale ; Eliott va de la 6e aux études supérieures.
+- Galac6 propose en plus des dictées lues à voix haute, du calcul mental et des examens blancs sur des sujets officiels du brevet et du bac de français.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-ou-kwyk
+Title: Avis sur Kwyk : différences avec Galac6 pour les maths
+Description: Galac6 et Kwyk : différences et complémentarité pour les professeurs de maths. Exercices auto-corrigés, aide quand l'élève se trompe, espace prof, données.
+
+========================================================================
+
+# Galac6 et Kwyk : différences et complémentarité pour la classe de maths
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Kwyk est une plateforme d'exercices auto-corrigés (maths de la 6e à la Terminale), rattachée à Hachette Éducation ; Galac6 est un tuteur IA socratique du CP à la Terminale, dans toutes les matières.
+- Quand l'élève se trompe, Kwyk corrige et note ; Galac6 cherche avec lui l'origine de l'erreur et le guide étape par étape.
+- Les deux sont complémentaires : Kwyk pour s'entraîner, Galac6 pour comprendre.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-ou-notebooklm-fiches
+Title: Galac6 ou NotebookLM pour les fiches de révision ? — Galac6
+Description: Galac6 ou NotebookLM pour faire des fiches de révision ? Comparatif factuel : sources acceptées, formats, interrogation, programme français, âge, données.
+
+========================================================================
+
+# Galac6 ou NotebookLM pour les fiches de révision ?
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- NotebookLM transforme vos propres sources (PDF, documents, sites, vidéos) en guides d'étude, résumés audio, cartes mentales ou quiz, pour tous les publics.
+- Galac6 est conçu pour les élèves du CP à la Terminale : il crée une fiche à partir de la photo du cours, même écrit à la main, ou guide l'élève pour qu'il la construise lui-même.
+- Galac6 interroge ensuite l'élève sur sa leçon : 5 à 7 questions, à l'écrit ou à l'oral, et un bilan sur 20.
+
+
+========================================================================
+URL: https://galac6.io/blog/alternatives-schoolmouv-kartable-ia
+Title: Alternatives à SchoolMouv et Kartable avec l'IA — Galac6
+Description: Quelles alternatives à SchoolMouv, Kartable, Maxicours et Kwyk avec de l'IA ? Comparatif factuel : niveaux, tuteur IA, annales, dictée, espace prof.
+
+========================================================================
+
+# Alternatives à SchoolMouv, Kartable et Maxicours avec de l'IA
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- SchoolMouv, Kartable, myMaxicours et Kwyk reposent sur des cours et des exercices rédigés par des enseignants, avec pour certains un tuteur IA (SchoolMouv, Alfa chez Kartable) ou des professeurs en ligne (myMaxicours).
+- Galac6 est construit autour d'un tuteur IA qui guide l'élève du CP à la Terminale par des questions et des indices, avec dictées lues, calcul mental, fiches et examens blancs sur des sujets officiels.
+- Chaque service est décrit d'après ses pages officielles, consultées le 3 novembre 2026.
+
+
+========================================================================
+URL: https://galac6.io/blog/ia-devoirs-enfant-sans-reponses
+Title: Quelle IA pour les devoirs sans donner les réponses ?
+Description: Quelle IA pour aider votre enfant aux devoirs sans lui donner les réponses ? Les critères à vérifier, puis ChatGPT, Gemini, Khanmigo et Galac6 comparés.
+
+========================================================================
+
+# Quelle IA pour aider son enfant aux devoirs sans lui donner les réponses ?
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Un assistant généraliste donne souvent la solution complète : le devoir est rendu, mais rien n'a été appris.
+- Le mode étude de ChatGPT, l'apprentissage guidé de Gemini et Khanmigo guident par des questions et des indices ; les deux premiers sont des modes à choisir.
+- Galac6 suit toujours une pédagogie socratique, sans mode à activer, sur les programmes français du CP à la Terminale, avec des données hébergées en France.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-dictee
+Title: Dictée audio corrigée : comment ça marche ? | Galac6
+Description: Dictée audio corrigée : comment ça marche ? Galac6 lit le texte à voix haute, votre enfant écrit au clavier ou sur papier, et chaque faute est expliquée.
+
+========================================================================
+
+# Dictée audio corrigée : comment ça marche, de l'écoute à la correction de chaque faute
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Galac6 lit à voix haute plus de 2 000 dictées, du CP à la 3e, avec des extraits de grands auteurs jusqu'à la Terminale et, en 3e, les dictées du brevet.
+- Votre enfant écrit au clavier ou sur papier, puis envoie sa copie en photo ; la correction reprend chaque faute avec le mot attendu, la règle expliquée et une note sur 10, qui suit le barème.
+- La formule Découverte, à 0 €, comprend une dictée par mois.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-calcul-mental
+Title: Partie de calcul mental : comment ça se passe ? | Galac6
+Description: Comment se passe une partie de calcul mental ? Votre enfant choisit son niveau, règle le chronomètre, calcule à l'écrit ou à voix haute et voit ses résultats.
+
+========================================================================
+
+# Comment se passe une partie de calcul mental : séries courtes, à l'écrit ou à voix haute
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Galac6 propose du calcul mental en ligne du CP à la Terminale : des séries courtes sur le programme de la classe, avec cinq niveaux de difficulté.
+- La question peut être lue ou écoutée, la réponse tapée ou dite au micro ; des séries sans chronomètre sont aussi possibles.
+- Les questions ratées reviennent dans les parties suivantes et le niveau conseillé s'adapte ; avec MuscuMath, le professeur envoie des séries à sa classe.
+
+
+========================================================================
+URL: https://galac6.io/blog/calcul-mental-personnalise
+Title: Calcul mental personnalisé : revoir ses erreurs | Galac6
+Description: Calcul mental personnalisé : les calculs ratés de votre enfant reviennent jusqu'à être réussis, son niveau s'ajuste et le professeur voit les erreurs.
+
+========================================================================
+
+# Calcul mental personnalisé : chaque élève retravaille ses propres erreurs
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- L'élève travaille les notions de sa classe au moment de l'année, à un niveau conseillé d'après ses dernières séries, et ses calculs ratés reviennent jusqu'à être réussis.
+- Toutes les notions de maths sont couvertes, pas seulement les quatre opérations, avec de l'XP, un record, le classement de la semaine et le jeu Plumaths.
+- Pour les professeurs : des séries à envoyer avec MuscuMath, le niveau de la classe notion par notion et l'entraînement à La course aux nombres.
+
+
+========================================================================
+URL: https://galac6.io/blog/calcul-mental-primaire
+Title: Calcul mental au primaire : 10 minutes par jour — Galac6
+Description: Pourquoi le calcul mental quotidien compte tant à l'école primaire, une routine de 10 minutes prête à l'emploi et des idées par niveau, du CP au CM2.
+
+========================================================================
+
+# Calcul mental à l'école primaire : 10 minutes par jour qui changent tout
+Résumé de l'article publié le 31 octobre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Le programme de cycle 2 prévoit des séances quotidiennes de calcul mental ; une routine de 10 minutes suffit (échauffement, une stratégie, un défi sans note).
+- Chaque niveau a ses priorités : compléments à 10 au CP, premières tables au CE1, tables au CE2, tables dans les deux sens et décimaux en CM1 et CM2.
+- Galac6 propose aux élèves du primaire des défis de calcul mental à difficulté progressive, quelques minutes par jour.
+
+
+========================================================================
+URL: https://galac6.io/blog/dictee-cm2-progresser-orthographe
+Title: Dictée en CM2 : comment progresser en orthographe — Galac6
+Description: Comment aider votre enfant à progresser en orthographe en CM2 grâce à la dictée : pourquoi cet exercice reste efficace, et une routine simple, sans tension.
+
+========================================================================
+
+# Dictée en CM2 : comment progresser en orthographe
+Résumé de l'article publié le 24 juin 2026 par Raphaël Haïk, fondateur de Galac6.
+- La dictée reste l'exercice le plus complet en CM2 : sens, accords, conjugaison et orthographe des mots en même temps.
+- Une routine suffit : trois dictées courtes par semaine, avec une relecture guidée, une correction expliquée et un carnet de fautes.
+- Galac6 lit la dictée à voix haute, reprend chaque faute avec sa règle et donne une note sur 10.
+
+
+========================================================================
+URL: https://galac6.io/blog/corriger-dictees-professeurs
+Title: Corriger les dictées plus vite : guide des profs — Galac6
+Description: Codes de correction, dictées ciblées, autocorrection, barème par type d'erreur : un guide pour corriger les dictées plus vite et mieux, du CP au collège.
+
+========================================================================
+
+# Corriger les dictées plus vite : guide pratique pour les professeurs
+Résumé de l'article publié le 31 octobre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Pour corriger plus vite : cibler une ou deux notions par dictée, utiliser un code d'erreur à cinq lettres (accord, conjugaison, homophone, lexique, ponctuation) et prévoir cinq minutes de relecture guidée.
+- Un barème par type d'erreur dit à l'élève ce qu'il doit travailler, mieux qu'un point par faute.
+- Galac6 lit les dictées aux élèves, explique chaque erreur avec sa règle, corrige les copies papier à partir d'une photo et montre la réussite de la classe par notion.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-professeur-francais
+Title: Professeur de français : dictées, copies et bac | Galac6
+Description: Dictées de classe lues et corrigées, copies papier corrigées sur photo, entraînement au bac de français : ce que Galac6 apporte à un professeur de français.
+
+========================================================================
+
+# Galac6 pour un professeur de français : dictées, copies papier et bac de français
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Les dictées de la classe sont lues à voix haute par Galac6 et corrigées faute par faute, selon le barème du professeur ; les copies de dictée papier, déposées en photo, sont corrigées puis vérifiées par le professeur.
+- Les élèves s'entraînent au bac de français sur 75 sujets officiels de l'écrit, avec une note sur 20 détaillée critère par critère.
+- Le professeur garde la main : il valide chaque question et chaque note.
+
+
+========================================================================
+URL: https://galac6.io/blog/galac6-professeur-maths
+Title: Galac6 pour les professeurs de maths : quiz et suivi
+Description: Quiz et devoirs aux réponses vérifiées, calcul mental piloté avec MuscuMath, suivi de la classe notion par notion : ce que Galac6 apporte à un prof de maths.
+
+========================================================================
+
+# Galac6 pour un professeur de maths : quiz, calcul mental et suivi de la classe
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Le professeur crée des quiz et des devoirs en quelques minutes ; seules restent les questions dont la bonne réponse a pu être vérifiée.
+- Avec MuscuMath, il pilote le calcul mental de la classe, et il suit la classe notion par notion.
+- Il valide chaque question et chaque note. Pour commencer : 3 mois offerts pour un professeur testeur, un pilote gratuit de 3 mois sur 3 classes pour un établissement.
+
+
+========================================================================
+URL: https://galac6.io/blog/preparer-brevet-avec-ia
+Title: Préparer le brevet 2027 avec une IA : la méthode — Galac6
+Description: Préparer le brevet avec l'IA : brevets blancs chronométrés sur 129 sujets officiels, correction selon le barème, puis un travail ciblé sur chaque erreur.
+
+========================================================================
+
+# Préparer le brevet 2027 avec une IA : la méthode
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Le plus efficace : passer des brevets blancs chronométrés sur de vrais sujets, puis retravailler chaque erreur. Depuis la session 2026, les épreuves finales comptent pour 60 % de la note.
+- Galac6 propose 129 sujets officiels (sessions 2019 à 2026) dans les 4 épreuves écrites, notés question par question selon le barème ; les sujets créés par l'IA portent la mention « Sujet d'entraînement généré par l'IA ».
+- L'offre Découverte à 0 €, limitée à un sujet par mois, permet d'essayer ; l'offre Élève coûte 69 € par an.
+
+
+========================================================================
+URL: https://galac6.io/blog/reviser-brevet-mois-par-mois
+Title: Réviser le brevet mois par mois : le planning de 3e — Galac6
+Description: Réussir son année de 3e : comment est calculé le brevet des collèges (DNB) et un planning de révision mois par mois, de septembre à juin, avec le bon rythme.
+
+========================================================================
+
+# Réussir son année de 3e : organiser ses révisions du brevet mois par mois
+Résumé de l'article publié le 31 octobre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Depuis la session 2026, les épreuves finales comptent pour 60 % de la note du brevet et le contrôle continu, fondé sur les moyennes de 3e, pour 40 %.
+- Le planning : s'organiser à l'automne, consolider les bases, brevet blanc en hiver, annales au printemps, finaliser en mai et alléger en juin.
+- Trois réflexes rapportent des points : réviser activement, corriger en profondeur, ne jamais laisser une question vide.
+
+
+========================================================================
+URL: https://galac6.io/blog/reviser-brevet-maths
+Title: Réviser le brevet de maths : méthode en 5 étapes | Galac6
+Description: Comment réviser le brevet de maths : un planning clair, les chapitres incontournables du DNB, et la bonne méthode pour gagner des points le jour de l'épreuve.
+
+========================================================================
+
+# Comment réviser le brevet de maths : la méthode en 5 étapes
+Résumé de l'article publié le 24 juin 2026 par Raphaël Haïk, fondateur de Galac6.
+- L'épreuve de maths du brevet dure 2 heures, notée sur 20 : 20 minutes d'automatismes sans calculatrice, puis 1 h 40 d'exercices avec calculatrice.
+- Six thèmes reviennent presque toujours : calcul littéral et équations, Pythagore et Thalès, proportionnalité et pourcentages, statistiques et probabilités, fonctions, programmes de calcul.
+- La méthode en 5 étapes : repérer ses lacunes, revoir le cours activement, s'entraîner sur des annales, se mettre en conditions réelles, corriger en profondeur.
+
+
+========================================================================
+URL: https://galac6.io/blog/bac-francais-commentaire-dissertation
+Title: Bac français 2027 : commentaire ou dissertation ? | Galac6
+Description: Commentaire ou dissertation ? Les 5 étapes de chaque exercice, le partage des 4 heures et un planning sur l'année de 1re pour aborder l'écrit sereinement.
+
+========================================================================
+
+# Réviser le bac de français : méthode du commentaire et de la dissertation
+Résumé de l'article publié le 31 octobre 2026 par Raphaël Haïk, fondateur de Galac6.
+- L'épreuve anticipée de français comprend un écrit de 4 heures et un oral de 20 minutes ; à l'écrit, en voie générale, l'élève choisit entre commentaire et dissertation.
+- Chaque exercice se prépare en 5 étapes, et les 4 heures se partagent souvent en 1 h 15 de préparation, 2 h 15 de rédaction et 20 minutes de relecture.
+- Galac6 propose 75 sujets officiels de l'écrit (2021 à 2026), guide l'élève sans rédiger à sa place et note sa copie sur 20 selon la grille officielle.
+
+
+========================================================================
+URL: https://galac6.io/blog/ia-programme-education-nationale
+Title: Tuteur IA et programme de l'Éducation nationale — Galac6
+Description: Existe-t-il un tuteur IA qui suit le programme officiel français ? Sept points à vérifier avant de choisir une plateforme IA, et les réponses de Galac6.
+
+========================================================================
+
+# Un tuteur IA qui suit le programme de l'Éducation nationale : ce qu'il faut vérifier
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- « Suit le programme » se vérifie : l'article propose sept points à contrôler avant de choisir un tuteur IA (programme classe par classe, vrais sujets d'examen, IA qui fait réfléchir, réponses vérifiées, professeur qui garde la main, données protégées, limites dites clairement).
+- Galac6 est construit sur les référentiels Éduscol, du CP à la Terminale, et se présente comme un complément du professeur, pas comme un remplaçant.
+- Le test le plus simple : choisir une classe précise et demander un exercice sur le chapitre en cours.
+
+
+========================================================================
+URL: https://galac6.io/blog/ia-lycees-francais-etranger
+Title: IA pour lycées français à l'étranger : 5 critères | Galac6
+Description: Programme français, bac depuis l'étranger, décalage horaire, données : comment choisir un tuteur IA pour un élève de lycée français hors de France.
+
+========================================================================
+
+# Quelle IA pour les élèves des lycées français à l'étranger ?
+Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Cinq critères pour choisir un tuteur IA hors de France : le programme français seulement, les examens français préparés depuis l'étranger, un tuteur qui fait réfléchir, un accès à toute heure, des données protégées.
+- Galac6 suit uniquement le programme officiel français, du CP à la Terminale ; il ne couvre pas le programme ni les diplômes d'un autre pays.
+- Un établissement peut encadrer l'IA avec Galac6 : quiz et devoirs validés par le professeur, suivi de chaque classe, pilote gratuit de 3 mois sur 3 classes.
+
+
+========================================================================
+URL: https://galac6.io/blog/programme-francais-etranger
+Title: Programme français à l'étranger : guide familles | Galac6
+Description: Établissement homologué, CNED, brevet et bac depuis l'étranger, niveau de français : le guide des familles expatriées qui suivent le programme français.
+
+========================================================================
+
+# Suivre le programme français à l'étranger : le guide des familles expatriées
+Résumé de l'article publié le 31 octobre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Trois chemins pour suivre le programme français à l'étranger : un établissement homologué, le CNED à distance, ou une école locale complétée à la maison.
+- L'homologation se vérifie niveau par niveau ; au CNED, l'inscription réglementée garde l'élève dans le système français ; le brevet et le bac se passent aussi à l'étranger.
+- Galac6 est un tuteur IA aligné sur le programme français, du CP à la Terminale ; il ne remplace ni l'établissement ni le CNED.
+
+
+========================================================================
+URL: https://galac6.io/blog/pisa-2025-ecole-du-futur
+Title: PISA 2025 et l'école du futur : apprendre avec l'IA — Galac6
+Description: PISA 2025 : les scores de la France, ce que l'OCDE dit vraiment de l'IA et de l'autonomie des élèves, et trois questions pour juger une IA éducative.
+
+========================================================================
+
+# PISA 2025 et l'école du futur : ce que l'enquête de l'OCDE dit de l'apprentissage à l'ère de l'IA
+Résumé de l'article publié le 31 octobre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Les scores de la France à PISA 2025 sont proches de la moyenne de l'OCDE, mais parmi les plus faibles jamais obtenus par la France.
+- PISA constate qu'un usage modéré et à bon escient de l'IA va avec de meilleurs résultats : ce n'est pas l'IA qui pose problème, mais la façon de s'en servir.
+- Une bonne IA éducative préserve l'effort, rend l'élève plus autonome et se met au service du professeur.
+
+
+========================================================================
+URL: https://galac6.io/blog/ia-devoirs-sans-tricher
+Title: L'IA pour les devoirs : l'utiliser sans tricher — Galac6
+Description: Votre enfant utilise l'IA pour ses devoirs ? Ce que dit l'Éducation nationale, la différence entre tricher et apprendre, et des règles pour la maison.
+
+========================================================================
+
+# L'IA pour faire ses devoirs : comment l'utiliser sans tricher
+Résumé de l'article publié le 31 octobre 2026 par Raphaël Haïk, fondateur de Galac6.
+- Selon le cadre d'usage publié par l'Éducation nationale en juin 2025, l'IA n'est pas interdite par principe, mais faire réaliser un devoir par une IA sans autorisation et sans travail personnel est une fraude.
+- L'IA aide à apprendre quand elle explique, interroge ou donne un indice ; elle empêche d'apprendre quand elle fait le devoir à la place de l'élève.
+- Cinq règles pour la maison : chercher seul d'abord, demander des indices, savoir réexpliquer, vérifier, respecter les consignes du professeur.
 
 
 ========================================================================
