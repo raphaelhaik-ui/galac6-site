@@ -23,10 +23,12 @@
 /reviser-brevet       /reviser-brevet.html         200
 /reviser-bac-francais /reviser-bac-francais.html   200
 /primaire             /primaire.html               200
+/soutien-scolaire-college /soutien-scolaire-college.html 200
+/alternative-chatgpt-devoirs /alternative-chatgpt-devoirs.html 200
 /teaser               /teaser/index.html           200
 /blog                 /blog/index.html             200
 /en/blog              /en/blog/index.html          200
-/en/blog/index.html   /en/blog                     301!
+/en/blog/index.html   /en/blog/                    301!
 /en/blog/pisa-2025-school-of-the-future.html /en/blog/pisa-2025-school-of-the-future 301!
 /demo                 /ecole?type=demo&utm_source=educatech&utm_medium=carte&utm_content=demo#devis  302
 # Pages traduites (généré par scripts/build-langs.py) : adresses sans .html
@@ -88,6 +90,7 @@
 # /pages traduites
 # Adresses en .html → adresses propres (301, généré par scripts/build-langs.py)
 /about.html                              /about                             301!
+/alternative-chatgpt-devoirs.html        /alternative-chatgpt-devoirs       301!
 /annales-brevet-bac.html                 /annales-brevet-bac                301!
 /calcul-mental-en-ligne.html             /calcul-mental-en-ligne            301!
 /cgv.html                                /cgv                               301!
@@ -119,6 +122,7 @@
 /reviser-bac-maths.html                  /reviser-bac-maths                 301!
 /reviser-brevet.html                     /reviser-brevet                    301!
 /reviser-maths.html                      /reviser-maths                     301!
+/soutien-scolaire-college.html           /soutien-scolaire-college          301!
 /soutien-scolaire-ia.html                /soutien-scolaire-ia               301!
 /tarifs.html                             /tarifs                            301!
 /terms.html                              /terms                             301!

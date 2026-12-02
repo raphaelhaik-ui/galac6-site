@@ -417,7 +417,7 @@
       'about.contact.send': 'Send \u2192',
       'about.contact.success': 'Message sent, thank you! I will reply as soon as possible.',
       'about.footer.desc': 'Galac6. AI in the service of teaching',
-      'about.footer.france': '\ud83c\uddeb\ud83c\uddf7 Made in France',
+      'about.footer.france': 'Made in France',
 
       // ─── Ecole page ───
       'ecole.badge': 'Free 3-month pilot on 3 classes',
@@ -602,7 +602,7 @@
       'createur.apply.highlight': 'No corporate CV. We want to see what you can DO.',
       'createur.apply.discover': '<a href="https://galac6web.netlify.app/">Discover the product on galac6.io</a>',
       'createur.footer.desc': 'Galac6. AI in the service of teaching',
-      'createur.footer.france': '\ud83c\uddeb\ud83c\uddf7 Made in France',
+      'createur.footer.france': 'Made in France',
 
       // ─── Recherche page ───
       'recherche.back': '\u2190 Back to home',

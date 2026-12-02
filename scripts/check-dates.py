@@ -8,7 +8,16 @@ scripts et dates de mise à jour), lue dans l'historique git ; aujourd'hui si le
 
 Pour chaque article du blog (BlogPosting) : dateModified du JSON-LD, article:modified_time et la mention
 visible « Mis à jour le … » (« Updated … » en anglais) doivent être identiques, égales à cette même date
-(ou à datePublished si l'article n'a pas changé depuis), et jamais dans le futur.
+(ou à datePublished si l'article n'a pas changé depuis), et jamais dans le futur. Les balises
+article:published_time et article:modified_time doivent exister.
+
+Depuis le 02/12/2026 :
+  - la date lastmod doit être ÉGALE à la date réelle du contenu (plus de date en avance sur le contenu) ;
+  - les données structurées (JSON-LD) comptent dans le contenu, sans leurs dates ni le détail des fiches communes
+    (organisation, fondateur, site) : une offre ajoutée dans une page traduite générée change sa date ;
+  - la mention « Mis à jour le … » (<p class="updated">) ne compte plus dans le contenu ;
+  - toutes les pages du plan du site sont contrôlées, pas seulement les articles : mention visible
+    (<p class="updated"><time datetime>) et dateModified du JSON-LD = lastmod, dans la langue de la page.
 
 Usage : python3 scripts/check-dates.py          → affiche les écarts, sort en erreur s'il y en a
         python3 scripts/check-dates.py --fix    → corrige scripts/lastmod.json, sitemap.xml et les articles
@@ -37,7 +46,9 @@ MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'Augus
 
 SKIP_TAGS = {'script', 'style', 'noscript', 'template', 'footer', 'nav'}
 SKIP_IDS = {'g6-intl-banner', 'cookie-banner'}
-SKIP_CLASSES = {'navbar-wrapper', 'footer-wrapper', 'lang-notice', 'cookie-banner', 'post-meta'}
+SKIP_CLASSES = {'navbar-wrapper', 'footer-wrapper', 'lang-notice', 'cookie-banner', 'post-meta', 'updated'}
+# Fiches communes à tout le site, hors empreinte des pages (même règle que scripts/build-langs.py)
+SHARED_LD = {'Organization', 'Person', 'WebSite'}
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 
 
@@ -52,6 +63,8 @@ class Content(HTMLParser):
         self.desc = ''
         self.in_title = False
         self.in_body = False
+        self.in_ld = False
+        self.ld = []  # contenu des blocs JSON-LD
 
     def skipping(self):
         return bool(self.stack) and self.stack[-1]
@@ -64,6 +77,9 @@ class Content(HTMLParser):
             self.in_title = True
         if tag == 'meta' and (a.get('name') or '').lower() == 'description':
             self.desc = a.get('content') or ''
+        if tag == 'script' and (a.get('type') or '').lower() == 'application/ld+json':
+            self.in_ld = True
+            self.ld.append('')
         if tag == 'img' and self.in_body and not self.skipping():
             self.parts.append('img:%s|%s' % (a.get('src', ''), norm(a.get('alt'))))
         if tag in VOID:
@@ -80,13 +96,17 @@ class Content(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'title':
             self.in_title = False
+        if tag == 'script':
+            self.in_ld = False
         if tag in VOID:
             return
         if self.stack:
             self.stack.pop()
 
     def handle_data(self, data):
-        if self.in_title:
+        if self.in_ld:
+            self.ld[-1] += data
+        elif self.in_title:
             self.title += data
         elif self.in_body and not self.skipping():
             self.parts.append(data)
@@ -94,6 +114,18 @@ class Content(HTMLParser):
 
 def norm(s):
     return re.sub(r'\s+', ' ', s or '').strip()
+
+
+def ld_core(x):
+    """Données structurées propres à la page, sans les dates ni le détail des fiches communes."""
+    if isinstance(x, dict):
+        t = x.get('@type')
+        if set(t if isinstance(t, list) else [t]) & SHARED_LD:
+            return {'@id': x.get('@id')}
+        return {k: ld_core(v) for k, v in x.items() if not k.startswith('date')}
+    if isinstance(x, list):
+        return [ld_core(v) for v in x]
+    return x
 
 
 def fingerprint(text):
@@ -106,7 +138,13 @@ def fingerprint(text):
         return hashlib.sha256(text.encode('utf-8')).hexdigest()[:16]
     body = norm(' '.join(x for x in p.parts if not x.startswith('img:')))
     imgs = [x for x in p.parts if x.startswith('img:')]
-    return hashlib.sha256('\n'.join([norm(p.title), norm(p.desc), body] + imgs).encode('utf-8')).hexdigest()[:16]
+    lds = []
+    for block in p.ld:
+        try:
+            lds.append(json.dumps(ld_core(json.loads(block)), ensure_ascii=False, sort_keys=True))
+        except ValueError:
+            lds.append(norm(block))
+    return hashlib.sha256('\n'.join([norm(p.title), norm(p.desc), body] + imgs + lds).encode('utf-8')).hexdigest()[:16]
 
 
 def git(*args):
@@ -193,11 +231,13 @@ def check_article(rel, target, fix):
         vis = parse_fr(v.group(1)) if v else None
     pub = pub.group(1) if pub else None
     have = mod.group(1) if mod else None
-    # La date affichée ne recule jamais (une date plus récente que le dernier changement repéré est gardée),
-    # n'est jamais avant la publication ni dans le futur.
-    want = max(x for x in (target, pub, have if have and have <= TODAY else None) if x)
-    if want > TODAY:
-        want = TODAY
+    # Date affichée = dernier changement réel du contenu (02/12/2026 : plus de date en avance sur le contenu),
+    # jamais avant la publication ni dans le futur.
+    want = min(max(x for x in (target, pub) if x), TODAY)
+    if not re.search(r'<meta property="article:published_time" content="[^"]+">', s):
+        issues.append('%s : balise article:published_time absente' % rel)
+    if not meta:
+        issues.append('%s : balise article:modified_time absente' % rel)
     if have != want:
         issues.append('%s : dateModified %s, attendu %s' % (rel, have, want))
     if meta and meta.group(1) != want:
@@ -225,6 +265,57 @@ def check_article(rel, target, fix):
     return issues
 
 
+UPDATED_LABEL = {'fr': 'Mis à jour le ', 'en': 'Updated on ', 'es': 'Actualizado el ', 'it': 'Aggiornato il ',
+                 'de': 'Aktualisiert am ', 'pt': 'Atualizado a ', 'nl': 'Bijgewerkt op '}
+MONTH_NAMES = {
+    'fr': MOIS, 'en': MONTHS,
+    'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+    'it': ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
+    'de': ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+    'pt': ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
+    'nl': ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
+}
+UPDATED_RE = re.compile(r'(<p class="updated">(?:(?!</p>).)*?<time datetime=")([^"]*)("[^>]*>)([^<]*)(</time>)', re.S)
+
+
+def updated_text(lang, iso, label=True):
+    """« Mis à jour le 2 décembre 2026 » dans la langue de la page (même texte que scripts/build-langs.py)."""
+    y, m, d = map(int, iso.split('-'))
+    mois = MONTH_NAMES[lang][m - 1]
+    date = {'fr': '%s %s %d' % ('1er' if d == 1 else d, mois, y), 'de': '%d. %s %d' % (d, mois, y),
+            'es': '%d de %s de %d' % (d, mois, y), 'pt': '%d de %s de %d' % (d, mois, y)}.get(lang, '%d %s %d' % (d, mois, y))
+    if not label:
+        return date
+    lab = "Aggiornato l'" if lang == 'it' and d in (8, 11) else UPDATED_LABEL[lang]
+    return lab + date
+
+
+def check_page(rel, want, fix):
+    """Pages hors articles (02/12/2026) : mention visible « Mis à jour le … » et dateModified du JSON-LD = lastmod."""
+    path = os.path.join(ROOT, rel)
+    s = open(path, encoding='utf-8').read()
+    if '"BlogPosting"' in s:
+        return []
+    m = re.search(r'<html[^>]*\slang="([a-z]{2})', s)
+    lang = m.group(1) if m and m.group(1) in UPDATED_LABEL else 'fr'
+    issues = []
+    for u in UPDATED_RE.finditer(s):
+        full = any(w.split()[0] in u.group(4) for w in UPDATED_LABEL.values())
+        if u.group(2) != want or norm(u.group(4)) != updated_text(lang, want, full):
+            issues.append('%s : mention visible « %s » (%s), attendu %s' % (rel, norm(u.group(4)), u.group(2), want))
+    for d in re.findall(r'"dateModified":\s*"([^"]*)"', s):
+        if d != want:
+            issues.append('%s : dateModified %s, attendu %s' % (rel, d, want))
+    if fix and issues:
+        def time_tag(u):
+            full = any(w.split()[0] in u.group(4) for w in UPDATED_LABEL.values())
+            return u.group(1) + want + u.group(3) + updated_text(lang, want, full) + u.group(5)
+        s = UPDATED_RE.sub(time_tag, s)
+        s = re.sub(r'("dateModified":\s*")[^"]*(")', lambda x: x.group(1) + want + x.group(2), s)
+        open(path, 'w', encoding='utf-8').write(s)
+    return issues
+
+
 def main():
     fix = '--fix' in sys.argv[1:]
     sm_path = os.path.join(ROOT, 'sitemap.xml')
@@ -248,9 +339,8 @@ def main():
             cache[rel] = content_date(rel)
         have = lm.group(1) if lm else None
         stored = store.get(rel, {}).get('lastmod')
-        # Une date plus récente que le dernier changement repéré ici est gardée (build-langs.py voit aussi
-        # des changements fins, comme les alt d'images) : seule une date en retard ou future est un écart.
-        want = min(max(cache[rel], have if have and have <= TODAY else cache[rel]), TODAY)
+        # Date lastmod = date réelle du contenu (02/12/2026 : ni en retard, ni en avance, ni dans le futur)
+        want = min(cache[rel], TODAY)
         if have != want or (stored and stored != want):
             issues.append('%s : lastmod %s (lastmod.json %s), contenu modifié le %s' % (loc, have, stored, want))
             if fix:
@@ -259,6 +349,7 @@ def main():
                 new_sm = new_sm.replace(u, nu, 1)
                 if rel in store:
                     store[rel]['lastmod'] = want
+        issues += check_page(rel, want, fix)
     # Articles du blog
     arts = []
     for d in ('blog', 'en/blog'):

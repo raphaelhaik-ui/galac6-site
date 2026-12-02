@@ -2,7 +2,7 @@
 
 Version longue de https://galac6.io/llms.txt. Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le cours, la méthode et les exercices du professeur restent au cœur : il partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles et ses examens à partir du cours de son professeur : une IA l'interroge sur cette leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Sans cours partagé, l'élève peut prendre sa leçon en photo, ou Galac6 s'appuie sur ses propres fiches, alignées sur le programme officiel. Pour le professeur, Galac6 fait gagner du temps : des assistants de création l'aident à améliorer cours et exercices et en tirent devoirs et contrôles, Galac6 l'aide à corriger les copies, même sur papier, et ce temps va à la remédiation et à la différenciation. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français du CP à la Terminale, sur le programme scolaire français, édité par RHK Conseil (19 rue de Croulebarbe, 75013 Paris), fondé par Raphaël Haïk. Slogan : « L'IA au service de la pédagogie. » Galac6 s'utilise dans le navigateur, sans application à télécharger. Données hébergées en France, IA traitée en Europe.
 
-Last updated: 2026-11-29
+Last updated: 2026-12-02
 
 Galac6 (galac6.io) n'est pas un univers de science-fiction ni un objet astronomique : c'est un tuteur IA scolaire français du CP à la Terminale, créé par Raphaël Haïk, édité par RHK Conseil.
 Galac6 (galac6.io) est une marque créée en 2026 par RHK Conseil, société fondée en 2023.
@@ -360,14 +360,14 @@ Offre Découverte à 0 €, limitée · Voir les tarifs
 
 ========================================================================
 URL: https://galac6.io/ecole
-Title: Professeurs et écoles : prolonger votre pédagogie | Galac6
+Title: Plateforme IA écoles et profs, programme officiel | Galac6
 Description: Galac6 prolonge votre pédagogie à la maison : il aide vos élèves sur votre cours et vous aide à préparer et à corriger. Pilote gratuit de 3 mois.
 
 ========================================================================
 
 Professeurs, direction, établissements
 
-# Votre pédagogie, prolongée jusqu'à la maison
+# Plateforme IA des écoles, sur le programme officiel : votre pédagogie, prolongée jusqu'à la maison
 Votre cours, vos exercices, vos contrôles : le parcours pédagogique est le vôtre. Galac6 aide vos élèves à chaque étape, et vous aide aussi.
 Mis à jour le 17 novembre 2026
 Écoles : pilote gratuit de 3 mois, jusqu'à 3 classes, sans engagement. Ensuite, tarif sur devis. Comment se passe le pilote
@@ -721,7 +721,7 @@ Chaque mois, la formule Découverte comprend 5 messages au tuteur, une dictée, 
 - Galac6, une alternative à Eliott
 - Alternatives à Eliott : 5 tuteurs IA comparés
 - Galac6 ou NotebookLM pour les fiches de révision
-- Alternatives à SchoolMouv et Kartable avec l'IA
+- Alternatives à SchoolMouv, Kartable, Maxicours et Kwyk avec l'IA
 
 ## Questions fréquentes des parents
 
@@ -878,12 +878,12 @@ Créez un compte et lancez une dictée adaptée au niveau de votre enfant.
 
 ========================================================================
 URL: https://galac6.io/calcul-mental-en-ligne
-Title: Calcul mental en ligne pour enfants, CP à terminale | Galac6
+Title: Calcul mental en ligne avec l'IA, CP à terminale | Galac6
 Description: Application de calcul mental en ligne pour enfants : séries chronométrées sur le programme de la classe, cinq niveaux, réponse écrite ou orale, CP à terminale.
 
 ========================================================================
 
-# Calcul mental en ligne : l'application pour enfants, du CP à la terminale
+# Calcul mental en ligne avec l'IA : l'application pour enfants, du CP à la terminale
 Galac6 est une application de calcul mental en ligne pour les élèves du CP à la terminale : des séries chronométrées sur le programme de sa classe, cinq niveaux de difficulté, des questions lues à l'écran ou à voix haute.
 - Le programme de sa classe, du CP à la terminale, au fil de l'année.
 - Au clavier ou à voix haute : l'enfant tape sa réponse ou la dit au micro.
@@ -1188,13 +1188,13 @@ Créez un compte et passez un sujet officiel dès aujourd'hui.
 
 ========================================================================
 URL: https://galac6.io/reviser-brevet
-Title: Brevet blanc en ligne corrigé, écrit et oral | Galac6
-Description: Brevets blancs en ligne corrigés par l'IA : 129 sujets officiels, note selon le barème et mention, plus un oral blanc à la voix noté sur 20 comme le jury.
+Title: Brevet blanc 2027 en ligne avec l'IA, écrit et oral | Galac6
+Description: Brevet blanc 2027 en ligne corrigé par l'IA : 129 sujets officiels, note selon le barème et mention, plus un oral blanc à la voix noté sur 20 comme le jury.
 
 ========================================================================
 
-# Réviser le brevet avec Galac6 : brevets blancs en ligne corrigés, à l'écrit et à l'oral
-Galac6 est une application web pour réviser le brevet des collèges avec l'IA. L'élève de 3e passe des brevets blancs en ligne dans les 4 épreuves écrites (mathématiques, français, sciences, histoire-géographie et enseignement moral et civique), sur 129 sujets officiels du brevet ou sur des sujets d'entraînement générés par l'IA, avec un chronomètre. L'IA corrige ensuite la copie question par question selon le barème, avec des points partiels, une note, une mention et des conseils. Pour l'oral, l'élève passe un oral blanc à la voix : il présente son projet, répond aux questions tirées de son support et reçoit une note sur 20, comme devant le jury.
+# Réviser le brevet avec l'IA de Galac6 : brevets blancs en ligne corrigés, à l'écrit et à l'oral
+Galac6 (galac6.io) est une application web pour réviser le brevet des collèges avec l'IA. L'élève de 3e passe des brevets blancs en ligne dans les 4 épreuves écrites (mathématiques, français, sciences, histoire-géographie et enseignement moral et civique), sur 129 sujets officiels du brevet ou sur des sujets d'entraînement générés par l'IA, avec un chronomètre. L'IA corrige ensuite la copie question par question selon le barème, avec des points partiels, une note, une mention et des conseils. Pour l'oral, l'élève passe un oral blanc à la voix : il présente son projet, répond aux questions tirées de son support et reçoit une note sur 20, comme devant le jury.
 Mis à jour le 12 novembre 2026
 La meilleure façon de préparer le diplôme national du brevet (DNB) est de s'entraîner dans les conditions réelles : un sujet complet, un temps limité, puis une correction qui montre précisément quoi améliorer. Galac6 est une application web : elle s'ouvre dans le navigateur, sur ordinateur, tablette ou téléphone, sans rien installer. Le même compte fonctionne sur tous les appareils.
 Conçu en France · Données hébergées en France
@@ -1297,7 +1297,7 @@ Galac6 est fait pour l'école française : il suit le programme officiel, propos
 - Les tarifs de Galac6
 - Organiser des brevets blancs dans votre établissement
 - Utiliser Galac6 sur mobile et ordinateur
-- Alternatives à SchoolMouv et Kartable avec l'IA
+- Alternatives à SchoolMouv, Kartable, Maxicours et Kwyk avec l'IA
 
 ## Prêt à préparer le brevet sereinement ?
 Créez un compte et lancez un premier brevet blanc dès aujourd'hui.
@@ -1306,12 +1306,12 @@ Offre Découverte à 0 €, limitée, puis 69 € par an · Voir les tarifs
 
 ========================================================================
 URL: https://galac6.io/oral-du-brevet
-Title: Oral du brevet : oral blanc à la voix noté sur 20 | Galac6
-Description: Préparer l'oral du brevet avec Galac6 : oral blanc à la voix, 5 min d'exposé, 10 min de questions sur son support, note sur 20 comme le jury (8 + 12 points).
+Title: Simulateur d'oral du brevet avec l'IA, noté sur 20 | Galac6
+Description: Simulateur d'oral du brevet avec l'IA : oral blanc à la voix, 5 min d'exposé, 10 min de questions sur son support, note sur 20 comme le jury (8 + 12 points).
 
 ========================================================================
 
-# Préparer l'oral du brevet avec Galac6 : un oral blanc à la voix, noté sur 20
+# Simulateur d'oral du brevet avec l'IA : un oral blanc à la voix, noté sur 20
 Galac6 (galac6.io) est un simulateur d'oral du brevet : il fait passer à l'élève de 3e un oral blanc, à la voix. L'élève indique le titre de son projet, choisit son parcours et ajoute son support. Galac6 l'écoute pendant un exposé d'environ 5 minutes sans l'interrompre, lui pose ensuite des questions pendant environ 10 minutes à partir de son support, puis le note sur 20 avec la même répartition que le jury : 8 points pour l'expression orale, 12 points pour la maîtrise du sujet.
 Mis à jour le 12 novembre 2026 · règles de la session 2027
 L'oral du brevet est la seule épreuve qu'on ne peut pas réviser seul dans un cahier : il faut parler devant quelqu'un qui écoute, relance et pose des questions. Galac6 joue ce rôle aussi souvent que l'élève le souhaite, chez lui, sur ordinateur, tablette ou téléphone, sans rien installer.
@@ -1409,13 +1409,13 @@ Pack Examen : 19 €, ou 14 € avec un abonnement à l'année · Voir les tarif
 
 ========================================================================
 URL: https://galac6.io/reviser-bac-francais
-Title: Réviser le bac de français avec l'IA : bac blanc corrigé en ligne | Galac6
+Title: Réviser le bac de français avec l'IA : bac blanc | Galac6
 Description: Réviser le bac de français avec l'IA : bacs blancs en ligne sur 75 sujets officiels, commentaire, dissertation, contraction et essai, oral blanc, note sur 20.
 
 ========================================================================
 
 # Réviser le bac de français avec l'IA : bac blanc corrigé en ligne
-Galac6 est une application web pour réviser le bac de français avec l'IA. L'élève de première passe des bacs blancs de français en ligne : l'écrit de la voie générale (commentaire ou dissertation), l'écrit de la voie technologique (contraction de texte et essai) et l'oral (explication linéaire, question de grammaire, entretien). Il travaille sur 75 sujets officiels de l'écrit ou sur des sujets d'entraînement générés par l'IA, avec un chronomètre, puis reçoit une note sur 20 détaillée critère par critère, avec des conseils.
+Galac6 (galac6.io) est une application web pour réviser le bac de français avec l'IA. L'élève de première passe des bacs blancs de français en ligne : l'écrit de la voie générale (commentaire ou dissertation), l'écrit de la voie technologique (contraction de texte et essai) et l'oral (explication linéaire, question de grammaire, entretien). Il travaille sur 75 sujets officiels de l'écrit ou sur des sujets d'entraînement générés par l'IA, avec un chronomètre, puis reçoit une note sur 20 détaillée critère par critère, avec des conseils.
 Mis à jour le 2 novembre 2026
 Le bac de français demande autant de méthode que de connaissances. Un entraînement régulier, sur de vrais sujets et avec une correction détaillée, fait la différence. Galac6 est une application web : elle s'ouvre dans le navigateur, sur ordinateur, tablette ou téléphone, sans rien installer. Le même compte fonctionne sur tous les appareils.
 Conçu en France · Données hébergées en France
@@ -1529,7 +1529,7 @@ Description: Réviser l'épreuve anticipée de maths de première avec l'IA : ba
 ========================================================================
 
 # Réviser le bac de maths avec l'IA : bac blanc corrigé en ligne
-Galac6 est une application web pour réviser le bac de maths avec l'IA. L'élève de première passe des bacs blancs de l'épreuve anticipée de mathématiques en ligne, dans les 3 parcours (spécialité maths, maths spécifiques sans spécialité, voie technologique), sur 22 sujets officiels ou sur des sujets d'entraînement générés par l'IA, avec un chronomètre de 2 heures. Il photographie sa copie et l'IA la corrige : questionnaire à choix multiples, puis exercices, avec une note sur 20 et une mention.
+Galac6 (galac6.io) est une application web pour réviser le bac de maths avec l'IA. L'élève de première passe des bacs blancs de l'épreuve anticipée de mathématiques en ligne, dans les 3 parcours (spécialité maths, maths spécifiques sans spécialité, voie technologique), sur 22 sujets officiels ou sur des sujets d'entraînement générés par l'IA, avec un chronomètre de 2 heures. Il photographie sa copie et l'IA la corrige : questionnaire à choix multiples, puis exercices, avec une note sur 20 et une mention.
 Mis à jour le 2 novembre 2026
 Pour l'épreuve anticipée de mathématiques, rien ne remplace un sujet complet, en temps limité et sans calculatrice, suivi d'une correction qui montre où l'on perd des points. Galac6 est une application web : elle s'ouvre dans le navigateur, sur ordinateur, tablette ou téléphone, sans rien installer. Le même compte fonctionne sur tous les appareils.
 Conçu en France · Données hébergées en France
@@ -1735,6 +1735,38 @@ Créez un compte et découvrez un tuteur IA pensé pour le primaire.
 Formule Découverte pour essayer · Voir les tarifs
 
 ========================================================================
+URL: https://galac6.io/soutien-scolaire-college
+Title: Soutien scolaire IA au collège, de la 6e à la 3e | Galac6
+Description: Soutien scolaire IA au collège, de la 6e à la 3e : aide en maths sans donner la réponse, préparation des contrôles et du brevet. Données hébergées en France.
+
+========================================================================
+
+# Soutien scolaire par IA au collège, de la 6e à la 3e
+Galac6 (galac6.io) est un tuteur IA pour les collégiens, de la 6e à la 3e. Il aide aux devoirs sans donner les réponses, interroge l'élève sur sa leçon, le prépare à ses contrôles et au brevet, en suivant les programmes de l'Éducation nationale. Galac6 s'utilise dans le navigateur, sur téléphone, tablette ou ordinateur, sans rien installer. Données hébergées en France, IA traitée en Europe.
+- Un tuteur qui ne fait pas à la place : Galac6 guide le collégien par des questions et des indices, sans jamais donner la réponse finale d'un exercice, même si l'élève insiste.
+- Toutes les étapes du travail : aide sur un exercice pris en photo, « Explique-moi simplement », « Interroge-moi sur ma leçon » (à l'écrit ou à voix haute, seconde chance avec un indice, bilan sur 20), exercices et quiz, fiches de révision, plus de 2 000 dictées, calcul mental, et « Analyse mon contrôle » après un contrôle.
+- « Prêt pour mon contrôle » : l'élève choisit le chapitre et la date du contrôle ; Galac6 prépare un parcours en étapes jusqu'au jour J (interrogation sur la leçon, exercices de plus en plus difficiles, contrôle blanc noté sur 20), à partir du cours du professeur s'il est ajouté.
+- En 3e : brevets blancs en ligne dans les quatre épreuves écrites, sur 129 sujets officiels du brevet ou sur des sujets d'entraînement générés par l'IA, toujours signalés comme tels, corrigés selon le barème ; oral blanc à la voix.
+- Exemple en maths de 4e (théorème de Pythagore) : Galac6 demande ce que l'élève a déjà essayé, puis donne un indice et pose une question pour franchir l'étape suivante.
+- Prix : l'offre Découverte à 0 €, limitée, permet d'essayer ; l'offre Élève coûte 69 € par an.
+
+========================================================================
+URL: https://galac6.io/alternative-chatgpt-devoirs
+Title: Alternative française à ChatGPT pour les devoirs | Galac6
+Description: Galac6 (galac6.io), l'alternative française à ChatGPT pour les devoirs : un tuteur qui guide sans donner la réponse, données hébergées en France, IA en Europe.
+
+========================================================================
+
+# Une alternative française à ChatGPT pour les devoirs, qui respecte les données des enfants
+Galac6 (galac6.io) est un tuteur IA conçu uniquement pour les élèves du CP à la Terminale, sur le programme de l'Éducation nationale, édité par RHK Conseil, société française installée à Paris. Il guide l'enfant sans faire ses devoirs à sa place. Données hébergées en France, IA traitée en Europe.
+- ChatGPT est un assistant généraliste ; son mode étude guide l'élève par des questions, mais il faut l'activer, et OpenAI précise qu'il peut parfois donner une réponse directe. Ses conditions pour l'Europe demandent au moins 13 ans et l'autorisation d'un parent avant 18 ans (comparatif détaillé : https://galac6.io/blog/galac6-ou-chatgpt-devoirs).
+- Galac6 guide l'élève à chaque conversation, sans option à activer : il demande ce que l'élève a déjà compris, découpe l'exercice en étapes et donne des indices, sans écrire la solution.
+- Il suit le programme de l'Éducation nationale et, quand le professeur l'a partagé, son cours ; autour du tuteur : plus de 2 000 dictées, calcul mental, fiches de révision et plus de 400 annales officielles, dont 129 sujets de brevet et 75 de bac de français.
+- Les parents suivent la progression de leur enfant : ses forces et ce qu'il lui reste à travailler.
+- Données hébergées en France, dans une base de données à Paris, IA traitée en Europe ; jamais revendues ni utilisées pour entraîner des modèles d'IA. Accord d'un parent demandé pour les moins de 15 ans hors cadre scolaire.
+- Dans le navigateur, sans application à installer. Offre Découverte à 0 €, limitée ; offre Élève à 69 € par an.
+
+========================================================================
 URL: https://galac6.io/donnees-eleves
 Title: Données des élèves : où elles sont, qui les voit | Galac6
 Description: Pour les professeurs et les directions : où sont stockées les données des élèves dans Galac6, qui les voit, combien de temps elles sont gardées et vos droits.
@@ -1804,7 +1836,7 @@ L'école garde la main : elle décide qui rejoint ses classes, ses professeurs v
 Télécharger la note de sécurité (PDF)
 
 ## Les élèves mineurs
-Galac6 s'adresse aux élèves du CP à la Terminale. En dehors du cadre scolaire, pour les élèves de moins de 15 ans, le consentement d'un parent ou du représentant légal est requis ; il est recueilli à la création du compte. Pour un compte créé dans le cadre d'une école, c'est le cadre défini par l'école qui s'applique.
+Galac6 s'adresse aux élèves du CP à la Terminale. En dehors du cadre scolaire, pour les élèves de moins de 15 ans, le consentement d'un parent ou du représentant légal est requis ; il est demandé à la création du compte et confirmé par le parent par email. Pour un compte créé dans le cadre d'une école, c'est le cadre défini par l'école qui s'applique.
 
 ## Combien de temps les données sont conservées
 - Compte et travail de l'élève : tant que le compte est utilisé. Un compte sans connexion pendant 2 ans est supprimé, après un avertissement par email 30 jours avant.
@@ -1867,6 +1899,187 @@ Galac6 (galac6.io) corrige les copies des élèves et propose une note pour chac
 - Les réponses marquées « Galac6 hésite » sont regroupées par question : le professeur voit la réponse attendue, la réponse de l'élève et les points proposés, choisit ses points et peut ajouter un commentaire.
 - Une fois les copies rendues, chaque élève voit sa note sur 20, la correction question par question, ses erreurs et les commentaires du professeur.
 
+
+========================================================================
+URL: https://galac6.io/ecoles-francaises-etranger
+Title: Lycée français à l'étranger : la plateforme IA | Galac6
+Description: Écoles françaises à l'étranger : le programme français tel quel, brevet et bac avec 112 sujets passés hors de France. Pilote gratuit 3 mois sur 3 classes.
+
+========================================================================
+
+# La plateforme IA des écoles françaises à l'étranger
+Galac6 (galac6.io) suit le programme français, du CP à la terminale, tel quel : rien à adapter pour un établissement français à l'étranger (gestion directe, conventionné, partenaire, réseaux MLF, AFLEC et autres).
+- Pour les professeurs : dictées lues et corrigées, copies papier scannées puis corrigées, quiz prêts en quelques minutes ; Galac6 propose, le professeur décide.
+- Pour les élèves : un tuteur IA qui guide pas à pas sans donner la réponse ; brevet et bac préparés depuis l'étranger sur les annales officielles, dont 112 sujets passés hors de France.
+- Pour la direction : classes, moyennes et notions à retravailler dans un espace dédié ; import des élèves depuis Pronote, École Directe ou une liste collée ; emails aux familles en français ou en anglais ; envois automatiques à l'heure locale de l'établissement.
+- Données hébergées en France, IA traitée en Europe. Pilote gratuit de 3 mois sur 3 classes, sans engagement, puis devis en euros.
+
+========================================================================
+URL: https://galac6.io/familles-francaises-etranger
+Title: Programme français à l'étranger pour vos enfants | Galac6
+Description: Expatriés : votre enfant suit le programme français où que vous viviez, garde son français et prépare le brevet et le bac depuis l'étranger.
+
+========================================================================
+
+# Le programme français, où que vous viviez
+Galac6 (galac6.io) accompagne les enfants de familles qui vivent hors de France, du CP à la Terminale, sur le programme officiel français, depuis n'importe quel pays.
+- Pour qui : enfant scolarisé dans un lycée français à l'étranger, dans une école locale ou internationale, élève qui prépare le brevet ou le bac français, famille qui prépare un retour en France.
+- Un tuteur IA qui fait réfléchir, plus de 2 000 dictées lues à voix haute et corrigées, plus de 400 sujets officiels dont 112 passés hors de France, des exercices en nombre illimité à toute heure.
+- Galac6 n'est pas une école à distance et ne délivre pas de diplôme : l'enseignement à distance officiel est assuré par le CNED. Galac6 vient en complément.
+- Données hébergées en France, IA traitée en Europe. Guide associé : https://galac6.io/blog/programme-francais-etranger
+
+========================================================================
+URL: https://galac6.io/ecoles-francaises-royaume-uni
+Title: Écoles françaises au Royaume-Uni : Galac6 | Galac6
+Description: Écoles et lycées français au Royaume-Uni : le programme français tel quel, du temps pour les professeurs, un tuteur qui fait réfléchir, brevet et bac.
+
+========================================================================
+
+# Galac6 pour les écoles françaises au Royaume-Uni
+Galac6 (galac6.io) s'adresse aux écoles primaires, collèges et lycées français du Royaume-Uni et à leurs familles, sur le programme français du CP à la terminale, sans adaptation.
+- Pour les professeurs : plus de 2 000 dictées lues et corrigées, quiz créés avec l'aide de l'IA et validés question par question, copies papier scannées puis corrigées ; le professeur garde le dernier mot.
+- Pour les élèves : un tuteur IA qui guide par des questions et des indices ; brevet et bac préparés depuis le Royaume-Uni sur les sujets officiels, dont ceux passés hors de France.
+- Pour les familles : emails en français ou en anglais, envois à l'heure du Royaume-Uni. Données hébergées en France, IA traitée en Europe. Pilote de 3 mois sur 3 classes, puis devis en euros.
+
+========================================================================
+URL: https://galac6.io/reviser-maths
+Title: Réviser les maths en ligne avec l'IA : exercices | Galac6
+Description: Réviser les maths en ligne avec l'IA, au collège et au lycée : exercices de maths corrigés en nombre illimité, aide sur photo, plus de 250 sujets officiels.
+
+========================================================================
+
+# Réviser les maths en ligne avec l'IA, du CP à la Terminale
+Galac6 (galac6.io) propose des exercices de maths corrigés, adaptés au niveau de l'élève et en nombre illimité, une aide pas à pas sur un exercice pris en photo et plus de 250 sujets officiels de maths (brevet, bac, Course aux nombres, Concours général), sur environ 128 chapitres du programme.
+- L'élève choisit son niveau et son chapitre, tape ses réponses avec un éditeur de maths (fractions, puissances, racines), et le tuteur l'aide par des questions et des indices en cas d'erreur, sans faire l'exercice à sa place.
+- Il se fait interroger sur sa leçon, à l'oral ou à l'écrit, avec un bilan sur 20, et prépare ses contrôles avec le parcours « Prêt pour mon contrôle ».
+- En 3e : 35 sujets officiels du brevet de maths et des brevets blancs corrigés.
+
+========================================================================
+URL: https://galac6.io/cours-particulier-en-ligne
+Title: Cours particulier en ligne : l'alternative par l'IA | Galac6
+Description: Alternative au cours particulier en ligne : Galac6 accompagne votre enfant pas à pas en maths, tous les jours et à toute heure, du CP à la Terminale.
+
+========================================================================
+
+# Cours particulier en ligne : l'alternative avec l'IA, du CP à la Terminale
+Galac6 (galac6.io) est un tuteur à intelligence artificielle, pas un professeur humain : il accompagne l'élève pas à pas, comme un cours particulier, entre les cours, tous les jours et à toute heure, à partir de 69 € par an avec l'offre Élève.
+- Il ne donne pas la réponse : il pose des questions, donne des indices et laisse l'élève avancer lui-même.
+- L'élève pose sa question par écrit, à l'oral ou en photo, s'entraîne sur des exercices adaptés et se fait interroger sur sa leçon, avec un bilan sur 20 ; les parents suivent ses progrès.
+- Il peut aussi compléter un cours particulier déjà en place, entre deux séances.
+
+========================================================================
+URL: https://galac6.io/guide-prof
+Title: Guide professeur Galac6 : votre pédagogie jusqu'à la maison
+Description: Guide de démarrage des professeurs : partager votre cours avec vos élèves, l'améliorer avec Galac6, en faire des devoirs, corriger, remédier et différencier.
+
+========================================================================
+
+# Guide professeur : votre pédagogie, prolongée jusqu'à la maison
+Guide de démarrage des professeurs dans Galac6 (galac6.io), étape par étape, avec les noms des boutons de l'application.
+- Créer son compte professeur et sa classe, puis donner aux élèves le code d'invitation de la classe (ou l'affiche avec son QR code).
+- Partager son cours avec ses élèves, l'améliorer avec Galac6, en faire des devoirs et des contrôles.
+- Corriger : Galac6 propose une note, le professeur la valide. Puis remédier et différencier : qui bloque, sur quoi, et le bon travail pour chacun.
+- Galac6 s'utilise dans un navigateur récent, sur ordinateur, tablette ou téléphone, sans rien installer.
+
+========================================================================
+URL: https://galac6.io/profs-testeurs
+Title: Professeurs testeurs : essayez l'espace professeur de Galac6
+Description: Professeur du primaire, du collège ou du lycée ? Testez l'espace professeur de Galac6 : créez un quiz, donnez-le en devoir et donnez-nous votre avis.
+
+========================================================================
+
+# Testez l'espace professeur de Galac6 et aidez-nous à le construire
+Galac6 (galac6.io) invite les professeurs du primaire, du collège et du lycée à tester son espace professeur et à donner leur avis.
+- Créer en quelques minutes un quiz ou une interrogation avec l'assistant, relire et valider chaque question, choisir le barème, puis le donner en devoir à la classe.
+- Voir qui a fait le devoir, les questions les plus ratées et la réussite par notion ; pour une évaluation notée, Galac6 propose une note et le professeur la valide.
+- Le professeur voit les résultats de ses élèves, pas leurs conversations avec le tuteur.
+
+========================================================================
+URL: https://galac6.io/eleves-testeurs
+Title: Élèves testeurs : 3 mois offerts, CP à Terminale | Galac6
+Description: Votre enfant est du CP à la Terminale ? Il peut devenir testeur de Galac6 : 3 mois offerts, sans carte bancaire, avec le code ELEVE3M. Dictées, devoirs, brevet.
+
+========================================================================
+
+# Aidez votre enfant à progresser, 3 mois offerts, du CP à la Terminale
+Galac6 (galac6.io) cherche des élèves testeurs, du primaire au lycée : 3 mois d'accès à tout Galac6, sans carte bancaire, avec le code ELEVE3M à saisir à l'inscription.
+- Après les 3 mois, rien n'est prélevé automatiquement : l'élève garde l'offre Découverte à 0 €, limitée, ou la famille choisit un abonnement.
+- Primaire : dictées lues et corrigées, calcul mental, lecture. Collège : les cours et le brevet. Lycée : les cours et le bac.
+
+========================================================================
+URL: https://galac6.io/international
+Title: Bring Galac6 to your country: vote for your school system
+Description: Galac6 follows the French national curriculum. Schools outside France can vote to have it adapted to their country: curriculum, language, dictations.
+
+========================================================================
+
+# Bring Galac6 to your country: vote for your school system
+Page en anglais. Galac6 (galac6.io) suit aujourd'hui le programme scolaire français ; l'application est en français et son interface existe aussi en anglais.
+- Les écoles hors de France peuvent voter pour que Galac6 soit adapté à leur pays (programme, langue, dictées). Une demande par école suffit ; les pays les plus demandés passent en premier.
+
+========================================================================
+URL: https://galac6.io/recherche
+Title: Galac6 — État de la recherche sur l'IA dans l'apprentissage
+Description: Ce que dit la recherche sur l'IA et l'apprentissage : pédagogie didactique, personnalisation, bénéfices et limites. La base scientifique de Galac6.
+
+========================================================================
+
+# État de la recherche sur l'IA dans l'apprentissage
+Synthèse de 6 études scientifiques récentes (2023-2025) sur le tutorat par IA, et la façon dont Galac6 (galac6.io) s'y aligne.
+- Engagement parental : l'humain dans la boucle améliore les résultats.
+- Tutorat guidé : l'IA ne donne pas la réponse, elle guide par le questionnement.
+- Pratique régulière, répétition espacée et retour immédiat sur chaque quiz et chaque dictée.
+
+========================================================================
+URL: https://galac6.io/blog/
+Title: Blog Galac6 : conseils de révision, brevet, dictée
+Description: Méthodes et conseils pour aider votre enfant du CP à la Terminale : réviser le brevet, progresser en dictée, s'organiser. Par l'équipe Galac6.
+
+========================================================================
+
+# Le blog Galac6
+Conseils de révision et méthodes pour aider un enfant du CP à la Terminale, et articles pour les professeurs : oral et brevet blanc, contrôle de maths au collège, tables de multiplication, fiche de révision, dictée, calcul mental, comparatifs de tuteurs IA, programme français à l'étranger. Chaque article est résumé plus bas dans ce fichier.
+
+========================================================================
+URL: https://galac6.io/privacy
+Title: Politique de confidentialité de Galac6 (galac6.io), RGPD
+Description: Politique de confidentialité de Galac6 : comment nous protégeons les données des élèves, selon le RGPD. Données hébergées en France, IA traitée en Europe.
+
+========================================================================
+
+# Politique de confidentialité
+Politique de confidentialité de Galac6 (galac6.io), la même sur le site et dans l'application : données utilisées, finalités, élèves de moins de 15 ans, modération du chat, prestataires, durées de conservation et droits (RGPD).
+- Données hébergées en France, IA traitée en Europe. Les données ne sont jamais vendues et il n'y a pas de publicité dans l'application.
+
+========================================================================
+URL: https://galac6.io/terms
+Title: Conditions générales d'utilisation de Galac6 (galac6.io)
+Description: Conditions générales d'utilisation de Galac6 (galac6.io), tuteur IA du CP à la Terminale édité par RHK Conseil : compte, usage, contenus et données.
+
+========================================================================
+
+# Conditions Générales d'Utilisation
+Conditions générales d'utilisation de Galac6 (galac6.io), édité par RHK Conseil : le service, les formules, les comptes, l'âge et l'accord parental, les règles d'utilisation et les limites d'une IA, qui peut se tromper.
+
+========================================================================
+URL: https://galac6.io/cgv
+Title: Conditions générales de vente (CGV) de Galac6 (galac6.io)
+Description: Conditions générales de vente de Galac6 (galac6.io), tuteur IA du CP à la Terminale édité par RHK Conseil : offres, prix, paiement, résiliation.
+
+========================================================================
+
+# Conditions Générales de Vente
+Conditions générales de vente de Galac6 (galac6.io) pour les familles : offre Découverte à 0 €, limitée, abonnements Élève et Famille, Pack Examen ; prix, paiement, durée, résiliation, rétractation et remboursements. Vendeur : RHK Conseil, 19 rue de Croulebarbe, 75013 Paris. Écoles : offre sur devis.
+
+========================================================================
+URL: https://galac6.io/mentions-legales
+Title: Mentions légales de Galac6 (galac6.io), éditeur RHK Conseil
+Description: Mentions légales de Galac6 (galac6.io) : éditeur RHK Conseil, 19 rue de Croulebarbe, 75013 Paris, hébergement et informations légales du site.
+
+========================================================================
+
+# Mentions légales
+Mentions légales de Galac6 (galac6.io) : éditeur RHK Conseil, 19 rue de Croulebarbe, 75013 Paris, contact hello@galac6.io ; hébergement, propriété intellectuelle, données personnelles et cookies.
 
 ========================================================================
 URL: https://galac6.io/blog/tables-de-multiplication-en-ligne
@@ -1992,12 +2205,12 @@ Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur d
 
 ========================================================================
 URL: https://galac6.io/blog/alternatives-schoolmouv-kartable-ia
-Title: Alternatives à SchoolMouv et Kartable avec l'IA — Galac6
+Title: Concurrents SchoolMouv, Kwyk, Maxicours avec l'IA | Galac6
 Description: Quelles alternatives à SchoolMouv, Kartable, Maxicours et Kwyk avec de l'IA ? Comparatif factuel : niveaux, tuteur IA, annales, dictée, espace prof.
 
 ========================================================================
 
-# Alternatives à SchoolMouv, Kartable et Maxicours avec de l'IA
+# Alternatives à SchoolMouv, Kartable, Maxicours et Kwyk avec de l'IA
 Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur de Galac6.
 - SchoolMouv, Kartable, myMaxicours et Kwyk reposent sur des cours et des exercices rédigés par des enseignants, avec pour certains un tuteur IA (SchoolMouv, Alfa chez Kartable) ou des professeurs en ligne (myMaxicours).
 - Galac6 est construit autour d'un tuteur IA qui guide l'élève du CP à la Terminale par des questions et des indices, avec dictées lues, calcul mental, fiches et examens blancs sur des sujets officiels.
@@ -2216,7 +2429,7 @@ Résumé de l'article publié le 3 novembre 2026 par Raphaël Haïk, fondateur d
 
 ========================================================================
 URL: https://galac6.io/blog/programme-francais-etranger
-Title: Programme français à l'étranger : guide familles | Galac6
+Title: Programme français expatriés : CNED, lycée, maison | Galac6
 Description: Établissement homologué, CNED, brevet et bac depuis l'étranger, niveau de français : le guide des familles expatriées qui suivent le programme français.
 
 ========================================================================
@@ -2333,7 +2546,7 @@ Description: Learn and revise times tables online, from CE1 to CM2 (grades 2 to 
 
 ========================================================================
 URL: https://galac6.io/blog/preparer-oral-brevet
-Title: Préparer l'oral du brevet 2027 : guide pour parents | Galac6
+Title: Oral du brevet 2027 : guide parents, simulateur IA | Galac6
 Description: Préparer l'oral du brevet 2027 : durée, choix du sujet, exposé de 5 minutes, entretien, notation sur 20 et planning de mars à juin. Le guide des parents de 3e.
 
 ========================================================================

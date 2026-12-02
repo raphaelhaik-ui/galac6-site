@@ -24,6 +24,10 @@
       "@type": "Organization",
       "@id": "https://galac6.io/#organization",
       "name": "Galac6",
+      "alternateName": [
+        "galac6.io",
+        "Galac6.io"
+      ],
       "url": "https://galac6.io/",
       "logo": "https://galac6.io/icons/logo.png",
       "slogan": "L'IA au service de la pédagogie.",
@@ -127,7 +131,7 @@
         "@id": "https://galac6.io/#organization"
       },
       "description": "Galac6 zet de les van de leerkracht thuis voort: de leerling leert zijn les, wordt overhoord door een AI en oefent tot de toets. Van CP tot Terminale.",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-02",
       "mainEntity": [
         {
           "@type": "Question",
@@ -250,6 +254,113 @@
           }
         }
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://galac6.io/#app",
+      "name": "Galac6",
+      "url": "https://galac6.io/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web (browser, geen app om te downloaden)",
+      "inLanguage": "fr",
+      "description": "Galac6 (galac6.io) zet de didactiek van de leerkracht thuis voort. De leerling maakt zijn huiswerk, leert zijn les en bereidt zijn toetsen voor op basis van de cursus van zijn leerkracht: een AI overhoort hem over de les en een pedagogische chat begeleidt hem zonder hem ooit het antwoord te geven. Galac6 helpt ook de leerkracht voorbereiden en verbeteren, en geeft hem tijd terug voor remediëring en differentiatie. Elke leerling kan ook dictees oefenen, met meer dan 2.000 teksten, hoofdrekenen trainen en oude examens van het brevet en het bac maken. Van CP tot Terminale, volgens het Franse curriculum. Gegevens gehost in Frankrijk, AI verwerkt in Europa.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Ontdekking (beperkte hoeveelheid per maand)",
+          "description": "Alle functies in beperkte hoeveelheid, elke maand vernieuwd, zonder bankkaart.",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/nl/tarifs"
+        },
+        {
+          "@type": "Offer",
+          "name": "Leerling, jaarabonnement",
+          "description": "Heel Galac6 onbeperkt, inclusief alle officiële examens van het brevet en het bac, volledig en in examenomstandigheden (volledig examen, timer).",
+          "price": "69",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/nl/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "69",
+            "priceCurrency": "EUR",
+            "unitText": "jaar",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "ANN"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Leerling, maandabonnement",
+          "description": "Heel Galac6 onbeperkt, inclusief alle officiële examens van het brevet en het bac, volledig en in examenomstandigheden (volledig examen, timer).",
+          "price": "7.99",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/nl/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "7.99",
+            "priceCurrency": "EUR",
+            "unitText": "maand",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Gezin (tot 4 kinderen), jaarabonnement",
+          "description": "Per kind: heel Galac6 onbeperkt, inclusief alle officiële examens van het brevet en het bac, volledig en in examenomstandigheden (volledig examen, timer).",
+          "price": "99",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/nl/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "99",
+            "priceCurrency": "EUR",
+            "unitText": "jaar",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "ANN"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Gezin (tot 4 kinderen), maandabonnement",
+          "description": "Per kind: heel Galac6 onbeperkt, inclusief alle officiële examens van het brevet en het bac, volledig en in examenomstandigheden (volledig examen, timer).",
+          "price": "11.99",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/nl/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "11.99",
+            "priceCurrency": "EUR",
+            "unitText": "maand",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Examenpakket (eenmalige aankoop, 12 maanden geldig)",
+          "description": "Tweede correctie van de kopijen, mondelinge proefexamens met de stem (mondeling van het brevet, mondeling van het bac Frans) met verslag, Concours général. 14 € met een jaarabonnement. De volledige officiële examens zijn inbegrepen in de abonnementen Leerling en Gezin.",
+          "price": "19",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/nl/tarifs"
+        }
+      ],
+      "publisher": {
+        "@id": "https://galac6.io/#organization"
+      }
     }
   ]
 }
@@ -717,7 +828,7 @@
 <div class="navbar-wrapper">
 <nav class="navbar">
 <a class="navbar-brand" href="/nl/">
-<img alt="Galac6" height="132" src="/icons/icon-nav.png" width="132"/>
+<img alt="Galac6" height="132" src="/icons/icon-nav.webp" width="132"/>
 <span>Galac6</span>
 </a>
 <button aria-label="Menu" class="navbar-hamburger" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
@@ -751,7 +862,7 @@
 <a class="link" href="/nl/tarifs">Prijzen bekijken →</a>
 </div>
 <p class="made-fr"><svg aria-hidden="true" class="ico"><use href="#i-pin"></use></svg><span>Ontworpen in Frankrijk, gegevens gehost in Frankrijk, AI verwerkt in Europa.</span></p>
-<p class="updated"><time datetime="2026-11-17">Bijgewerkt op 17 november 2026</time></p>
+<p class="updated"><time datetime="2026-12-02">Bijgewerkt op 2 december 2026</time></p>
 </div>
 <hr class="divider"/>
 <!-- ═══ a bis. LE PRINCIPE (17/11/2026) : la pédagogie du professeur au centre ═══ -->
@@ -859,6 +970,7 @@
 <h3>Uw les, thuis voortgezet</h3>
 <p>U deelt uw cursus met uw leerlingen: thuis helpt Galac6 hen en legt hun uw les uit. Creatie-assistenten helpen u lessen en oefeningen te verbeteren. Galac6 stelt u het huiswerk voor en verbetert het, handgeschreven kopieën inbegrepen: u valideert. U ziet wie vooruitgaat en wie afhaakt, en u stuurt iedereen werk op zijn niveau.</p>
 <a href="/nl/ecole">Bekijken voor docenten →</a>
+
 </div>
 <div class="who">
 <div class="badge"><span><svg aria-hidden="true" class="ico"><use href="#i-student"></use></svg></span><span>Leerling</span></div>
@@ -1165,7 +1277,7 @@
 <div class="footer-cols">
 <div class="footer-col">
 <div class="footer-brand">
-<img alt="Galac6" height="132" loading="lazy" src="/icons/icon-nav.png" width="132"/>
+<img alt="Galac6" height="132" loading="lazy" src="/icons/icon-nav.webp" width="132"/>
             Galac6
           </div>
 <span style="font-size: 0.88rem; color: var(--text-muted);">Galac6. AI in dienst van de pedagogiek.</span>

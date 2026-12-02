@@ -24,6 +24,10 @@
       "@type": "Organization",
       "@id": "https://galac6.io/#organization",
       "name": "Galac6",
+      "alternateName": [
+        "galac6.io",
+        "Galac6.io"
+      ],
       "url": "https://galac6.io/",
       "logo": "https://galac6.io/icons/logo.png",
       "slogan": "L'IA au service de la pédagogie.",
@@ -127,7 +131,7 @@
         "@id": "https://galac6.io/#organization"
       },
       "description": "Galac6 prolonga en casa la clase del profesor: el alumno estudia su lección, una IA le hace preguntas y se entrena hasta el examen. Del CP a la Terminale.",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-02",
       "mainEntity": [
         {
           "@type": "Question",
@@ -250,6 +254,113 @@
           }
         }
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://galac6.io/#app",
+      "name": "Galac6",
+      "url": "https://galac6.io/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web (navegador, sin aplicación que descargar)",
+      "inLanguage": "fr",
+      "description": "Galac6 (galac6.io) prolonga en casa la pedagogía del profesor. El alumno hace sus deberes, aprende su lección y prepara sus exámenes a partir del curso de su profesor: una IA le hace preguntas sobre la lección y un chat pedagógico le guía sin darle nunca la respuesta. Galac6 también ayuda al profesor a preparar y corregir, y le devuelve tiempo para el refuerzo y la diferenciación. Cada alumno también puede practicar el dictado, con más de 2 000 textos, y el cálculo mental, y hacer exámenes de años anteriores del brevet y del bac. Del CP a la Terminale, según el programa escolar francés. Datos alojados en Francia, IA procesada en Europa.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Descubrimiento (cantidad limitada cada mes)",
+          "description": "Todas las funciones en cantidad limitada, renovadas cada mes, sin tarjeta bancaria.",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/es/tarifs"
+        },
+        {
+          "@type": "Offer",
+          "name": "Alumno, suscripción anual",
+          "description": "Todo Galac6 sin límites, incluidos todos los exámenes oficiales del brevet y del bac, completos y en condiciones de examen (examen completo, cronómetro).",
+          "price": "69",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/es/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "69",
+            "priceCurrency": "EUR",
+            "unitText": "año",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "ANN"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Alumno, suscripción mensual",
+          "description": "Todo Galac6 sin límites, incluidos todos los exámenes oficiales del brevet y del bac, completos y en condiciones de examen (examen completo, cronómetro).",
+          "price": "7.99",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/es/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "7.99",
+            "priceCurrency": "EUR",
+            "unitText": "mes",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Familia (hasta 4 hijos), suscripción anual",
+          "description": "Para cada hijo: todo Galac6 sin límites, incluidos todos los exámenes oficiales del brevet y del bac, completos y en condiciones de examen (examen completo, cronómetro).",
+          "price": "99",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/es/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "99",
+            "priceCurrency": "EUR",
+            "unitText": "año",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "ANN"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Familia (hasta 4 hijos), suscripción mensual",
+          "description": "Para cada hijo: todo Galac6 sin límites, incluidos todos los exámenes oficiales del brevet y del bac, completos y en condiciones de examen (examen completo, cronómetro).",
+          "price": "11.99",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/es/tarifs",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "11.99",
+            "priceCurrency": "EUR",
+            "unitText": "mes",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": 1,
+              "unitCode": "MON"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pack Examen (compra única, válida 12 meses)",
+          "description": "Segunda corrección de los exámenes, simulacros orales con la voz (oral del brevet, oral del bac de francés) con su informe, Concours général. 14 € con una suscripción anual. Los exámenes oficiales completos están incluidos en las suscripciones Alumno y Familia.",
+          "price": "19",
+          "priceCurrency": "EUR",
+          "url": "https://galac6.io/es/tarifs"
+        }
+      ],
+      "publisher": {
+        "@id": "https://galac6.io/#organization"
+      }
     }
   ]
 }
@@ -717,7 +828,7 @@
 <div class="navbar-wrapper">
 <nav class="navbar">
 <a class="navbar-brand" href="/es/">
-<img alt="Galac6" height="132" src="/icons/icon-nav.png" width="132"/>
+<img alt="Galac6" height="132" src="/icons/icon-nav.webp" width="132"/>
 <span>Galac6</span>
 </a>
 <button aria-label="Menú" class="navbar-hamburger" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
@@ -751,7 +862,7 @@
 <a class="link" href="/es/tarifs">Ver las tarifas →</a>
 </div>
 <p class="made-fr"><svg aria-hidden="true" class="ico"><use href="#i-pin"></use></svg><span>Diseñado en Francia, datos alojados en Francia, IA procesada en Europa.</span></p>
-<p class="updated"><time datetime="2026-11-17">Actualizado el 17 de noviembre de 2026</time></p>
+<p class="updated"><time datetime="2026-12-02">Actualizado el 2 de diciembre de 2026</time></p>
 </div>
 <hr class="divider"/>
 <!-- ═══ a bis. LE PRINCIPE (17/11/2026) : la pédagogie du professeur au centre ═══ -->
@@ -859,6 +970,7 @@
 <h3>Su clase, prolongada en casa</h3>
 <p>Usted comparte su curso con sus alumnos: en casa, Galac6 les ayuda y les explica su curso. Asistentes de creación le ayudan a mejorar cursos y ejercicios. Galac6 le propone los deberes y los corrige, copias manuscritas incluidas: usted los valida. Ve quién progresa y quién se descuelga, y envía a cada uno un trabajo a su nivel.</p>
 <a href="/es/ecole">Ver para los profesores →</a>
+
 </div>
 <div class="who">
 <div class="badge"><span><svg aria-hidden="true" class="ico"><use href="#i-student"></use></svg></span><span>Alumno</span></div>
@@ -1165,7 +1277,7 @@
 <div class="footer-cols">
 <div class="footer-col">
 <div class="footer-brand">
-<img alt="Galac6" height="132" loading="lazy" src="/icons/icon-nav.png" width="132"/>
+<img alt="Galac6" height="132" loading="lazy" src="/icons/icon-nav.webp" width="132"/>
             Galac6
           </div>
 <span style="font-size: 0.88rem; color: var(--text-muted);">Galac6. La IA al servicio de la pedagogía.</span>

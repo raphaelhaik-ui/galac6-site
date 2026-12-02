@@ -17,6 +17,34 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
+# Images (audit du 02/12/2026) : gardées une semaine par le navigateur ; scripts : une heure seulement,
+# car i18n.js et les autres scripts changent sans changer de nom.
+# Pas de « immutable » : les noms de fichiers ne changent pas à chaque version.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/blog/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# En-têtes de sécurité sur tout le site (audit du 02/12/2026) : seulement des réglages sans risque
+# pour les pixels, le consentement aux cookies et les vidéos intégrées (pas de CSP, pas de includeSubDomains).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
 # Dossiers et fichiers de travail : jamais en ligne (réponse 404). À garder AVANT la règle générale ci-dessous.
 [[redirects]]
   from = "/scripts/*"

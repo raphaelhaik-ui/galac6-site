@@ -99,7 +99,7 @@
  },
  "about.footer.france": {
   "fr": "Conçu en France",
-  "en": "🇫🇷 Made in France",
+  "en": "Made in France",
   "pages": [
    "about",
    "methode"
@@ -869,7 +869,7 @@
   ]
  },
  "ecole.footer.france": {
-  "fr": "🇫🇷 Made in France",
+  "fr": "Made in France",
   "en": "Made in France",
   "pages": [
    "ecole"
@@ -1475,6 +1475,13 @@
   "en": "See Galac6 in action",
   "pages": [
    "ecole"
+  ]
+ },
+ "expat.programme.link": {
+  "fr": "À lire : suivre le programme français à l'étranger, le guide des familles",
+  "en": "Read: following the French curriculum abroad, the guide for families (article in French)",
+  "pages": [
+   "expat"
   ]
  },
  "fam.cta.button": {
@@ -4385,8 +4392,8 @@
   ]
  },
  "meta.ecole.title": {
-  "fr": null,
-  "en": "AI for teachers and schools: extend your teaching | Galac6",
+  "fr": "Plateforme IA écoles et profs, programme officiel | Galac6",
+  "en": "AI platform for schools, official French curriculum | Galac6",
   "pages": [
    "ecole"
   ]
@@ -5251,7 +5258,7 @@
   ]
  },
  "pricing.badge": {
-  "fr": "⭐ Tout Galac6 en illimité",
+  "fr": "Tout Galac6 en illimité",
   "en": "All of Galac6, unlimited",
   "pages": [
    "index"
@@ -5937,8 +5944,8 @@
   ]
  },
  "sch.hero.title4": {
-  "fr": "Votre pédagogie, <span class=\"grad\">prolongée jusqu'à la maison</span>",
-  "en": "Your teaching, <span class=\"grad\">extended into the home</span>",
+  "fr": "Plateforme IA des écoles, sur le programme officiel : <span class=\"grad\">votre pédagogie, prolongée jusqu'à la maison</span>",
+  "en": "The AI platform for schools, on the official French curriculum: <span class=\"grad\">your teaching, extended into the home</span>",
   "pages": [
    "ecole"
   ]

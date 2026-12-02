@@ -453,7 +453,7 @@ def navbar_html(lang, texts, url_path, menu, signup_href=SIGNUP_URL, i18n=False,
     i1, i2, i3 = indent, indent + '  ', indent + '    '
     lines = ['<nav class="navbar">',
              i2 + '<a href="%s" class="navbar-brand">' % page_path('index', lang),
-             i3 + '<img src="/icons/icon-nav.png" alt="Galac6" width="132" height="132">',
+             i3 + '<img src="/icons/icon-nav.webp" alt="Galac6" width="132" height="132">',
              i3 + '<span>Galac6</span>',
              i2 + '</a>',
              i2 + '<button class="navbar-hamburger" aria-label="Menu" onclick="this.classList.toggle(\'open\');this.nextElementSibling.classList.toggle(\'open\')">',
@@ -528,7 +528,9 @@ RHK_LD = {'@type': 'Organization', 'name': 'RHK Conseil', 'legalName': 'RHK CONS
 
 
 def organization_ld(lang):
-    return {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'Galac6', 'url': SITE + '/',
+    # Noms alternatifs (audit du 02/12/2026) : aide les IA qui ne reconnaissent pas « Galac6 » seul
+    return {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'Galac6',
+            'alternateName': ['galac6.io', 'Galac6.io'], 'url': SITE + '/',
             'logo': SITE + '/icons/logo.png', 'slogan': SLOGAN,
             'description': ORG_DESC.get(lang, ORG_DESC['en']), 'email': 'hello@galac6.io',
             # Fiche d'identité (02/11/2026) : société, fondateur et comptes officiels, à garder sur tous les accueils
@@ -620,14 +622,19 @@ def ld_script(ld):
 
 # ─────────────────── 1. mise à jour des pages sources ───────────────────
 
+# Pages laissées de côté (option --skip=a.html,blog/b.html, 02/12/2026) : pages en cours d'écriture par un autre
+# chantier, ni mises à jour, ni ajoutées aux redirections
+SKIP = set()
+
+
 def source_pages():
     files = []
     for name in sorted(os.listdir(ROOT)):
-        if name.endswith('.html') and name != '404.html':  # page d'erreur : hors traductions, sitemap et redirections
+        if name.endswith('.html') and name != '404.html' and name not in SKIP:  # page d'erreur : hors traductions, sitemap et redirections
             files.append(name)
     blog = os.path.join(ROOT, 'blog')
     for name in sorted(os.listdir(blog)):
-        if name.endswith('.html'):
+        if name.endswith('.html') and 'blog/' + name not in SKIP:
             files.append('blog/' + name)
     return files
 
@@ -1043,6 +1050,8 @@ def build_page(group, lang, D, countries, errors):
     ld = page_ld(soup, group, lang, url, need('gen.home'), crumb)
     if ld and group == 'tarifs':
         ld['@graph'].append(app_ld(lang, need, url))
+    if ld and group == 'index':  # accueils traduits (audit du 02/12/2026) : même application, offres liées à la page de tarifs
+        ld['@graph'].append(app_ld(lang, need, SITE + page_path('tarifs', lang)))
     if ld:
         tag = BeautifulSoup(ld_script(ld), 'html.parser').script
         canon_last = head.find_all('link', attrs={'rel': 'alternate'})
@@ -1106,6 +1115,7 @@ def build_page(group, lang, D, countries, errors):
     out = soup.decode(formatter='minimal')
     if not out.lstrip().lower().startswith('<!doctype'):
         out = '<!DOCTYPE html>\n' + out
+    out = set_page_date(out, out_file(path), lang)
     write(out_file(path), out)
     return out_file(path)
 
@@ -1170,12 +1180,37 @@ LASTMOD_FILE = os.path.join(ROOT, 'scripts', 'lastmod.json')
 _lastmod = None
 
 
-def content_fingerprint(html):
+# Fiches communes à tout le site (organisation, fondateur, site) : hors empreinte des pages
+SHARED_LD = {'Organization', 'Person', 'WebSite'}
+
+
+def ld_core(x):
+    """Données structurées propres à la page, sans les dates ni le détail des fiches communes."""
+    if isinstance(x, dict):
+        t = x.get('@type')
+        if set(t if isinstance(t, list) else [t]) & SHARED_LD:
+            return {'@id': x.get('@id')}
+        return {k: ld_core(v) for k, v in x.items() if not k.startswith('date')}
+    if isinstance(x, list):
+        return [ld_core(v) for v in x]
+    return x
+
+
+def content_fingerprint(html, legacy=False):
     """Empreinte du contenu réel d'une page : titre, description, texte et images du corps,
-    hors bandeaux, menu, pied de page, scripts et styles."""
+    hors bandeaux, menu, pied de page, scripts et styles.
+    Depuis le 02/12/2026 : données structurées comprises (une offre ajoutée compte comme un changement),
+    mention « Mis à jour le … » et ligne de dates des articles exclues (elles suivent la date, elles ne la font pas).
+    legacy=True : ancienne empreinte, pour reconnaître les pages déjà connues de scripts/lastmod.json."""
     soup = BeautifulSoup(html, 'html.parser')
     head = soup.head
     parts = []
+    if not legacy:
+        for tag in soup.find_all('script', attrs={'type': 'application/ld+json'}):
+            try:
+                parts.append(json.dumps(ld_core(json.loads(tag.string or '')), ensure_ascii=False, sort_keys=True))
+            except ValueError:
+                parts.append(norm(tag.string))
     if head is not None:
         if head.title is not None:
             parts.append(norm(head.title.get_text()))
@@ -1185,7 +1220,8 @@ def content_fingerprint(html):
     body = soup.body or soup
     for tag in body.find_all(['script', 'style', 'noscript', 'template', 'footer', 'nav']):
         tag.decompose()
-    for sel in ('#g6-intl-banner', '.navbar-wrapper', '.footer-wrapper', '.lang-notice', '#cookie-banner', '.cookie-banner'):
+    for sel in ('#g6-intl-banner', '.navbar-wrapper', '.footer-wrapper', '.lang-notice', '#cookie-banner', '.cookie-banner') + \
+            (() if legacy else ('.updated', '.post-meta')):
         for tag in body.select(sel):
             tag.decompose()
     for c in body.find_all(string=lambda t: isinstance(t, Comment)):
@@ -1212,19 +1248,69 @@ def save_lastmod():
             f.write('\n')
 
 
-def file_date(rel):
+def file_date(rel, html=None):
     """Date de dernière modification du CONTENU d'une page : gardée tant que l'empreinte du texte ne change pas
-    (scripts/lastmod.json), sinon aujourd'hui."""
+    (scripts/lastmod.json), sinon aujourd'hui. html : contenu de la page s'il n'est pas encore écrit."""
     store = load_lastmod()
     try:
-        fp = content_fingerprint(read(rel))
+        if html is None:
+            html = read(rel)
+        fp = content_fingerprint(html)
     except Exception:
         return store.get(rel, {}).get('lastmod', TODAY)
     old = store.get(rel)
     if old and old.get('hash') == fp:
         return old['lastmod']
+    # Passage à la nouvelle empreinte (02/12/2026) : page inchangée selon l'ancienne, date gardée.
+    # Un changement des seules données structurées est alors repéré par scripts/check-dates.py (historique git).
+    if old and old.get('hash') == content_fingerprint(html, legacy=True):
+        old['hash'] = fp
+        return old['lastmod']
     store[rel] = {'hash': fp, 'lastmod': TODAY}
     return TODAY
+
+
+# Mention « Mis à jour le … » des pages traduites (02/12/2026) : la date réelle de la page traduite elle-même,
+# qui peut différer de celle de la page française (un texte traduit peut changer seul)
+UPDATED_LABEL = {'fr': 'Mis à jour le ', 'en': 'Updated on ', 'es': 'Actualizado el ', 'it': 'Aggiornato il ',
+                 'de': 'Aktualisiert am ', 'pt': 'Atualizado a ', 'nl': 'Bijgewerkt op '}
+MONTH_NAMES = {
+    'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+    'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+    'it': ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
+    'de': ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+    'pt': ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
+    'nl': ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
+}
+
+
+def updated_text(lang, iso, label=True):
+    """« Mis à jour le 2 décembre 2026 » dans la langue de la page (label=False : la date seule)."""
+    y, m, d = map(int, iso.split('-'))
+    mois = MONTH_NAMES[lang][m - 1]
+    date = {'fr': '%s %s %d' % ('1er' if d == 1 else d, mois, y), 'de': '%d. %s %d' % (d, mois, y),
+            'es': '%d de %s de %d' % (d, mois, y), 'pt': '%d de %s de %d' % (d, mois, y)}.get(lang, '%d %s %d' % (d, mois, y))
+    if not label:
+        return date
+    lab = UPDATED_LABEL[lang]
+    if lang == 'it' and d in (8, 11):
+        lab = "Aggiornato l'"
+    return lab + date
+
+
+def set_page_date(out, rel, lang):
+    """Aligne la mention visible et dateModified d'une page traduite sur la date réelle de son contenu."""
+    if 'class="updated"' not in out and '"dateModified"' not in out:
+        return out
+    d = file_date(rel, out)
+
+    def time_tag(m):
+        inner = m.group(3)
+        full = any(w.split()[0] in inner for w in UPDATED_LABEL.values())
+        return m.group(1) + d + m.group(2) + updated_text(lang, d, full) + m.group(4)
+    out = re.sub(r'(<p class="updated">(?:(?!</p>).)*?<time datetime=")[^"]*("[^>]*>)([^<]*)(</time>)', time_tag, out, flags=re.S)
+    return re.sub(r'("dateModified": ")[^"]*(")', lambda m: m.group(1) + d + m.group(2), out)
 
 
 def update_sitemap():
@@ -1436,6 +1522,9 @@ def export_source():
 
 def main():
     args = sys.argv[1:]
+    for a in args:
+        if a.startswith('--skip='):
+            SKIP.update(x.strip() for x in a[len('--skip='):].split(',') if x.strip())
     if '--export-source' in args:
         export_source()
         return 0
