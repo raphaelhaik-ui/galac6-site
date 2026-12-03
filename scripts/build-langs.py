@@ -1344,7 +1344,8 @@ def update_sitemap():
         kept.append(u)
     new = []
     for g in ('index', 'familles', 'tarifs', 'ecole', 'etranger', 'expat', 'dictee', 'annales', 'methode', 'soutien',
-              'brevet', 'calcul', 'fiches', 'donnees', 'art-eliott', 'art-tables', 'about', 'vote'):
+              'brevet', 'calcul', 'fiches', 'donnees', 'art-eliott', 'art-tables', 'about', 'vote',
+              'eleves', 'parents', 'questions'):
         alts = ''.join('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (l, SITE, page_path(g, l))
                        for l in group_langs(g))
         alts += '    <xhtml:link rel="alternate" hreflang="x-default" href="%s%s"/>\n' % (

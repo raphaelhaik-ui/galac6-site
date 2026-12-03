@@ -152,20 +152,28 @@
   "lastmod": "2026-11-19"
  },
  "de/ecole.html": {
-  "hash": "daaec5aba6b6efe2",
-  "lastmod": "2026-12-02"
+  "hash": "57c02b0b843dbac1",
+  "lastmod": "2026-12-03"
+ },
+ "de/eltern.html": {
+  "hash": "8d4c884bc0cb287f",
+  "lastmod": "2026-12-03"
  },
  "de/familles.html": {
   "hash": "7dbc92845073ef02",
   "lastmod": "2026-12-02"
+ },
+ "de/fragen.html": {
+  "hash": "09e6c7b760ceadcd",
+  "lastmod": "2026-12-03"
  },
  "de/franzoesischer-lehrplan.html": {
   "hash": "2f6480ac22bbdbe2",
   "lastmod": "2026-12-02"
  },
  "de/index.html": {
-  "hash": "5265f1bb10f0d0e5",
-  "lastmod": "2026-12-02"
+  "hash": "095aaf065a15a8f1",
+  "lastmod": "2026-12-03"
  },
  "de/international.html": {
   "hash": "385f6c2f9d820f4a",
@@ -174,6 +182,10 @@
  "de/lernmethode.html": {
   "hash": "5d0311c591e7563d",
   "lastmod": "2026-11-29"
+ },
+ "de/schueler.html": {
+  "hash": "11e6645a137bbe53",
+  "lastmod": "2026-12-03"
  },
  "de/tarifs.html": {
   "hash": "5de2c873813921c1",
@@ -188,7 +200,7 @@
   "lastmod": "2026-12-02"
  },
  "ecole.html": {
-  "hash": "6fd5912fd9c4e94d",
+  "hash": "1c674899157b6a65",
   "lastmod": "2026-12-03"
  },
  "ecoles-francaises-etranger.html": {
@@ -202,6 +214,10 @@
  "eleves-testeurs.html": {
   "hash": "8d18496b3f21d134",
   "lastmod": "2026-11-09"
+ },
+ "eleves.html": {
+  "hash": "04ce8d3546fb5283",
+  "lastmod": "2026-12-03"
  },
  "en/about.html": {
   "hash": "609419ae5dc09499",
@@ -240,12 +256,16 @@
   "lastmod": "2026-11-17"
  },
  "en/ecole.html": {
-  "hash": "8366d033b45b8cdb",
-  "lastmod": "2026-12-02"
+  "hash": "d6e6092b064d696b",
+  "lastmod": "2026-12-03"
  },
  "en/familles.html": {
   "hash": "171b11d5e29db405",
   "lastmod": "2026-11-29"
+ },
+ "en/faq.html": {
+  "hash": "d90b32f2d421b665",
+  "lastmod": "2026-12-03"
  },
  "en/french-curriculum-abroad.html": {
   "hash": "4f65ddd6d7cac9e4",
@@ -264,16 +284,24 @@
   "lastmod": "2026-11-19"
  },
  "en/index.html": {
-  "hash": "6d123fce40dd1dca",
-  "lastmod": "2026-12-02"
+  "hash": "418508c06676f08f",
+  "lastmod": "2026-12-03"
  },
  "en/mental-math-online.html": {
   "hash": "007c4069bdb7261e",
   "lastmod": "2026-11-29"
  },
+ "en/parents.html": {
+  "hash": "9e77bb13a98c20a9",
+  "lastmod": "2026-12-03"
+ },
  "en/student-data.html": {
   "hash": "88a75a9b0502edeb",
   "lastmod": "2026-11-17"
+ },
+ "en/students.html": {
+  "hash": "f5e6f768768875e2",
+  "lastmod": "2026-12-03"
  },
  "en/tarifs.html": {
   "hash": "7fe0499b1e51d1a2",
@@ -287,17 +315,21 @@
   "hash": "330df2a964ac18e7",
   "lastmod": "2026-11-19"
  },
+ "es/alumnos.html": {
+  "hash": "8a57588f3a52a8a7",
+  "lastmod": "2026-12-03"
+ },
  "es/ecole.html": {
-  "hash": "63f7de2d9712ed75",
-  "lastmod": "2026-12-02"
+  "hash": "1c578d5b1819a384",
+  "lastmod": "2026-12-03"
  },
  "es/familles.html": {
   "hash": "8dc9fa16b5f3dfba",
   "lastmod": "2026-12-02"
  },
  "es/index.html": {
-  "hash": "aecda0968ca95b69",
-  "lastmod": "2026-12-02"
+  "hash": "41e45b727eb887ea",
+  "lastmod": "2026-12-03"
  },
  "es/international.html": {
   "hash": "4c642afe2b07ec3c",
@@ -306,6 +338,14 @@
  "es/metodo-pedagogico.html": {
   "hash": "3be12e00a1877d2f",
   "lastmod": "2026-11-29"
+ },
+ "es/padres.html": {
+  "hash": "c93f866987cb341e",
+  "lastmod": "2026-12-03"
+ },
+ "es/preguntas.html": {
+  "hash": "d6bf23849a74e85d",
+  "lastmod": "2026-12-03"
  },
  "es/programa-escolar-frances.html": {
   "hash": "a2f332b417e5588f",
@@ -336,7 +376,7 @@
   "lastmod": "2026-11-29"
  },
  "index.html": {
-  "hash": "3a56d5dd89334105",
+  "hash": "437ebe70b2a8c7f2",
   "lastmod": "2026-12-03"
  },
  "international.html": {
@@ -347,17 +387,25 @@
   "hash": "5dc5ba02a80d0112",
   "lastmod": "2026-11-19"
  },
+ "it/domande.html": {
+  "hash": "933f4eaf7de881eb",
+  "lastmod": "2026-12-03"
+ },
  "it/ecole.html": {
-  "hash": "3eb61ae01f4cd7af",
-  "lastmod": "2026-12-02"
+  "hash": "7255aea9e91a0c1c",
+  "lastmod": "2026-12-03"
  },
  "it/familles.html": {
   "hash": "690779469583cd7b",
   "lastmod": "2026-12-02"
  },
+ "it/genitori.html": {
+  "hash": "226c52ddafc0babe",
+  "lastmod": "2026-12-03"
+ },
  "it/index.html": {
-  "hash": "fbdcad2e3f93c459",
-  "lastmod": "2026-12-02"
+  "hash": "8b5060de49c815c8",
+  "lastmod": "2026-12-03"
  },
  "it/international.html": {
   "hash": "4ddb7f58a02c0ebf",
@@ -370,6 +418,10 @@
  "it/programma-scolastico-francese.html": {
   "hash": "29ad83fa4fd8bf98",
   "lastmod": "2026-12-02"
+ },
+ "it/studenti.html": {
+  "hash": "3c2e7359bb6491b0",
+  "lastmod": "2026-12-03"
  },
  "it/tarifs.html": {
   "hash": "e2b6d80e07c1ca84",
@@ -388,8 +440,8 @@
   "lastmod": "2026-11-19"
  },
  "nl/ecole.html": {
-  "hash": "0834bc00a0fb28a1",
-  "lastmod": "2026-12-02"
+  "hash": "659bc0730610ce3a",
+  "lastmod": "2026-12-03"
  },
  "nl/familles.html": {
   "hash": "a2d3aa916c96f89a",
@@ -400,24 +452,40 @@
   "lastmod": "2026-12-02"
  },
  "nl/index.html": {
-  "hash": "326aa356672f1aab",
-  "lastmod": "2026-12-02"
+  "hash": "31f1e03550d958b4",
+  "lastmod": "2026-12-03"
  },
  "nl/international.html": {
   "hash": "b12a3520f2d9f46f",
   "lastmod": "2026-11-09"
  },
+ "nl/leerlingen.html": {
+  "hash": "e9cf406cf400b8ad",
+  "lastmod": "2026-12-03"
+ },
  "nl/onderwijsmethode.html": {
   "hash": "d7801b2439405d6b",
   "lastmod": "2026-11-29"
+ },
+ "nl/ouders.html": {
+  "hash": "9afb1c8d938bce9b",
+  "lastmod": "2026-12-03"
  },
  "nl/tarifs.html": {
   "hash": "8655fcb2b9d74751",
   "lastmod": "2026-12-02"
  },
+ "nl/vragen.html": {
+  "hash": "e93646308c08b88d",
+  "lastmod": "2026-12-03"
+ },
  "oral-du-brevet.html": {
   "hash": "3daeb942da0e14c6",
   "lastmod": "2026-12-02"
+ },
+ "parents.html": {
+  "hash": "eb7c6765ebdca2f5",
+  "lastmod": "2026-12-03"
  },
  "primaire.html": {
   "hash": "2dad4fe1462911a4",
@@ -435,21 +503,25 @@
   "hash": "9f30228b5982e085",
   "lastmod": "2026-11-19"
  },
+ "pt/alunos.html": {
+  "hash": "b259365f3390c8a7",
+  "lastmod": "2026-12-03"
+ },
  "pt/curriculo-frances.html": {
   "hash": "3267488ac81f8c2f",
   "lastmod": "2026-12-02"
  },
  "pt/ecole.html": {
-  "hash": "7987b47e8ac67acd",
-  "lastmod": "2026-12-02"
+  "hash": "77820153a9d23cdc",
+  "lastmod": "2026-12-03"
  },
  "pt/familles.html": {
   "hash": "96bb1a6780edd040",
   "lastmod": "2026-12-02"
  },
  "pt/index.html": {
-  "hash": "6005f74c264a5d80",
-  "lastmod": "2026-12-02"
+  "hash": "8e19fbca14d66acb",
+  "lastmod": "2026-12-03"
  },
  "pt/international.html": {
   "hash": "cb2e9050531ebc88",
@@ -459,9 +531,21 @@
   "hash": "73b186b68ce70d0d",
   "lastmod": "2026-11-29"
  },
+ "pt/pais.html": {
+  "hash": "6cd6b9ae801adbed",
+  "lastmod": "2026-12-03"
+ },
+ "pt/perguntas.html": {
+  "hash": "01a1deb188a48cbd",
+  "lastmod": "2026-12-03"
+ },
  "pt/tarifs.html": {
   "hash": "e2a3cbb62b91a4e4",
   "lastmod": "2026-12-02"
+ },
+ "questions.html": {
+  "hash": "db510f6748dc67fb",
+  "lastmod": "2026-12-03"
  },
  "recherche.html": {
   "hash": "e5759c50c06d1d6a",

@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>AI platform for schools, official French curriculum | Galac6</title>
-<meta content="Galac6 extends your teaching into the home: it helps your pupils with your lessons and helps you plan and mark; you approve. Free 3-month pilot." name="description"/>
+<title>AI platform for schools, French curriculum | Galac6</title>
+<meta content="Galac6 extends your teaching into the home: it helps your pupils with your lessons and helps you plan and mark. Free 3-month pilot on 3 classes." name="description"/>
 <meta content="index, follow, max-image-preview:large" name="robots"/>
 <link href="https://galac6.io/en/ecole" rel="canonical"/>
 <!-- hreflang (généré par scripts/build-langs.py) -->
@@ -21,10 +21,10 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "FAQPage",
+      "@type": "WebPage",
       "@id": "https://galac6.io/en/ecole#webpage",
       "url": "https://galac6.io/en/ecole",
-      "name": "AI platform for schools, official French curriculum | Galac6",
+      "name": "AI platform for schools, French curriculum | Galac6",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://galac6.io/en/#website"
@@ -32,18 +32,7 @@
       "publisher": {
         "@id": "https://galac6.io/#organization"
       },
-      "description": "Galac6 extends your teaching into the home: it helps your pupils with your lessons and helps you plan and mark; you approve. Free 3-month pilot.",
-      "dateModified": "2026-12-02",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is students' data secure?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, it is a priority. Data is hosted in France, in Paris, and Galac6's main artificial intelligence is processed in Europe. Each account only sees what it is allowed to see: at school, only the student's teachers and school leadership can access their work. Galac6 platform administration accounts are protected by two-factor authentication, and passwords known to have leaked are refused. Data is never sold or used to train AIs, and a deleted account is erased within 30 days. A few services remain outside the European Union, such as hosting of the website: everything is detailed on the Student data page."
-          }
-        }
-      ]
+      "description": "Galac6 extends your teaching into the home: it helps your pupils with your lessons and helps you plan and mark. Free 3-month pilot on 3 classes."
     },
     {
       "@type": "BreadcrumbList",
@@ -82,7 +71,7 @@
 <meta content="Galac6" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
 
-<meta content="Galac6 for schools: your teaching, extended into the home" property="og:title"/>
+<meta content="Galac6 for schools: take back ownership of your teaching" property="og:title"/>
 <meta content="The learning path is yours: Galac6 helps your pupils at every step of your lessons, and helps you too. Free 3-month pilot, up to 3 classes." property="og:description"/>
 <meta content="https://galac6.io/en/ecole" property="og:url"/>
 <meta content="https://galac6.io/images/og-image-v2.jpg" property="og:image"/>
@@ -90,7 +79,7 @@
 <meta content="630" property="og:image:height"/>
 <meta content="Galac6, AI in the service of teaching." property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Galac6 for schools: your teaching, extended into the home" name="twitter:title"/>
+<meta content="Galac6 for schools: take back ownership of your teaching" name="twitter:title"/>
 <meta content="The learning path is yours: Galac6 helps your pupils at every step of your lessons, and helps you too. Free 3-month pilot, up to 3 classes." name="twitter:description"/>
 <meta content="https://galac6.io/images/og-image-v2.jpg" name="twitter:image"/>
 <meta content="Galac6, AI in the service of teaching." name="twitter:image:alt"/>
@@ -459,6 +448,90 @@
     .navbar-links a { white-space: nowrap; }
     @media (min-width: 901px) and (max-width: 1240px) { .navbar-links { gap: 1rem; } .navbar-links a { font-size: 0.82rem; } }
       .updated { color: var(--text-muted, #8a8aa3); font-size: 0.85rem; margin-top: 0.75rem; }
+    /* ─── Page École épurée (03/12/2026) ─── */
+    /* Fiche complète d'un élève (03/12/2026) */
+    .fe-wrap { margin-top: 64px; }
+    .fe-head { margin-bottom: 24px; }
+    .fe-h { font-size: clamp(1.35rem, 2.6vw, 1.8rem); }
+    .fe-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+    .fe-box { background: var(--bg-raised); border: 1px solid var(--border); border-radius: 14px; padding: 18px; min-width: 0; }
+    .fe-box h4 { font-size: .95rem; font-weight: 700; margin: 0 0 12px; }
+    .fe-bars { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .fe-bars li { display: grid; grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr) 5.2rem; align-items: center; gap: 10px; font-size: .88rem; }
+    .fe-sub { color: var(--text); line-height: 1.25; overflow-wrap: anywhere; }
+    .fe-bar { height: 10px; border-radius: 6px; background: #22223a; overflow: hidden; }
+    .fe-bar i { display: block; height: 100%; border-radius: 6px; }
+    .fe-bar i.a, .fe-k.a { background: #34d399; } .fe-bar i.c { background: #fbbf24; } .fe-bar i.r { background: #f87171; }
+    .fe-tag { font-size: .75rem; font-weight: 700; text-align: right; }
+    .fe-tag.a { color: #34d399; } .fe-tag.c { color: #fbbf24; } .fe-tag.r { color: #f87171; }
+    .fe-radar, .fe-line { display: block; width: 100%; height: auto; max-width: 380px; margin: 0 auto; overflow: visible; }
+    .fe-leg { display: flex; justify-content: center; gap: 18px; font-size: .82rem; color: var(--text-muted); margin-top: 6px; }
+    .fe-leg span { display: inline-flex; align-items: center; gap: 6px; }
+    .fe-k { display: inline-block; width: 18px; height: 0; border-top: 2px solid #a78bfa; }
+    .fe-k.cls { border-top: 2px dashed #8a8aa3; }
+    .fe-note { color: var(--text-muted); font-size: .82rem; margin: -6px 0 8px; }
+    .fe-up { color: #34d399; font-weight: 700; font-size: .95rem; text-align: center; margin-top: 4px; }
+    .fe-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .fe-steps li { display: grid; gap: 2px; padding: 12px 14px; border-radius: 12px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text-muted); font-size: .9rem; }
+    .fe-steps b { color: var(--text); font-size: .92rem; }
+    .fe-steps li:first-child { border-color: var(--primary); }
+    @media (max-width: 860px) { .fe-grid { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 420px) { .fe-bars li { grid-template-columns: minmax(0, 7.2rem) minmax(0, 1fr) 4.6rem; gap: 8px; font-size: .82rem; } .fe-box { padding: 14px; } }
+    .r-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .r-card { display: flex; flex-direction: column; gap: 12px; padding: 24px 20px; border-radius: 20px; background: var(--bg-card); border: 1px solid var(--border); }
+    .r-src { font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--primary-light); }
+    .r-fact { font-size: 1.08rem; font-weight: 700; line-height: 1.4; flex: 1; }
+    .r-us { display: flex; gap: 8px; align-items: flex-start; color: var(--text-muted); font-size: .92rem; padding-top: 12px; border-top: 1px solid var(--border); }
+    .r-us .ico { flex: none; width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: #34d399; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .r-refs { text-align: center; color: var(--text-muted); font-size: .85rem; margin-top: 1.25rem; line-height: 2; }
+    .r-refs a { color: var(--text-muted); text-decoration: underline; }
+    @media (max-width: 1000px) { .r-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .r-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; } .r-card { padding: 20px 18px; } }
+    .x-hero { position: relative; overflow: hidden; }
+    .x-hero::before { content: ""; position: absolute; left: 50%; top: -30%; width: 80%; height: 120%; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(124,92,252,0.22), transparent); pointer-events: none; }
+    .x-hero-in { position: relative; min-height: calc(100svh - var(--g6-banner-h, 0px) - 86px); display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding-block: clamp(56px, 13vh, 140px) 56px; }
+    .x-kw { font-size: 1rem; font-weight: 700; color: var(--primary-light); line-height: 1.4; max-width: 46ch; }
+    .x-slogan { font-size: clamp(2.6rem, 7.4vw, 5.4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.02; margin: 0; max-width: 17ch; text-wrap: balance; }
+    .x-line { font-size: clamp(1.1rem, 2.2vw, 1.3rem); color: var(--text-muted); margin-top: 1.1rem; max-width: 46ch; }
+    .x-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 2rem; }
+    .x-btn { min-height: 56px; padding: 0 26px; font-size: 1.05rem; }
+    .x-note { color: var(--text-muted); font-size: .88rem; margin-top: 1rem; }
+    .x-video { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 1rem; padding: 0; background: none; border: 0; color: var(--text); font: inherit; font-size: .95rem; font-weight: 600; cursor: pointer; }
+    .x-play { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--g1), var(--g2)); }
+    .x-play svg { width: 14px; height: 14px; margin-left: 2px; }
+    .x-video:hover span:last-child { text-decoration: underline; }
+    .x-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .x-tile { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 28px 16px; border-radius: 24px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-align: center; text-decoration: none; transition: border-color .2s, transform .2s; }
+    .x-tile:hover { border-color: var(--primary); transform: translateY(-3px); text-decoration: none; }
+    .x-tile b { font-size: 1.1rem; line-height: 1.3; text-wrap: balance; }
+    .x-halo { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: radial-gradient(circle at 30% 30%, #8b7bff, #5b3fd6 60%, #2a1d6b); box-shadow: 0 20px 50px -18px rgba(124,92,252,.9); }
+    .x-halo .ico { width: 38px; height: 38px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .x-five { list-style: none; padding: 0; margin: 0; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .x-five li { display: flex; }
+    .x-five .x-tile { width: 100%; justify-content: flex-start; }
+    .x-tile small { color: var(--text-muted); font-size: .9rem; line-height: 1.45; text-wrap: balance; }
+    .x-tile.x-key { border-color: var(--primary); background: linear-gradient(180deg, rgba(124,92,252,.16), var(--bg-card)); }
+    @media (max-width: 1100px) { .x-five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 760px) { .x-five { grid-template-columns: repeat(2, minmax(0, 1fr)); } .x-five li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+    @media (max-width: 640px) { .x-tile small { font-size: .82rem; } }
+    .x-more { text-align: center; margin-top: 1.5rem; }
+    .x-more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+    .x-dialog { margin: auto; width: min(920px, 94vw); padding: 52px 0 0; border: 1px solid var(--border-strong); border-radius: 18px; background: var(--bg-card); color: var(--text); }
+    .x-dialog::backdrop { background: rgba(5,5,12,.8); }
+    .x-dialog .video-box { margin: 0; max-width: none; border-radius: 0; border: 0; }
+    .x-close { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(11,11,20,.8); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; }
+    .x-dialog .video-note { padding: 10px 16px; margin: 0; }
+    @media (prefers-reduced-motion: reduce) { .x-tile, .x-tile:hover { transition: none; transform: none; } }
+    @media (max-width: 900px) { .x-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) {
+      .x-hero-in { min-height: 0; padding-block: 36px 44px; }
+      .x-btn { width: 100%; }
+      .x-tiles { gap: 10px; }
+      .x-tile { padding: 20px 10px; border-radius: 20px; }
+      .x-tile b { font-size: .98rem; }
+      .x-halo { width: 60px; height: 60px; } .x-halo .ico { width: 28px; height: 28px; }
+    }
+
   </style>
 <!-- Meta Pixel (Facebook) - charge apres consentement -->
 <script defer="" src="/meta-pixel.js"></script>
@@ -554,7 +627,7 @@
       footer .footer-badges { row-gap: 0 !important; }
     }
   </style>
-<script>window.G6_DYN = {"title": "AI platform for schools, official French curriculum | Galac6", "devis": "Request a quote", "pilote": "Become a pilot school", "demo": "Request a demo", "quickErr": "Enter a full email address and the name of your school.", "sending": "Sending…", "ok": "Thank you, your request has been sent. We will get back to you as soon as possible at the address you gave.", "fail": "Your request could not be sent. Please try again in a moment, or write to us at <a href=\"mailto:hello@galac6.io\">hello@galac6.io</a>."};</script>
+<script>window.G6_DYN = {"title": "AI platform for schools, French curriculum | Galac6", "devis": "Request a quote", "pilote": "Become a pilot school", "demo": "Request a demo", "quickErr": "Enter a full email address and the name of your school.", "sending": "Sending…", "ok": "Thank you, your request has been sent. We will get back to you as soon as possible at the address you gave.", "fail": "Your request could not be sent. Please try again in a moment, or write to us at <a href=\"mailto:hello@galac6.io\">hello@galac6.io</a>."};</script>
 <script>window.G6_COOKIE_TXT = {"texte": "We would like to measure visits to this site (Google Analytics) and the results of our ads (Google Ads, Meta). These services set cookies and are only loaded if you agree. You can change your mind at any time with the “Manage cookies” link at the bottom of each page.", "plus": "Learn more", "refuser": "Refuse all", "perso": "Customise", "accepter": "Accept all", "titrePerso": "Choose your cookies", "audienceTitre": "Audience measurement", "audienceTexte": "Google Analytics: counts visits and the pages viewed, to improve the site.", "pubTitre": "Advertising", "pubTexte": "Google Ads and Meta (Facebook, Instagram): measure the results of our ads.", "enregistrer": "Save my choices", "necessaires": "The site also remembers your language and this choice on your device (required, no consent needed).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -608,119 +681,79 @@
 <symbol id="i-school" viewbox="0 0 24 24"><path d="M3 10l9-5 9 5-9 5-9-5z"></path><path d="M7 12.2V17c1.4 1.3 3 2 5 2s3.6-.7 5-2v-4.8"></path><path d="M21 10v5"></path></symbol>
 <symbol id="i-globe" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.6 5.7 3.6 9s-1.1 6.3-3.6 9c-2.5-2.7-3.6-5.7-3.6-9S9.5 5.7 12 3z"></path></symbol>
 <symbol id="i-flag" viewbox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"></path></symbol>
+<symbol id="i-play" viewbox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"></path></symbol>
 <symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
 <!-- Symboles des cases du tableau de bord : acquis, en cours, à revoir -->
 <symbol id="hm-a" viewbox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></symbol>
 <symbol id="hm-c" viewbox="0 0 24 24"><circle cx="12" cy="12" r="7"></circle><path d="M12 5v14"></path></symbol>
 <symbol id="hm-r" viewbox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.7"></path><path d="M4 4v4.5h4.5"></path></symbol>
 </svg>
-<!-- ═══ 1. HAUT DE PAGE : VOTRE COURS AU CENTRE, LE PARCOURS EST LE VÔTRE (17/11/2026) ═══ -->
-<div class="e-hero">
-<div class="wrap e-hero-grid">
-<div class="e-hero-text">
-<p class="eyebrow" style="margin-bottom:0">Teachers, school leaders, schools</p>
-<h1>The AI platform for schools, on the official French curriculum: <span class="grad">your teaching, extended into the home</span></h1>
-<p class="sub">Your lessons, your exercises, your tests: the learning path is yours. Galac6 (galac6.io) helps your pupils at every step, and helps you too.</p>
-<p class="updated"><time datetime="2026-12-02">Updated on 2 December 2026</time></p>
-<div class="e-cta">
-<a class="btn btn-primary" data-type="devis" href="#devis">Request a quote</a>
-<a class="btn btn-outline" href="/profs-testeurs" hreflang="fr">Try it as a teacher</a>
+<!-- ═══ 1. HAUT DE PAGE ÉPURÉ (03/12/2026) : une promesse, deux boutons ═══ -->
+<div class="x-hero">
+<div class="wrap x-hero-in">
+<h1 class="x-slogan">Take back ownership of your <span class="grad">teaching.</span></h1>
+<p class="x-line">Your lessons, your teaching, an innovative view of your class and an AI tutor so your pupils succeed in your tests.</p>
+<div class="x-btns">
+<a class="btn btn-primary x-btn" data-type="pilote" href="#devis">Become a pilot school</a>
+<a class="btn btn-outline x-btn" href="/profs-testeurs" hreflang="fr">Try it as a teacher</a>
 </div>
-<p class="e-pilot"><strong>Schools: free 3-month pilot, up to 3 classes, no commitment.</strong> Then, pricing on quote. <a href="#pilote-etapes">How the pilot works</a></p>
-<form aria-label="Be contacted" class="quick" data-where="haut de page" id="quick-top" novalidate="">
-<p class="quick-title">Ask us to get back to you</p>
-<div class="quick-row">
-<label class="sr" for="qt-email">Work email</label>
-<input autocomplete="email" data-ph-en="Work email" id="qt-email" placeholder="Work email" type="email"/>
-<label class="sr" for="qt-etab">School</label>
-<input autocomplete="organization" data-ph-en="School" id="qt-etab" placeholder="School" type="text"/>
-<button class="btn btn-outline" type="submit">Send</button>
-</div>
-<p class="quick-msg" hidden="" role="status"></p>
-</form>
-</div>
-<!-- Le parcours du professeur : chaque étape part de son cours ; Galac6 aide l'élève et le professeur -->
-<aside aria-labelledby="path-k" class="e-path">
-<p class="eyebrow" id="path-k">The path of your lessons</p>
-<ol>
-<li><b>Your lesson</b><span>You share it with the class: it becomes the basis of all the work.</span></li>
-<li><b>Learning it</b><span>Galac6 quizzes each pupil on your lesson and shows them what they still need to learn.</span></li>
-<li><b>Your exercises</b><span>You set them as homework. Galac6 helps pupils with questions, without giving them the answer.</span></li>
-<li><b>The test</b><span>Pupils prepare for it from your lesson. Galac6 helps you mark; you decide.</span></li>
-</ol>
-</aside>
+<p class="x-note">Free 3-month pilot, up to 3 classes, no commitment.</p>
+<button aria-label="Play the demo video" class="x-video" id="video-play" type="button"><span aria-hidden="true" class="x-play"><svg viewbox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"></path></svg></span><span>Watch the demo</span></button>
 </div>
 </div>
-<!-- ═══ 2. TOUT AU LONG DU PARCOURS : POUR VOUS ET POUR VOS ÉLÈVES (repris du 1-page écoles, 17/11/2026) ═══ -->
-<section class="section" id="promesses">
+<!-- ═══ 2. CE QUE DIT LA RECHERCHE (03/12/2026) : chaque étude, puis ce que Galac6 en fait. Sources vérifiables uniquement ═══ -->
+<section class="section" id="recherche">
 <div class="wrap">
 <div class="sec-head center">
-<p class="eyebrow">All along the path</p>
-<h2 class="h2">Galac6 helps you and your pupils</h2>
+<p class="eyebrow">What the research says</p>
+<h2 class="h2">Evidence-based teaching</h2>
 </div>
-<div class="duo">
-<div>
-<h3 class="duo-k">For teachers</h3>
-<ul class="fam-list">
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></span><div><b>Share your lessons</b><span>Your pupils find them in Galac6: at home, the AI helps them and explains your lessons.</span></div></li>
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-quiz"></use></svg></span><div><b>Plan</b><span>Creation assistants help you improve lessons and exercises, and turn them into homework and tests.</span></div></li>
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-paper"></use></svg></span><div><b>Mark</b><span>Paper or online work: Galac6 suggests the mark and explains each mistake; you decide.</span></div></li>
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-target"></use></svg></span><div><b>Intervention and differentiation</b><span>Every pupil tracked topic by topic, and tailored homework for each, checked by you before sending.</span></div></li>
-</ul>
+<div class="r-grid">
+<article class="r-card">
+<p class="r-src">Bloom, 1984</p>
+<p class="r-fact">A pupil with a one-to-one tutor outperforms 98% of pupils in a conventional class.</p>
+<p class="r-us"><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span>In Galac6: an AI tutor for every pupil, on your lesson.</span></p>
+</article>
+<article class="r-card">
+<p class="r-src">Kestin et al., Harvard, 2025</p>
+<p class="r-fact">Guided by an AI tutor built on teaching principles, students learned more than twice as much as in active-learning lessons.</p>
+<p class="r-us"><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span>In Galac6: a patient tutor that guides with questions.</span></p>
+</article>
+<article class="r-card">
+<p class="r-src">Roediger and Karpicke, 2006</p>
+<p class="r-fact">Testing yourself on a lesson helps you remember it longer than rereading it.</p>
+<p class="r-us"><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span>In Galac6: pupils are quizzed on their lesson, then practise.</span></p>
+</article>
+<article class="r-card">
+<p class="r-src">Black and Wiliam, 1998</p>
+<p class="r-fact">Knowing where each pupil stands, and adjusting your teaching accordingly, clearly raises the whole class.</p>
+<p class="r-us"><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><span>In Galac6: you see each pupil, topic by topic.</span></p>
+</article>
 </div>
-<div>
-<h3 class="duo-k">For your pupils, at home</h3>
-<ul class="fam-list">
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-help"></use></svg></span><div><b>Get help</b><span>A Socratic chat that draws on your lessons and guides pupils with questions.</span></div></li>
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-quiz"></use></svg></span><div><b>Learn the lesson</b><span>Galac6 quizzes pupils on your lesson and shows what they still need to learn.</span></div></li>
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg></span><div><b>Prepare for tests</b><span>A pathway up to test day, built on your lessons: lesson, exercises, mock test.</span></div></li>
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-calc"></use></svg></span><div><b>Practise, sit a mock exam</b><span>Over 2,000 marked French dictations, mental maths and over 400 official exam papers, including over 200 brevet and bac past papers.</span></div></li>
-</ul>
-</div>
-</div>
-<!-- Le constat : temps de préparation et de correction (DEPP, document de travail 2025-E06, tableau 7, second degré, temps plein) -->
-<aside aria-labelledby="constat-k" class="e-stat mid">
-<p class="eyebrow" id="constat-k">The problem</p>
-<p class="e-stat-lead">In French secondary schools, per week</p>
-<p class="e-stat-num"><span class="grad">15.5 hours</span></p>
-<p class="e-stat-cap">planning lessons, homework and tests, and marking, on top of 19 hours of teaching.*</p>
-<p class="e-stat-txt">That is where a teacher's time goes, outside the classroom. Too little is left for intervention and differentiation: the struggling pupil waits their turn, and the strong pupil gets bored.</p>
-<p class="e-stat-src">* Averages, full-time teachers in France. Source: <a href="https://www.education.gouv.fr/depp/le-temps-de-travail-des-enseignants-467782" rel="noopener" target="_blank">DEPP (French Ministry of Education), November 2025</a> (in French).</p>
-</aside>
+<p class="r-refs">Sources: <a href="https://doi.org/10.3102/0013189X013006004" rel="noopener" target="_blank">Bloom, 1984</a> · <a href="https://doi.org/10.1038/s41598-025-97652-6" rel="noopener" target="_blank">Kestin et al., 2025</a> · <a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x" rel="noopener" target="_blank">Roediger and Karpicke, 2006</a> · <a href="https://doi.org/10.1080/0969595980050102" rel="noopener" target="_blank">Black and Wiliam, 1998</a></p>
 </div>
 </section>
-<!-- ═══ 2 bis. UN EXEMPLE : LA REMÉDIATION EN TROIS JOURS (repris du 1-page écoles) ═══ -->
-<section class="section" id="exemple">
+<!-- ═══ 3. COMMENT GALAC6 L'APPLIQUE DANS VOTRE CLASSE (quatre tuiles) ═══ -->
+<section class="section" id="fonctionnalites">
 <div class="wrap">
-<div class="sec-head center">
-<p class="eyebrow">An example</p>
-<h2 class="h2">Intervention in three days</h2>
-</div>
-<ol class="e-steps">
-<li>
-<span class="s-icon"><svg aria-hidden="true" viewbox="0 0 64 64"><rect fill="url(#gx)" height="50" rx="6" width="36" x="10" y="6"></rect><g stroke="#fff" stroke-linecap="round" stroke-opacity="0.9" stroke-width="4"><path d="M18 20H38"></path><path d="M18 30H38"></path><path d="M18 40H30"></path></g><circle cx="46" cy="46" fill="url(#gx2)" r="13"></circle><path d="M40 46l4 4 8-8" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg></span>
-<b>Monday</b>
-<span>A test on paper: Galac6 marks the photographed scripts, you approve the marks.</span>
-</li>
-<li>
-<span class="s-icon"><svg aria-hidden="true" viewbox="0 0 64 64"><rect fill="url(#gx)" height="15" rx="4" width="15" x="6" y="6"></rect><rect fill="url(#gx2)" height="15" opacity="0.6" rx="4" width="15" x="25" y="6"></rect><rect fill="url(#gx)" height="15" rx="4" width="15" x="44" y="6"></rect><rect fill="url(#gx2)" height="15" opacity="0.6" rx="4" width="15" x="6" y="25"></rect><rect fill="url(#gx)" height="15" rx="4" width="15" x="25" y="25"></rect><rect fill="url(#gx2)" height="15" opacity="0.35" rx="4" width="15" x="44" y="25"></rect><rect fill="url(#gx)" height="15" rx="4" width="15" x="6" y="44"></rect><rect fill="url(#gx2)" height="15" opacity="0.35" rx="4" width="15" x="25" y="44"></rect><rect fill="url(#gx)" height="15" rx="4" width="15" x="44" y="44"></rect></svg></span>
-<b>Tuesday</b>
-<span>The class dashboard shows who needs to revisit the topic. You know what to reteach.</span>
-</li>
-<li>
-<span class="s-icon"><svg aria-hidden="true" viewbox="0 0 64 64"><circle cx="32" cy="32" fill="url(#gx)" opacity="0.35" r="26"></circle><circle cx="32" cy="32" fill="url(#gx)" opacity="0.65" r="17"></circle><circle cx="32" cy="32" fill="url(#gx2)" r="8"></circle></svg></span>
-<b>Wednesday</b>
-<span>Tailored homework for each pupil: work on weak points or build on strengths. Checked by you.</span>
-</li>
+<div class="sec-head center"><p class="eyebrow">In your classroom</p><h2 class="h2">What Galac6 gives you</h2></div>
+<ol class="x-tiles x-five">
+<li><a class="x-tile" href="/guide-prof" hreflang="fr"><span class="x-halo"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></span><b>An AI assistant for your lessons</b><small>It improves them and makes suggestions.</small></a></li>
+<li><a class="x-tile" href="/guide-prof" hreflang="fr"><span class="x-halo"><svg aria-hidden="true" class="ico"><use href="#i-quiz"></use></svg></span><b>An AI assistant for your assessments</b><small>Exercises, multiple-choice questions, quizzes, assessments and class tests.</small></a></li>
+<li><a class="x-tile" href="/corriger-copies-ia" hreflang="fr"><span class="x-halo"><svg aria-hidden="true" class="ico"><use href="#i-paper"></use></svg></span><b>An AI assistant for marking papers</b><small>It suggests the marking, you approve.</small></a></li>
+<li><a class="x-tile" href="#tableau-de-bord"><span class="x-halo"><svg aria-hidden="true" class="ico"><use href="#i-chart"></use></svg></span><b>An innovative view of every class and every pupil</b><small>To put meaning back at the heart of teaching.</small></a></li>
+<li><a class="x-tile x-key" href="/en/teaching-method"><span class="x-halo"><svg aria-hidden="true" class="ico"><use href="#i-target"></use></svg></span><b>Differentiation and remediation</b><small>Tailored exercises for every pupil.</small></a></li>
 </ol>
+<p class="x-more"><a href="/en/student-data">Data hosted in France, AI processed in Europe: our commitments →</a></p>
 </div>
 </section>
-<!-- ═══ 3. TABLEAU DE BORD DE CLASSE (exemple, données fictives) ═══ -->
+<!-- ═══ 4. L'EXEMPLE : LE TABLEAU DE BORD DE LA CLASSE ═══ -->
 <section class="section" id="tableau-de-bord">
 <div class="wrap">
 <div class="sec-head center">
-<p class="eyebrow">The class dashboard</p>
-<h2 class="h2">The whole class, topic by topic</h2>
+<p class="eyebrow">A real example</p>
+<h2 class="h2">The result: the whole class, topic by topic</h2>
+<p class="lead">Every pupil practises on your lesson. You see at a glance what has been mastered and what needs revisiting in class.</p>
 </div>
 <div class="heat-wrap">
 <div class="m-head">
@@ -754,99 +787,82 @@
 <span><i class="lg c"><svg aria-hidden="true" class="hm"><use href="#hm-c"></use></svg></i><span>In progress</span></span>
 <span><i class="lg r"><svg aria-hidden="true" class="hm"><use href="#hm-r"></use></svg></i><span>To review</span></span>
 </div>
-<div class="insight">
-<div><b>Topic to go over again in class</b><span>Algebra: six pupils out of eight are still "to review".</span></div>
-<div><b>Pupils to support</b><span>Two pupils have three or more topics to review.</span></div>
-<div><b>Where to step in first</b><span>Algebra, before the test on the next chapter.</span></div>
 </div>
+<!-- Vision complète d'un élève (03/12/2026) : données fictives, cohérentes avec la ligne de Tom dans le tableau ci-dessus -->
+<div class="fe-wrap" id="fiche-eleve">
+<div class="sec-head center fe-head">
+<h3 class="h2 fe-h">And every pupil, in full</h3>
+<p class="lead">For each pupil: their subjects, their topics and their progress, so you can decide on next steps.</p>
 </div>
+<div class="heat-wrap fe-card">
+<div class="m-head">
+<div><strong>Pupil profile · Tom · Year 9 B</strong><small>Every subject, topic by topic</small></div>
+<span class="example">Example · fictional data</span>
 </div>
+<div class="fe-grid">
+<section aria-labelledby="fe-b1" class="fe-box">
+<h4 id="fe-b1">All their subjects</h4>
+<ul class="fe-bars"><li><span class="fe-sub">French</span><span class="fe-bar"><i class="a" style="width:74%"></i></span><span class="fe-tag a">Mastered</span></li><li><span class="fe-sub">History-geography</span><span class="fe-bar"><i class="c" style="width:66%"></i></span><span class="fe-tag c">In progress</span></li><li><span class="fe-sub">English</span><span class="fe-bar"><i class="c" style="width:61%"></i></span><span class="fe-tag c">In progress</span></li><li><span class="fe-sub">Biology</span><span class="fe-bar"><i class="a" style="width:70%"></i></span><span class="fe-tag a">Mastered</span></li><li><span class="fe-sub">Physics-chemistry</span><span class="fe-bar"><i class="c" style="width:47%"></i></span><span class="fe-tag c">In progress</span></li><li><span class="fe-sub">Maths</span><span class="fe-bar"><i class="r" style="width:36%"></i></span><span class="fe-tag r">To review</span></li></ul>
 </section>
-<!-- ═══ 4. FONCTIONNALITÉS POUR LES PROFESSEURS ═══ -->
-<section class="section" id="fonctionnalites">
-<div class="wrap">
-<div class="sec-head center">
-<p class="eyebrow">Features for teachers</p>
-<h2 class="h2">What you can do with Galac6</h2>
-</div>
-<div class="pfeat">
-<div><svg aria-hidden="true" class="ico"><use href="#i-quiz"></use></svg><strong>Teacher quizzes and assignments</strong><span>Ready in a few minutes from your lessons, your instructions or your pasted worksheet. You review and approve every question.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-paper"></use></svg><strong>Dictations, including on paper</strong><span>Over 2,000 dictations read aloud and marked by Galac6, including extracts from great authors, online or on photographed paper copies. And tailored dictations, built on each pupil's own mistakes.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-check"></use></svg><strong>AI marking for you to approve</strong><span>Work handed in online is marked instantly, paper copies are scanned: Galac6 suggests the correction and the mark, you have the final say.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-calc"></use></svg><strong>Mental maths led by the teacher</strong><span>With MuscuMath, you choose the series for the class, or a tailored series for each pupil.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg><strong>Official past papers</strong><span>Over 400 official exam papers: brevet, French bac, maths bac, course aux nombres, Concours général, including over 250 maths papers.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-chart"></use></svg><strong>Every mark compared with the class</strong><span>The averages of every pupil and every class, always up to date, to place a pupil at a glance.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-mail"></use></svg><strong>Daily summary</strong><span>An email every day: late work, pupils dropping off, progress.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-trend"></use></svg><strong>Pupils making progress</strong><span>Those moving forward, so you can encourage them at the right moment.</span></div>
-<div><svg aria-hidden="true" class="ico"><use href="#i-building"></use></svg><strong>School leadership view</strong><span>All the classes in the school at a glance.</span></div>
-</div>
-<div class="e-cta" style="justify-content: center; margin-top: 32px;">
-<a class="btn btn-primary" data-type="demo" href="#devis">Request a demo</a>
-<a class="btn btn-outline" href="/guide-prof" hreflang="fr">Read the teacher guide</a>
-</div>
-</div>
+<section aria-labelledby="fe-b2" class="fe-box">
+<h4 id="fe-b2">Their maths topics</h4>
+<svg aria-labelledby="fe-r-t fe-r-d" class="fe-radar" role="img" viewbox="0 0 320 300">
+<title id="fe-r-t">Tom's maths topics, compared with the class</title>
+<desc id="fe-r-d">Tom (fictional data) is in progress on negative numbers and proportionality, and needs to review fractions, Pythagoras, algebra and equations. The class average is higher on every topic.</desc>
+<polygon fill="none" points="160.0,125.0 181.7,137.5 181.7,162.5 160.0,175.0 138.3,162.5 138.3,137.5" stroke="#2c2c48" stroke-width="1"></polygon><polygon fill="none" points="160.0,100.0 203.3,125.0 203.3,175.0 160.0,200.0 116.7,175.0 116.7,125.0" stroke="#2c2c48" stroke-width="1"></polygon><polygon fill="none" points="160.0,75.0 225.0,112.5 225.0,187.5 160.0,225.0 95.0,187.5 95.0,112.5" stroke="#2c2c48" stroke-width="1"></polygon><polygon fill="none" points="160.0,50.0 246.6,100.0 246.6,200.0 160.0,250.0 73.4,200.0 73.4,100.0" stroke="#2c2c48" stroke-width="1"></polygon><line stroke="#2c2c48" stroke-width="1" x1="160" x2="160.0" y1="150" y2="50.0"></line><line stroke="#2c2c48" stroke-width="1" x1="160" x2="246.6" y1="150" y2="100.0"></line><line stroke="#2c2c48" stroke-width="1" x1="160" x2="246.6" y1="150" y2="200.0"></line><line stroke="#2c2c48" stroke-width="1" x1="160" x2="160.0" y1="150" y2="250.0"></line><line stroke="#2c2c48" stroke-width="1" x1="160" x2="73.4" y1="150" y2="200.0"></line><line stroke="#2c2c48" stroke-width="1" x1="160" x2="73.4" y1="150" y2="100.0"></line>
+<polygon fill="none" points="160.0,72.0 220.6,115.0 213.7,181.0 160.0,180.0 108.0,180.0 112.4,122.5" stroke="#8a8aa3" stroke-dasharray="4 4" stroke-width="1.5"></polygon>
+<polygon fill="rgba(124,92,252,.28)" points="160.0,95.0 181.7,137.5 186.0,165.0 160.0,170.0 112.4,177.5 138.3,137.5" stroke="#a78bfa" stroke-width="2"></polygon>
+<circle cx="160.0" cy="95.0" fill="#a78bfa" r="3.5"></circle><circle cx="181.7" cy="137.5" fill="#a78bfa" r="3.5"></circle><circle cx="186.0" cy="165.0" fill="#a78bfa" r="3.5"></circle><circle cx="160.0" cy="170.0" fill="#a78bfa" r="3.5"></circle><circle cx="112.4" cy="177.5" fill="#a78bfa" r="3.5"></circle><circle cx="138.3" cy="137.5" fill="#a78bfa" r="3.5"></circle><text fill="#8a8aa3" font-size="11" text-anchor="middle" x="160.0" y="36.0">Negative numbers</text><text fill="#8a8aa3" font-size="11" text-anchor="start" x="262.2" y="95.0">Fractions</text><text fill="#8a8aa3" font-size="11" text-anchor="start" x="262.2" y="213.0">Pythagoras</text><text fill="#8a8aa3" font-size="11" text-anchor="middle" x="160.0" y="272.0">Algebra</text><text fill="#8a8aa3" font-size="11" text-anchor="end" x="57.8" y="213.0">Proportionality</text><text fill="#8a8aa3" font-size="11" text-anchor="end" x="57.8" y="95.0">Equations</text>
+</svg>
+<p class="fe-leg"><span><i class="fe-k tom"></i>Tom</span><span><i class="fe-k cls"></i>Class average</span></p>
 </section>
-<!-- ═══ 5. POUR VOS ÉLÈVES ET LEURS FAMILLES ═══ -->
-<section class="section" id="familles">
-<div class="wrap">
-<div class="fam">
-<div class="fam-text">
-<p class="eyebrow">For your pupils and their families</p>
-<h2 class="h2">Pupils think things through, parents follow along</h2>
-<p style="color: var(--text-muted);">To see how your pupils prepare for a class test, from the lesson to exercises suited to their level, read <a href="/en/teaching-method">Galac6's teaching method</a>.</p><a class="btn btn-outline" href="/en/familles">Galac6 for families</a>
-</div>
-<ul class="fam-list">
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-help"></use></svg></span><div><b>The opposite of ordinary AI</b><span>Your pupils do your homework on Galac6 and think for themselves: the AI asks them questions and never gives them the answer.</span></div></li>
-<li><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-family"></use></svg></span><div><b>Parents involved</b><span>Parents follow their child's progress, strengths and what they still need to work on.</span></div></li>
+<section aria-labelledby="fe-b3" class="fe-box">
+<h4 id="fe-b3">Their progress</h4>
+<p class="fe-note">Average score in quizzes on their lessons, out of 100</p>
+<svg aria-labelledby="fe-l-t fe-l-d" class="fe-line" role="img" viewbox="0 0 320 175">
+<title id="fe-l-t">Tom's progress over six weeks</title>
+<desc id="fe-l-d">Tom's average score in quizzes on his lessons (fictional data): 32, 35, 41, 44, 50 then 54 out of 100, from week 1 to week 6.</desc>
+<defs><lineargradient id="fe-g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".35"></stop><stop offset="1" stop-color="#34d399" stop-opacity="0"></stop></lineargradient></defs>
+<line stroke="#1e1e32" x1="34" x2="300" y1="150.0" y2="150.0"></line><text fill="#8a8aa3" font-size="10" text-anchor="end" x="28" y="154.0">0</text><line stroke="#1e1e32" x1="34" x2="300" y1="85.0" y2="85.0"></line><text fill="#8a8aa3" font-size="10" text-anchor="end" x="28" y="89.0">50</text><line stroke="#1e1e32" x1="34" x2="300" y1="20.0" y2="20.0"></line><text fill="#8a8aa3" font-size="10" text-anchor="end" x="28" y="24.0">100</text><polygon fill="url(#fe-g)" points="34.0,150 34.0,108.4 87.2,104.5 140.4,96.7 193.6,92.8 246.8,85.0 300.0,79.8 300.0,150"></polygon><polyline fill="none" points="34.0,108.4 87.2,104.5 140.4,96.7 193.6,92.8 246.8,85.0 300.0,79.8" stroke="#34d399" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></polyline><circle cx="34.0" cy="108.4" fill="#34d399" r="3.5"></circle><circle cx="87.2" cy="104.5" fill="#34d399" r="3.5"></circle><circle cx="140.4" cy="96.7" fill="#34d399" r="3.5"></circle><circle cx="193.6" cy="92.8" fill="#34d399" r="3.5"></circle><circle cx="246.8" cy="85.0" fill="#34d399" r="3.5"></circle><circle cx="300.0" cy="79.8" fill="#34d399" r="3.5"></circle><text fill="#8a8aa3" font-size="10" text-anchor="middle" x="34.0" y="168">S1</text><text fill="#8a8aa3" font-size="10" text-anchor="middle" x="87.2" y="168">S2</text><text fill="#8a8aa3" font-size="10" text-anchor="middle" x="140.4" y="168">S3</text><text fill="#8a8aa3" font-size="10" text-anchor="middle" x="193.6" y="168">S4</text><text fill="#8a8aa3" font-size="10" text-anchor="middle" x="246.8" y="168">S5</text><text fill="#8a8aa3" font-size="10" text-anchor="middle" x="300.0" y="168">S6</text>
+<text fill="#34d399" font-size="11" font-weight="700" text-anchor="end" x="300.0" y="69.8">54</text>
+</svg>
+<p class="fe-up">+22 points in six weeks</p>
+</section>
+<section aria-labelledby="fe-b4" class="fe-box fe-next">
+<h4 id="fe-b4">Next steps for him</h4>
+<ul class="fe-steps">
+<li><b>Remediation</b>tailored exercises on fractions and algebra</li>
+<li><b>Quiz</b>on Pythagoras, before the next class test</li>
+<li><b>Strength</b>proportionality is improving: worth encouraging</li>
 </ul>
+</section>
+</div>
+</div>
 </div>
 </div>
 </section>
-<!-- ═══ 6. VIDÉO DE DÉMONSTRATION ═══ -->
-<!-- RGPD : rien n'est chargé depuis YouTube avant le clic (domaine youtube-nocookie ensuite) -->
-<div class="section" id="video">
-<div class="wrap">
-<div class="sec-head center">
-<p class="eyebrow">Demo</p>
-<h2 class="h2">See Galac6 in action</h2>
-</div>
-<div class="video-box" id="video-box">
-<button aria-label="Play the demo video" class="video-play" id="video-play" type="button">
-<span aria-hidden="true" class="video-icon"><svg viewbox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"></path></svg></span>
-<span class="video-label">Play the demo (2 min)</span>
-</button>
-</div>
-<p class="video-note">The video is hosted by YouTube: it only loads when you click.</p>
-</div>
-</div>
-<!-- ═══ 7. LE PILOTE (seule gratuité du site) ═══ -->
 <div class="section" id="pilote-etapes">
 <div class="wrap">
 <div class="sec-head center">
 <p class="eyebrow">Free pilot, no commitment</p>
 <h2 class="h2">A free 3-month pilot, up to 3 classes</h2>
-<p class="lead">To try Galac6 in your school before you decide. Here is how it works.</p>
 </div>
 <ol class="e-steps four">
 <li>
 <span class="s-icon"><svg aria-hidden="true" viewbox="0 0 64 64"><rect fill="url(#gx)" height="30" rx="6" width="38" x="6" y="14"></rect><path d="M44 24 L58 16 v26 L44 34 z" fill="url(#gx2)"></path><circle cx="25" cy="27" fill="#fff" fill-opacity="0.9" r="6"></circle><path d="M15 41 c0-6 4-9 10-9 s10 3 10 9" fill="#fff" fill-opacity="0.9"></path></svg></span>
 <b>A 20-minute conversation</b>
-<span>We present Galac6 to you by video call.</span>
 </li>
 <li>
 <span class="s-icon"><svg aria-hidden="true" viewbox="0 0 64 64"><path d="M32 6 L58 20 H6 z" fill="url(#gx)"></path><rect fill="url(#gx2)" height="4" width="44" x="10" y="22"></rect><rect fill="url(#gx2)" height="20" rx="2" width="6" x="14" y="28"></rect><rect fill="url(#gx2)" height="20" rx="2" width="6" x="29" y="28"></rect><rect fill="url(#gx2)" height="20" rx="2" width="6" x="44" y="28"></rect><rect fill="url(#gx)" height="6" rx="2" width="48" x="8" y="50"></rect></svg></span>
 <b>Your school and up to 3 classes</b>
-<span>We open your school's space and up to 3 classes; school leaders invite the teachers.</span>
 </li>
 <li>
 <span class="s-icon"><svg aria-hidden="true" viewbox="0 0 64 64"><circle cx="18" cy="20" fill="url(#gx)" r="8"></circle><circle cx="46" cy="20" fill="url(#gx)" r="8"></circle><circle cx="32" cy="16" fill="url(#gx2)" r="9"></circle><path d="M4 50 c0-10 6-16 14-16 s14 6 14 16 z" fill="url(#gx)" opacity="0.8"></path><path d="M32 50 c0-10 6-16 14-16 s14 6 14 16 z" fill="url(#gx)" opacity="0.8"></path><path d="M17 52 c0-12 7-19 15-19 s15 7 15 19 z" fill="url(#gx2)"></path></svg></span>
 <b>3 months of use</b>
-<span>Your teachers use Galac6 with their classes; pupils join them with a code.</span>
 </li>
 <li>
 <span class="s-icon"><svg aria-hidden="true" viewbox="0 0 64 64"><rect fill="url(#gx)" height="52" rx="6" width="40" x="12" y="6"></rect><rect fill="url(#gx2)" height="10" rx="3" width="20" x="22" y="2"></rect><g stroke="#fff" stroke-linecap="round" stroke-opacity="0.9" stroke-width="4"><path d="M21 26 H43"></path><path d="M21 36 H43"></path></g><path d="M22 47 l5 5 l10 -11" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path></svg></span>
 <b>Review, then a quote</b>
-<span>We review the pilot together. If you continue, we send you a quote.</span>
 </li>
 </ol>
 <div class="e-cta" style="justify-content: center; margin-top: 36px;">
@@ -854,85 +870,6 @@
 </div>
 </div>
 </div>
-<!-- ═══ 8. CONFIDENTIALITÉ ET SÉCURITÉ (composant partagé : index, ecole, donnees-eleves) ═══ -->
-<div class="pp-section" id="confidentialite">
-<div class="pp-inner">
-<h2 class="pp-title">Privacy &amp; security</h2>
-<p class="pp-subtitle">Our commitments for students' data.</p>
-<ul class="pp-grid">
-<li class="pp-card">
-<span class="pp-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
-<span class="pp-text">Data hosted in France</span>
-</li>
-<li class="pp-card">
-<span class="pp-icon"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><circle cx="12" cy="3.5" r="1.4"></circle><circle cx="16.25" cy="4.64" r="1.4"></circle><circle cx="19.36" cy="7.75" r="1.4"></circle><circle cx="20.5" cy="12" r="1.4"></circle><circle cx="19.36" cy="16.25" r="1.4"></circle><circle cx="16.25" cy="19.36" r="1.4"></circle><circle cx="12" cy="20.5" r="1.4"></circle><circle cx="7.75" cy="19.36" r="1.4"></circle><circle cx="4.64" cy="16.25" r="1.4"></circle><circle cx="3.5" cy="12" r="1.4"></circle><circle cx="4.64" cy="7.75" r="1.4"></circle><circle cx="7.75" cy="4.64" r="1.4"></circle></svg></span>
-<span class="pp-text">AI processed in Europe</span>
-</li>
-<li class="pp-card">
-<span class="pp-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
-<span class="pp-text">In line with the GDPR</span>
-</li>
-<li class="pp-card">
-<span class="pp-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9.5"></circle><path d="M5.3 5.3l13.4 13.4"></path></svg></span>
-<span class="pp-text">Your data is never sold or used for advertising</span>
-</li>
-<li class="pp-card">
-<span class="pp-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span>
-<span class="pp-text">Only the student's teachers and school leadership see their work</span>
-</li>
-<li class="pp-card">
-<span class="pp-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3.5 6.5h17"></path><path d="M8.5 6.5V4.5a1.5 1.5 0 0 1 1.5-1.5h4a1.5 1.5 0 0 1 1.5 1.5v2"></path><path d="M5.5 6.5l1 13a1.5 1.5 0 0 0 1.5 1.5h8a1.5 1.5 0 0 0 1.5-1.5l1-13"></path><path d="M10 11v6M14 11v6"></path></svg></span>
-<span class="pp-text">Data deleted automatically after 2 years of inactivity</span>
-</li>
-</ul>
-<p class="pp-links">
-<a href="/privacy" hreflang="fr">Learn more</a>
-<a href="/en/student-data">Student data: the details</a>
-</p>
-</div>
-</div>
-<!-- ═══ FAQ SÉCURITÉ DES DONNÉES (reprise dans les données structurées FAQPage) ═══ -->
-<div class="section">
-<div class="wrap">
-<div class="sec-head center"><p class="eyebrow">Frequently asked questions</p><h2 class="h2">Data security</h2></div>
-<div class="faq">
-<details><summary>Is students' data secure?</summary><div class="ans"><p>Yes, it is a priority. <strong>Data is hosted in France</strong>, in Paris, and Galac6's main artificial intelligence is processed in Europe. Each account only sees what it is allowed to see: at school, only the student's teachers and school leadership can access their work. Galac6 platform administration accounts are protected by two-factor authentication, and passwords known to have leaked are refused. Data is never sold or used to train AIs, and a deleted account is erased within 30 days. A few services remain outside the European Union, such as hosting of the website: everything is detailed on the <a href="/en/student-data">Student data</a> page.</p></div></details>
-</div>
-</div>
-</div>
-<!-- ═══ 9. RESSOURCES ET PAGES LIÉES ═══ -->
-<section class="section" id="ressources">
-<div class="wrap">
-<div class="sec-head center">
-<p class="eyebrow">Going further</p>
-<h2 class="h2">Resources for teachers and schools</h2>
-</div>
-<div class="res-grid">
-<a class="res" href="/guide-prof" hreflang="fr"><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-book"></use></svg></span><span class="res-t"><b>Teacher guide</b><span>Share your course, prepare, mark, remediate.</span></span><svg aria-hidden="true" class="ico res-go"><use href="#i-arrow"></use></svg></a>
-<a class="res" href="/en/french-schools-abroad"><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-globe"></use></svg></span><span class="res-t"><b>French schools abroad</b><span>Our page dedicated to French schools outside France.</span></span><svg aria-hidden="true" class="ico res-go"><use href="#i-arrow"></use></svg></a>
-<a class="res" href="/en/french-schools-uk"><span class="pi"><svg aria-hidden="true" class="ico"><use href="#i-school"></use></svg></span><span class="res-t"><b>French schools in the United Kingdom</b><span>Galac6 for French schools in the United Kingdom.</span></span><svg aria-hidden="true" class="ico res-go"><use href="#i-arrow"></use></svg></a>
-</div>
-<div class="res-links">
-<a href="/en/french-dictation-online">Online French dictation, read aloud and marked by Galac6</a>
-<a href="/en/mental-math-online#professeurs">MuscuMath: mental maths led by the teacher</a>
-<a href="/en/brevet-bac-past-papers">The brevet and bac past papers available</a>
-
-<a href="/en/blog/pisa-2025-school-of-the-future" lang="en">PISA 2025 and the school of the future with AI</a>
-<a href="/en/blog/times-tables-online" lang="en">Times tables online for primary pupils</a>
-
-
-
-
-
-</div>
-</div>
-</section>
-<a class="intl-banner" href="/international">
-<svg aria-hidden="true" fill="none" height="34" stroke="#a5b4fc" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="34"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-<span class="intl-txt"><strong>Is your school outside France?</strong><span class="intl-sub">Vote for Galac6 to be adapted to your country's curriculum and language.</span></span>
-<span class="intl-cta">Vote for my country</span>
-</a>
-<!-- ═══ 10. DEMANDE DE DEVIS ═══ -->
 <section class="section" id="devis">
 <div class="wrap">
 <div class="sec-head">
@@ -1000,14 +937,6 @@
 </form>
 <aside class="side">
 <div class="card">
-<h3>What happens next</h3>
-<ol class="ticks" style="margin-top:8px">
-<li>We get back to you to understand your needs.</li>
-<li>We offer you a twenty-minute demo by video call.</li>
-<li>You receive a quote based on the number of pupils and the modules chosen.</li>
-</ol>
-</div>
-<div class="card">
 <h3>Always included</h3>
 <ul class="ticks" style="margin-top:8px">
 <li>Teacher, management and parent accounts included, with no limit</li>
@@ -1015,14 +944,16 @@
 <li>Onboarding and teacher training by video call in the first year</li>
 </ul>
 </div>
-<div class="card" style="border-color:var(--tint-line);background:var(--tint)">
-<h3>Pilot schools</h3>
-<p>Free 3-month pilot, up to 3 classes, no commitment.</p>
-</div>
 </aside>
 </div>
 </div>
 </section>
+<!-- Vidéo de démonstration : fenêtre ouverte au clic ; rien n'est chargé depuis YouTube avant (domaine youtube-nocookie ensuite) -->
+<dialog aria-label="Galac6 demo video" class="x-dialog" id="video-dialog">
+<button aria-label="Close the video" class="x-close" id="video-close" type="button">×</button>
+<div class="video-box" id="video-box"></div>
+<p class="video-note">The video is hosted by YouTube: it only loads when you click.</p>
+</dialog>
 </main>
 <!-- ═══ FOOTER ═══ -->
 <!-- intl-banner --><div class="g6-intl-banner" dir="ltr" id="g6-intl-banner" lang="en" role="note"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>Galac6 follows the French national curriculum, for French schools and families in France and abroad. Want Galac6 for your country’s curriculum? <a href="/international">Send a request →</a></span></div><script id="g6-banner-js">(function(){var b=document.getElementById('g6-intl-banner');if(!b)return;var r=document.documentElement;function h(){r.style.setProperty('--g6-banner-h',b.offsetHeight+'px');}h();if(window.ResizeObserver)new ResizeObserver(h).observe(b);else window.addEventListener('resize',h);})();</script><!-- /intl-banner -->
@@ -1030,6 +961,9 @@
 <div>Galac6. AI in the service of teaching</div>
 <div class="footer-badges">
 <a href="/en/about" style="color: var(--text-muted);">About</a>
+<a href="/guide-prof" hreflang="fr" style="color: var(--text-muted);">Teacher guide</a>
+<a href="/en/french-schools-abroad" style="color: var(--text-muted);">French schools abroad</a>
+<a href="/en/faq" style="color: var(--text-muted);">FAQ</a>
 <a href="/en/french-dictation-online" style="color: var(--text-muted);">French dictation online</a>
 <a href="/en/brevet-bac-past-papers" style="color: var(--text-muted);">Brevet and bac past papers</a>
 <a href="/en/ai-revision-notes" style="color: var(--text-muted);">AI revision sheets</a><a href="/en/teaching-method" style="color: var(--text-muted);">Teaching method</a>
@@ -1227,6 +1161,22 @@
 
     new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     render();
+  })();
+</script>
+<script>
+  // Vidéo de démonstration dans une fenêtre (le lecteur est inséré par le script de la page au même clic)
+  (function () {
+    var dlg = document.getElementById('video-dialog'), box = document.getElementById('video-box');
+    var btn = document.getElementById('video-play');
+    if (!dlg || !btn) return;
+    btn.addEventListener('click', function () {
+      if (typeof dlg.showModal === 'function') dlg.showModal();
+      else window.open('https://www.youtube-nocookie.com/embed/rZN_bw4C6hc?rel=0', '_blank', 'noopener');
+    });
+    function close() { box.innerHTML = ''; if (dlg.open) dlg.close(); }
+    document.getElementById('video-close').addEventListener('click', close);
+    dlg.addEventListener('close', function () { box.innerHTML = ''; });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
   })();
 </script>
 
