@@ -435,6 +435,18 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://galac6.io/eleves</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://galac6.io/eleves"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://galac6.io/eleves"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://galac6.io/parents</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://galac6.io/parents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://galac6.io/parents"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://galac6.io/questions</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://galac6.io/questions"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://galac6.io/questions"/>

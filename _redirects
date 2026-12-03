@@ -88,6 +88,8 @@
 /annales-brevet-bac      /annales-brevet-bac.html     200
 /methode-pedagogique     /methode-pedagogique.html    200
 /questions               /questions.html              200
+/eleves                  /eleves.html                 200
+/parents                 /parents.html                200
 # /pages traduites
 # Adresses en .html → adresses propres (301, généré par scripts/build-langs.py)
 /about.html                              /about                             301!
@@ -116,6 +118,8 @@
 /oral-du-brevet.html                     /oral-du-brevet                    301!
 /presentation-ecoles.html                /presentation-ecoles               301!
 /questions.html                          /questions                         301!
+/eleves.html                             /eleves                            301!
+/parents.html                            /parents                           301!
 /primaire.html                           /primaire                          301!
 /privacy.html                            /privacy                           301!
 /profs-testeurs.html                     /profs-testeurs                    301!
