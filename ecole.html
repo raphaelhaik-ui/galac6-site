@@ -450,9 +450,9 @@
     @media (max-width: 640px) { .r-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; } .r-card { padding: 20px 18px; } }
     .x-hero { position: relative; overflow: hidden; }
     .x-hero::before { content: ""; position: absolute; left: 50%; top: -30%; width: 80%; height: 120%; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(124,92,252,0.22), transparent); pointer-events: none; }
-    .x-hero-in { position: relative; min-height: calc(100svh - var(--g6-banner-h, 0px) - 86px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-block: 56px; }
+    .x-hero-in { position: relative; min-height: calc(100svh - var(--g6-banner-h, 0px) - 86px); display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding-block: clamp(56px, 13vh, 140px) 56px; }
     .x-kw { font-size: 1rem; font-weight: 700; color: var(--primary-light); line-height: 1.4; max-width: 46ch; }
-    .x-slogan { font-size: clamp(2.6rem, 7.4vw, 5.4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.02; margin-top: .7rem; max-width: 17ch; text-wrap: balance; }
+    .x-slogan { font-size: clamp(2.6rem, 7.4vw, 5.4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.02; margin: 0; max-width: 17ch; text-wrap: balance; }
     .x-line { font-size: clamp(1.1rem, 2.2vw, 1.3rem); color: var(--text-muted); margin-top: 1.1rem; max-width: 46ch; }
     .x-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 2rem; }
     .x-btn { min-height: 56px; padding: 0 26px; font-size: 1.05rem; }
@@ -648,8 +648,7 @@
   <!-- ═══ 1. HAUT DE PAGE ÉPURÉ (03/12/2026) : une promesse, deux boutons ═══ -->
   <div class="x-hero">
     <div class="wrap x-hero-in">
-      <h1 class="x-kw">Galac6 (galac6.io), la plateforme IA des écoles, sur le programme officiel</h1>
-      <p class="x-slogan">Réappropriez&#8209;vous la <span class="grad">pédagogie.</span></p>
+      <h1 class="x-slogan">Réappropriez&#8209;vous la <span class="grad">pédagogie.</span></h1>
       <p class="x-line">Votre cours, votre pédagogie, une vision innovante de la classe et un tuteur IA pour que vos élèves réussissent vos contrôles.</p>
       <div class="x-btns">
         <a class="btn btn-primary x-btn" href="#devis" data-type="pilote">Devenir école pilote</a>
