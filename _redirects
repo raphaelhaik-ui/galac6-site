@@ -5,6 +5,13 @@
 /tarifs               /tarifs.html                 200
 /ecole                /ecole.html                  200
 /familles             /parents                     301!
+/familles.html        /parents                     301!
+/en/familles.html    /en/parents   301!
+/es/familles.html    /es/padres   301!
+/it/familles.html    /it/genitori   301!
+/de/familles.html    /de/eltern   301!
+/pt/familles.html    /pt/pais   301!
+/nl/familles.html    /nl/ouders   301!
 /en/familles         /en/parents   301!
 /es/familles         /es/padres   301!
 /it/familles         /it/genitori   301!
