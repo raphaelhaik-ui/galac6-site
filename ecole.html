@@ -467,6 +467,14 @@
     .x-tile b { font-size: 1.1rem; line-height: 1.3; text-wrap: balance; }
     .x-halo { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: radial-gradient(circle at 30% 30%, #8b7bff, #5b3fd6 60%, #2a1d6b); box-shadow: 0 20px 50px -18px rgba(124,92,252,.9); }
     .x-halo .ico { width: 38px; height: 38px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .x-five { list-style: none; padding: 0; margin: 0; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .x-five li { display: flex; }
+    .x-five .x-tile { width: 100%; justify-content: flex-start; }
+    .x-tile small { color: var(--text-muted); font-size: .9rem; line-height: 1.45; text-wrap: balance; }
+    .x-tile.x-key { border-color: var(--primary); background: linear-gradient(180deg, rgba(124,92,252,.16), var(--bg-card)); }
+    @media (max-width: 1100px) { .x-five { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 760px) { .x-five { grid-template-columns: repeat(2, minmax(0, 1fr)); } .x-five li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+    @media (max-width: 640px) { .x-tile small { font-size: .82rem; } }
     .x-more { text-align: center; margin-top: 1.5rem; }
     .x-more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
     .x-dialog { margin: auto; width: min(920px, 94vw); padding: 52px 0 0; border: 1px solid var(--border-strong); border-radius: 18px; background: var(--bg-card); color: var(--text); }
@@ -692,13 +700,14 @@
   <!-- ═══ 3. COMMENT GALAC6 L'APPLIQUE DANS VOTRE CLASSE (quatre tuiles) ═══ -->
   <section class="section" id="fonctionnalites">
     <div class="wrap">
-      <div class="sec-head center"><p class="eyebrow">Dans votre classe</p><h2 class="h2">Ce que Galac6 fait pour vous</h2></div>
-      <div class="x-tiles">
-        <a class="x-tile" href="/guide-prof"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><b>Votre cours, partagé à la classe</b></a>
-        <a class="x-tile" href="/corriger-copies-ia"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-paper"/></svg></span><b>Les copies corrigées, vous validez</b></a>
-        <a class="x-tile" href="/methode-pedagogique"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><b>Un devoir sur mesure par élève</b></a>
-        <a class="x-tile" href="/dictee-en-ligne"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-calc"/></svg></span><b>Dictées et calcul mental</b></a>
-      </div>
+      <div class="sec-head center"><p class="eyebrow">Dans votre classe</p><h2 class="h2">Ce que Galac6 vous apporte</h2></div>
+      <ol class="x-tiles x-five">
+        <li><a class="x-tile" href="/guide-prof"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><b>Un assistant IA pour votre cours</b><small>Il l’améliore et vous fait des suggestions.</small></a></li>
+        <li><a class="x-tile" href="/guide-prof"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-quiz"/></svg></span><b>Un assistant IA pour vos évaluations</b><small>Exercices, QCM, quiz, évaluations et contrôles.</small></a></li>
+        <li><a class="x-tile" href="/corriger-copies-ia"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-paper"/></svg></span><b>Un assistant IA pour corriger les copies</b><small>Il propose la correction, vous validez.</small></a></li>
+        <li><a class="x-tile" href="#tableau-de-bord"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span><b>Une vision innovante de chaque classe et de chaque élève</b><small>Pour redonner tout son sens à la pédagogie.</small></a></li>
+        <li><a class="x-tile x-key" href="/methode-pedagogique"><span class="x-halo"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><b>Différenciation et remédiation</b><small>Des exercices sur mesure pour chaque élève.</small></a></li>
+      </ol>
       <p class="x-more"><a href="/donnees-eleves">Données hébergées en France, IA traitée en Europe : nos engagements →</a></p>
     </div>
   </section>
