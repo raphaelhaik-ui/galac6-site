@@ -1331,5 +1331,7 @@
  "v3.sch.a57": "Demonstratievideo van Galac6",
  "eleves.crumb": "Leerlingen",
  "parents.crumb": "Ouders",
- "questions.crumb": "Veelgestelde vragen"
+ "questions.crumb": "Veelgestelde vragen",
+ "nav.students": "Leerlingen",
+ "nav.parents": "Ouders"
 }

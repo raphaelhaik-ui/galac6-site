@@ -54,7 +54,7 @@ TODAY = datetime.date.today().isoformat()
 # Groupes de pages traduites : fichier source et langue de la source
 GROUPS = {
     'index': {'src': 'index.html', 'src_lang': 'fr'},
-    'familles': {'src': 'familles.html', 'src_lang': 'fr'},  # page Familles (refonte du 02/11/2026)
+    # Page Familles retirée le 03/12/2026 (remplacée par les pages Élèves et Parents) : /familles redirige vers /parents
     'ecole': {'src': 'ecole.html', 'src_lang': 'fr'},
     'about': {'src': 'about.html', 'src_lang': 'fr'},
     'tarifs': {'src': 'tarifs.html', 'src_lang': 'fr'},
@@ -103,7 +103,7 @@ SLUGS = {
 }
 # Chemin (adresse) d'une page traduite → groupe
 PATH_TO_GROUP = {
-    '/': 'index', '/index.html': 'index', '/familles': 'familles', '/familles.html': 'familles', '/ecole': 'ecole', '/ecole.html': 'ecole',
+    '/': 'index', '/index.html': 'index', '/familles': 'parents', '/familles.html': 'parents', '/ecole': 'ecole', '/ecole.html': 'ecole',
     '/about': 'about', '/about.html': 'about', '/tarifs': 'tarifs', '/tarifs.html': 'tarifs',
     '/international': 'vote', '/international.html': 'vote',
     '/ecoles-francaises-etranger': 'etranger', '/ecoles-francaises-etranger.html': 'etranger',
@@ -237,8 +237,9 @@ NAV_CSS = """
 # Barre de navigation unique (01/11/2026, demande de Raphaël) : mêmes liens, même ordre, même logo, même bouton
 # sur toutes les pages et dans toutes les langues. Nouveau menu du 02/11/2026 (refonte) : Familles, Professeurs et
 # écoles, Tarifs, Blog, À propos, langue, inscription. Le lien de la page courante est mis en surbrillance (class="active").
-NAV_ITEMS = ('families', 'school', 'pricing', 'blog', 'about')
-NAV_FR = {'nav.families': 'Familles', 'nav.school': 'Professeurs et écoles', 'nav.pricing': 'Tarifs',
+# 03/12/2026 : « Familles » remplacé par « Élèves » et « Parents » (pages séparées)
+NAV_ITEMS = ('students', 'parents', 'school', 'pricing', 'blog', 'about')
+NAV_FR = {'nav.students': 'Élèves', 'nav.parents': 'Parents', 'nav.school': 'Professeurs et écoles', 'nav.pricing': 'Tarifs',
           'nav.blog': 'Blog', 'nav.about': 'À propos', 'nav.signup': 'Inscription ou connexion'}
 SIGNUP_URL = 'https://galac6web.netlify.app/'
 SIGNUP_STYLE = ('background: linear-gradient(135deg, var(--gradient-start, #6366f1), var(--gradient-end, #a855f7)); '
@@ -442,7 +443,7 @@ def menu_links(group, current_path):
 
 def nav_href(item, lang):
     """Adresse d'un lien du menu dans une langue (le blog n'existe qu'en français et en anglais)."""
-    return {'families': page_path('familles', lang), 'school': page_path('ecole', lang),
+    return {'students': page_path('eleves', lang), 'parents': page_path('parents', lang), 'school': page_path('ecole', lang),
             'pricing': page_path('tarifs', lang), 'blog': '/en/blog/' if lang == 'en' else '/blog/',
             'about': page_path('about', lang)}[item]
 
@@ -453,7 +454,11 @@ def nav_current(url_path):
     p = re.sub(r'\.html$', '', p)
     if p == '/blog' or p.startswith('/blog/'):
         return 'blog'
-    return {'/familles': 'families', '/ecole': 'school', '/tarifs': 'pricing', '/about': 'about'}.get(p)
+    full = re.sub(r'\.html$', '', url_path).rstrip('/')
+    for g, item in (('eleves', 'students'), ('parents', 'parents'), ('ecole', 'school'), ('tarifs', 'pricing'), ('about', 'about')):
+        if any((page_path(g, l) or '').rstrip('/') == full for l in ALL):
+            return item
+    return None
 
 
 def navbar_html(lang, texts, url_path, menu, signup_href=SIGNUP_URL, i18n=False, indent='    '):
@@ -1343,7 +1348,7 @@ def update_sitemap():
         u = re.sub(r'[ \t]*<(changefreq|priority)>[^<]*</\1>\n', '', u)  # ignorés par Google (audit du 03/11/2026)
         kept.append(u)
     new = []
-    for g in ('index', 'familles', 'tarifs', 'ecole', 'etranger', 'expat', 'dictee', 'annales', 'methode', 'soutien',
+    for g in ('index', 'tarifs', 'ecole', 'etranger', 'expat', 'dictee', 'annales', 'methode', 'soutien',
               'brevet', 'calcul', 'fiches', 'donnees', 'art-eliott', 'art-tables', 'about', 'vote',
               'eleves', 'parents', 'questions'):
         alts = ''.join('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (l, SITE, page_path(g, l))
@@ -1490,7 +1495,7 @@ def export_source():
             return
         src[k] = {'fr': fr, 'en': e, 'pages': [page]}
 
-    for g in ('index', 'familles', 'ecole', 'about', 'tarifs', 'methode'):
+    for g in ('index', 'ecole', 'about', 'tarifs', 'methode'):
         s = BeautifulSoup(read(GROUPS[g]['src']), 'html.parser')
         for el in s.select('[data-i18n]'):
             add(el['data-i18n'], norm(el.get_text()), en.get(el['data-i18n']), g)

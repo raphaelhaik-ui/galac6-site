@@ -4,7 +4,13 @@
 /recherche            /recherche.html              200
 /tarifs               /tarifs.html                 200
 /ecole                /ecole.html                  200
-/familles             /familles.html               200
+/familles             /parents                     301!
+/en/familles         /en/parents   301!
+/es/familles         /es/padres   301!
+/it/familles         /it/genitori   301!
+/de/familles         /de/eltern   301!
+/pt/familles         /pt/pais   301!
+/nl/familles         /nl/ouders   301!
 /ecoles-francaises-etranger /ecoles-francaises-etranger.html 200
 /presentation-ecoles  /presentation-ecoles.html   200
 /en/schools-overview /en/schools-overview.html 200
@@ -32,7 +38,6 @@
 /en/blog/pisa-2025-school-of-the-future.html /en/blog/pisa-2025-school-of-the-future 301!
 /demo                 /ecole?type=demo&utm_source=educatech&utm_medium=carte&utm_content=demo#devis  302
 # Pages traduites (généré par scripts/build-langs.py) : adresses sans .html
-/en/familles             /en/familles.html            200
 /en/ecole                /en/ecole.html               200
 /en/about                /en/about.html               200
 /en/tarifs               /en/tarifs.html              200
@@ -51,7 +56,6 @@
 /en/student-data         /en/student-data.html        200
 /en/blog/alternatives-to-eliott /en/blog/alternatives-to-eliott.html 200
 /en/blog/times-tables-online /en/blog/times-tables-online.html 200
-/es/familles             /es/familles.html            200
 /es/ecole                /es/ecole.html               200
 /es/about                /es/about.html               200
 /es/tarifs               /es/tarifs.html              200
@@ -61,7 +65,6 @@
 /es/alumnos              /es/alumnos.html             200
 /es/padres               /es/padres.html              200
 /es/preguntas            /es/preguntas.html           200
-/it/familles             /it/familles.html            200
 /it/ecole                /it/ecole.html               200
 /it/about                /it/about.html               200
 /it/tarifs               /it/tarifs.html              200
@@ -71,7 +74,6 @@
 /it/studenti             /it/studenti.html            200
 /it/genitori             /it/genitori.html            200
 /it/domande              /it/domande.html             200
-/de/familles             /de/familles.html            200
 /de/ecole                /de/ecole.html               200
 /de/about                /de/about.html               200
 /de/tarifs               /de/tarifs.html              200
@@ -81,7 +83,6 @@
 /de/schueler             /de/schueler.html            200
 /de/eltern               /de/eltern.html              200
 /de/fragen               /de/fragen.html              200
-/pt/familles             /pt/familles.html            200
 /pt/ecole                /pt/ecole.html               200
 /pt/about                /pt/about.html               200
 /pt/tarifs               /pt/tarifs.html              200
@@ -91,7 +92,6 @@
 /pt/alunos               /pt/alunos.html              200
 /pt/pais                 /pt/pais.html                200
 /pt/perguntas            /pt/perguntas.html           200
-/nl/familles             /nl/familles.html            200
 /nl/ecole                /nl/ecole.html               200
 /nl/about                /nl/about.html               200
 /nl/tarifs               /nl/tarifs.html              200
@@ -126,7 +126,6 @@
 /eleves-testeurs.html                    /eleves-testeurs                   301!
 /eleves.html                             /eleves                            301!
 /familles-francaises-etranger.html       /familles-francaises-etranger      301!
-/familles.html                           /familles                          301!
 /fiches-revision-ia.html                 /fiches-revision-ia                301!
 /guide-installation.html                 /guide-installation                301!
 /guide-prof.html                         /guide-prof                        301!
@@ -186,7 +185,6 @@
 /en/brevet-bac-past-papers.html          /en/brevet-bac-past-papers         301!
 /en/brevet-revision.html                 /en/brevet-revision                301!
 /en/ecole.html                           /en/ecole                          301!
-/en/familles.html                        /en/familles                       301!
 /en/faq.html                             /en/faq                            301!
 /en/french-curriculum-abroad.html        /en/french-curriculum-abroad       301!
 /en/french-dictation-online.html         /en/french-dictation-online        301!
@@ -203,7 +201,6 @@
 /es/about.html                           /es/about                          301!
 /es/alumnos.html                         /es/alumnos                        301!
 /es/ecole.html                           /es/ecole                          301!
-/es/familles.html                        /es/familles                       301!
 /es/index.html                           /es/                               301!
 /es/international.html                   /es/international                  301!
 /es/metodo-pedagogico.html               /es/metodo-pedagogico              301!
@@ -214,7 +211,6 @@
 /it/about.html                           /it/about                          301!
 /it/domande.html                         /it/domande                        301!
 /it/ecole.html                           /it/ecole                          301!
-/it/familles.html                        /it/familles                       301!
 /it/genitori.html                        /it/genitori                       301!
 /it/index.html                           /it/                               301!
 /it/international.html                   /it/international                  301!
@@ -225,7 +221,6 @@
 /de/about.html                           /de/about                          301!
 /de/ecole.html                           /de/ecole                          301!
 /de/eltern.html                          /de/eltern                         301!
-/de/familles.html                        /de/familles                       301!
 /de/fragen.html                          /de/fragen                         301!
 /de/franzoesischer-lehrplan.html         /de/franzoesischer-lehrplan        301!
 /de/index.html                           /de/                               301!
@@ -237,7 +232,6 @@
 /pt/alunos.html                          /pt/alunos                         301!
 /pt/curriculo-frances.html               /pt/curriculo-frances              301!
 /pt/ecole.html                           /pt/ecole                          301!
-/pt/familles.html                        /pt/familles                       301!
 /pt/index.html                           /pt/                               301!
 /pt/international.html                   /pt/international                  301!
 /pt/metodo-pedagogico.html               /pt/metodo-pedagogico              301!
@@ -246,7 +240,6 @@
 /pt/tarifs.html                          /pt/tarifs                         301!
 /nl/about.html                           /nl/about                          301!
 /nl/ecole.html                           /nl/ecole                          301!
-/nl/familles.html                        /nl/familles                       301!
 /nl/frans-curriculum.html                /nl/frans-curriculum               301!
 /nl/index.html                           /nl/                               301!
 /nl/international.html                   /nl/international                  301!

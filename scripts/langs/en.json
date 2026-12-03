@@ -796,5 +796,7 @@
   "v3.sch.a57": "Galac6 demo video",
   "eleves.crumb": "Pupils",
   "parents.crumb": "Parents",
-  "questions.crumb": "FAQ"
+  "questions.crumb": "FAQ",
+  "nav.students": "Students",
+  "nav.parents": "Parents"
 }

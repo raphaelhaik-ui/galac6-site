@@ -89,7 +89,6 @@ Galac6 (galac6.io) prépare tout le brevet : les 4 épreuves écrites et l'oral,
 - [Calcul mental en ligne](https://galac6.io/calcul-mental-en-ligne): Galac6 (galac6.io) est une application de calcul mental en ligne pour les élèves du CP à la terminale : des séries chronométrées sur le programme de sa classe, cinq niveaux de difficulté, des questions lues à l'écran ou à voix haute.
 - [Fiches de révision par IA](https://galac6.io/fiches-revision-ia): Galac6 est une plateforme qui crée des fiches de révision à partir des cours de votre enfant, du CP à la terminale : l'élève prend sa leçon en photo, même écrite à la main, et Galac6 en fait une fiche claire. Ensuite, le bouton « Je suis prêt, interroge-moi ! » lui pose des questions sur sa fiche et donne un bilan sur 20. Les données sont hébergées en France et l'intelligence artificielle est traitée en Europe.
 - [Cours particulier en ligne](https://galac6.io/cours-particulier-en-ligne): Galac6 est un tuteur à intelligence artificielle, pas un professeur humain : il accompagne votre enfant pas à pas, comme un cours particulier, entre les cours, tous les jours et à toute heure, à partir de 69 € par an avec l'offre Élève. Il peut aussi compléter un cours particulier déjà en place.
-- [Familles](https://galac6.io/familles): Galac6 for families, from CP to Terminale: homework help, revision and follow-up for parents. Also in [English](https://galac6.io/en/familles), [español](https://galac6.io/es/familles), [italiano](https://galac6.io/it/familles), [Deutsch](https://galac6.io/de/familles), [português](https://galac6.io/pt/familles) and [Nederlands](https://galac6.io/nl/familles).
 - [Primaire](https://galac6.io/primaire): reading, writing and counting from CP to CM2.
 - [Soutien scolaire au collège](https://galac6.io/soutien-scolaire-college): AI tutoring for collège pupils (6e to 3e): homework help without giving the answer, lesson quizzes marked out of 20, test preparation with « Prêt pour mon contrôle », mock brevet exams on 129 official papers and a spoken mock oral.
 - [Alternative française à ChatGPT pour les devoirs](https://galac6.io/alternative-chatgpt-devoirs): why a general-purpose assistant is not designed for a child's homework, and how Galac6 guides without giving the answer, follows the French curriculum and the teacher's lesson, lets parents follow progress, and keeps data hosted in France with AI processed in Europe.
@@ -146,7 +145,7 @@ Galac6 (galac6.io) prépare tout le brevet : les 4 épreuves écrites et l'oral,
 ## Key pages (English)
 
 - [Home](https://galac6.io/en/): Galac6 in English, AI tutor for the French curriculum.
-- [For families](https://galac6.io/en/familles): Galac6 for families, from CP to Terminale.
+- [For parents](https://galac6.io/en/parents): Galac6 for parents, from CP to Terminale. [For pupils](https://galac6.io/en/students).
 - [For schools](https://galac6.io/en/ecole): « Your teaching, extended into the home »: Galac6 for teachers and schools.
 - [French schools abroad](https://galac6.io/en/french-schools-abroad): for French schools outside France.
 - [French schools in the UK](https://galac6.io/en/french-schools-uk): for French schools in the United Kingdom.

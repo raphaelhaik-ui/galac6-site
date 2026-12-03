@@ -1331,5 +1331,7 @@
   "v3.sch.a57": "Video dimostrativo di Galac6",
   "eleves.crumb": "Studenti",
   "parents.crumb": "Genitori",
-  "questions.crumb": "Domande frequenti"
+  "questions.crumb": "Domande frequenti",
+  "nav.students": "Studenti",
+  "nav.parents": "Genitori"
 }
