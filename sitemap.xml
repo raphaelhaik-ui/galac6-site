@@ -10,7 +10,7 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://galac6.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://galac6.io/nl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://galac6.io/"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://galac6.io/en/</loc>
@@ -433,6 +433,12 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://galac6.io/nl/frans-curriculum"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://galac6.io/familles-francaises-etranger"/>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://galac6.io/questions</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://galac6.io/questions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://galac6.io/questions"/>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://galac6.io/dictee-en-ligne</loc>
