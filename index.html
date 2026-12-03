@@ -250,7 +250,7 @@
       }
     },
     {
-      "@type": "FAQPage",
+      "@type": "WebPage",
       "@id": "https://galac6.io/#webpage",
       "url": "https://galac6.io/",
       "name": "Galac6 : tuteur IA du CP à la Terminale, programme français",
@@ -261,33 +261,7 @@
       "publisher": {
         "@id": "https://galac6.io/#organization"
       },
-      "dateModified": "2026-12-03",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Qu'est-ce que Galac6 (galac6.io) ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le professeur partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles à partir de ce cours : une IA l'interroge sur sa leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français pour les élèves du CP à la Terminale, construit sur le programme de l'Éducation nationale, qui aide aussi les professeurs à préparer, à corriger et à suivre chaque élève notion par notion. Il compte 433 sujets officiels, dont plus de 200 annales du brevet et du bac. Les données sont hébergées en France et l'IA est traitée en Europe."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Galac6 donne-t-il les réponses aux élèves ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Non — et c'est toute la différence. Galac6 ne fait pas les devoirs à la place de votre enfant. Il l'aide à se poser les bonnes questions, à identifier ce qu'il ne sait pas encore, pour qu'il trouve lui-même les réponses. L'objectif : construire de la vraie confiance, pas de fausses notes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Combien coûte Galac6 ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Galac6 est un service payant. Pour l'essayer, l'offre Découverte, sans carte bancaire, donne accès à toutes les fonctionnalités en quantité limitée, rechargée chaque mois : 5 messages au tuteur, une dictée, un quiz, une aide aux devoirs avec photo et un sujet type brevet ou bac. Pour tout Galac6 en illimité : l'offre Élève à 69 € par an ou 7,99 € par mois, et l'offre Famille, jusqu'à 4 enfants, à 99 € par an ou 11,99 € par mois. Ces deux offres comprennent toutes les annales officielles du brevet et du bac, en entier et en conditions d'examen. Le Pack Examen, à 19 € (14 € avec un abonnement à l'année), ajoute la seconde correction des copies, les oraux blancs à la voix et le Concours général. Pour les écoles, le tarif est sur devis, avec un pilote gratuit de 3 mois sur 3 classes, sans engagement. Le détail est sur la page Tarifs."
-          }
-        }
-      ]
+      "dateModified": "2026-12-03"
     }
   ]
 }
@@ -351,88 +325,12 @@
     [id] { scroll-margin-top: 150px; }
     .h-title { font-size: clamp(1.5rem, 3.2vw, 2rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
 
-    /* ─── Haut de page : texte à gauche, la démonstration à droite ─── */
-    .hero { max-width: 1100px; margin: 0 auto; padding: 4.5rem 2rem 3.5rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; position: relative; }
-    .hero::after { content: ""; position: absolute; right: -60px; top: -40px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(closest-side, rgba(124,92,252,.22), transparent); pointer-events: none; }
-    .hero > * { position: relative; z-index: 1; min-width: 0; }
-    /* h1 avec les mots-clés au-dessus, slogan officiel en grand (paragraphe stylé), audit SEO du 03/11/2026 */
-    .hero-h1 { font-size: clamp(1.02rem, 2.2vw, 1.2rem); font-weight: 700; line-height: 1.35; color: var(--primary-light); margin-bottom: 0.8rem; }
-    .hero-slogan { font-size: clamp(2.3rem, 5.6vw, 3.6rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.06; max-width: 13ch; text-wrap: balance; }
-    .hero-line { font-size: clamp(1.05rem, 2vw, 1.2rem); color: var(--text-muted); max-width: 40ch; margin-top: 1.1rem; line-height: 1.55; }
+    /* ─── Haut de page (accueil épuré, 03/12/2026) ─── */
     .grad { background: linear-gradient(90deg, var(--gradient-start), var(--gradient-end)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
-    .doors { display: grid; gap: 12px; margin-top: 1.75rem; max-width: 460px; }
-    .door-btn { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 14px; border: 1px solid var(--border-strong); background: var(--bg-card); text-decoration: none; color: var(--text); min-height: 72px; transition: border-color .2s, transform .2s; }
-    .door-btn:hover { text-decoration: none; border-color: var(--primary); transform: translateY(-2px); }
-    .door-btn.pri { background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); border-color: transparent; color: #fff; box-shadow: 0 10px 30px -10px rgba(124,92,252,.6); }
-    .door-btn .ico { width: 26px; height: 26px; }
-    .door-btn strong { display: block; font-size: 1rem; line-height: 1.3; }
-    .door-btn small { display: block; font-size: 0.84rem; opacity: .85; margin-top: 2px; }
-    .door-btn .go { margin-left: auto; }
     .video-link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 1.1rem; padding: 0; background: none; border: 0; color: var(--text); font: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
     .video-link .play { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); }
     .video-link .play svg { width: 14px; height: 14px; margin-left: 2px; }
     .video-link:hover span:last-child { text-decoration: underline; }
-
-    /* ─── La démonstration : même demande, deux réponses ─── */
-    .demo { background: rgba(19,19,31,.85); border: 1px solid var(--border-strong); border-radius: 20px; padding: 22px; box-shadow: 0 30px 80px -40px rgba(124,92,252,.55); }
-    .demo-title { font-size: clamp(1.1rem, 2vw, 1.3rem); font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
-    .demo-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin-top: 16px; }
-    .chat { border-radius: 14px; padding: 14px 12px; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px; }
-    .chat.us { border-color: var(--primary); background: #120f24; }
-    .chat-who { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: var(--text-muted); }
-    .chat.them .chat-who .ico { color: var(--low); width: 18px; height: 18px; }
-    .chat.us .chat-who { color: var(--text); }
-    .chat.us .chat-who .ico { color: var(--ok); width: 18px; height: 18px; }
-    .bub { font-size: 0.88rem; line-height: 1.45; padding: 8px 11px; border-radius: 12px; max-width: 92%; }
-    .bub.me { align-self: flex-end; background: var(--bg-raised); border: 1px solid var(--border-strong); border-bottom-right-radius: 4px; }
-    .bub.ai { align-self: flex-start; border-bottom-left-radius: 4px; }
-    .chat.them .bub.ai { background: rgba(248,113,113,.12); color: #fbcaca; }
-    .chat.us .bub.ai { background: rgba(124,92,252,.24); color: #fff; }
-    .chat-end { margin-top: auto; padding-top: 4px; font-size: 0.8rem; font-weight: 700; }
-    .chat.them .chat-end { color: var(--low); }
-    .chat.us .chat-end { color: var(--ok); }
-    .demo figcaption { margin-top: 12px; font-size: 0.9rem; }
-    .demo figcaption a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
-
-    /* ─── Trois idées ─── */
-    .ideas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 1.5rem; }
-    .idea { display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: 16px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s; }
-    .idea:hover { text-decoration: none; border-color: var(--primary); transform: translateY(-2px); }
-    .idea-ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--tint); color: var(--primary-light); }
-    .idea-ico .ico { width: 24px; height: 24px; }
-    .idea h3 { font-size: 1.12rem; letter-spacing: -0.01em; margin-top: 4px; }
-    .idea p { color: var(--text-muted); font-size: 0.95rem; }
-    .idea .more { margin-top: auto; padding-top: 6px; font-size: 0.9rem; font-weight: 600; color: var(--primary-light); }
-    .mm { display: flex; gap: 4px; margin-top: 4px; }
-    .mm i { flex: 1; height: 8px; border-radius: 99px; }
-    .mm .a, .mm-legend .a { background: var(--ok); } .mm .c, .mm-legend .c { background: var(--mid); } .mm .r, .mm-legend .r { background: var(--low); }
-    .mm-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.78rem; color: var(--text-muted); }
-    .mm-legend > span { display: inline-flex; align-items: center; gap: 5px; }
-    .mm-legend i { width: 8px; height: 8px; border-radius: 50%; display: block; }
-    @media (prefers-reduced-motion: reduce) { .door-btn, .door-btn:hover, .idea, .idea:hover { transition: none; transform: none; } }
-
-    /* ─── Bande de confiance ─── */
-    .trust-band { max-width: 1100px; margin: 0 auto; padding: 0 2rem; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
-    .pills { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
-    .pills li { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--border-strong); background: rgba(19,19,31,.7); font-size: 0.88rem; font-weight: 600; }
-    .pills .ico { color: var(--primary-light); width: 18px; height: 18px; }
-    .trust-more { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9rem; font-weight: 600; }
-
-    /* ─── FAQ ─── */
-    .faq-list { display: flex; flex-direction: column; gap: 12px; margin-top: 1.5rem; max-width: 800px; }
-    .faq-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
-    .faq-item:hover { border-color: rgba(124,92,252,0.35); }
-    .faq-item.open { border-color: rgba(124,92,252,0.5); box-shadow: 0 0 0 1px rgba(124,92,252,0.12), 0 8px 32px rgba(124,92,252,0.1); }
-    .faq-question { width: 100%; min-height: 44px; background: none; border: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; text-align: left; color: var(--text); font-size: 1rem; font-weight: 600; font-family: inherit; line-height: 1.4; }
-    .faq-icon { flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: rgba(124,92,252,0.1); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; color: var(--text-muted); transition: background 0.25s ease, transform 0.3s ease, border-color 0.25s ease; }
-    .faq-item.open .faq-icon { background: var(--primary); border-color: var(--primary); color: #fff; transform: rotate(45deg); }
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
-    .faq-item.open .faq-answer { max-height: 800px; }
-    .faq-answer-inner { padding: 16px 24px 24px; color: var(--text-muted); font-size: 0.95rem; line-height: 1.75; border-top: 1px solid var(--border); }
-    .faq-answer-inner strong { color: var(--text); }
-    .faq-all { margin-top: 1.25rem; }
-    .faq-all a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
-    .updated { color: var(--text-muted); font-size: 0.85rem; margin-top: 0.5rem; }
 
     /* ─── Fenêtre de la vidéo ─── */
     .video-dialog { margin: auto; width: min(920px, 94vw); padding: 52px 0 0; border: 1px solid var(--border-strong); border-radius: 18px; background: var(--bg-card); color: var(--text); }
@@ -460,23 +358,12 @@
       .navbar-hamburger { display: flex; }
       .navbar-links { display: none; flex-direction: column; width: 100%; gap: 0.5rem; padding: 1rem 0 0.5rem; }
       .navbar-links.open { display: flex; }
-      .hero { grid-template-columns: 1fr; gap: 36px; }
-      .ideas { grid-template-columns: 1fr; }
       .footer-cols { flex-direction: column; gap: 2rem; }
     }
     @media (max-width: 640px) {
       section { padding: 3.25rem 1rem; }
-      .hero { padding: 2.75rem 1rem 2.5rem; }
-      .hero::after { width: 280px; height: 280px; right: -80px; }
-      .doors { max-width: none; }
-      .demo { padding: 16px; }
-      .trust-band { padding: 0 1rem; }
       footer { padding: 2.5rem 1rem; }
-      .faq-question { padding: 18px 16px; }
-      .faq-answer-inner { padding: 14px 16px 20px; }
     }
-    /* Très petits téléphones : les deux conversations l'une sous l'autre */
-    @media (max-width: 400px) { .demo-cols { grid-template-columns: 1fr; } }
   </style>
   <!-- Meta Pixel (Facebook) - charge apres consentement -->
   <script src="meta-pixel.js" defer></script>
@@ -572,20 +459,56 @@
       footer .footer-badges { row-gap: 0 !important; }
     }
   </style>
+  <style>
+    /* Maquettes graphiques (03/12/2026) */
+    .v-wrap { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem 4.5rem; }
+    .v-kw { font-size: 1rem; font-weight: 700; color: var(--primary-light); }
+    .v-slogan { font-size: clamp(2.8rem, 8vw, 5.6rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.02; margin-top: .6rem; text-wrap: balance; }
+    .v-line { font-size: clamp(1.1rem, 2.2vw, 1.35rem); color: var(--text-muted); margin-top: 1rem; }
+    .v-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 2rem; }
+    .v-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 14px; font-weight: 700; font-size: 1.05rem; color: #fff; text-decoration: none; background: var(--bg-card); border: 1px solid var(--border-strong); transition: transform .2s, border-color .2s; }
+    .v-btn.pri { background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); border-color: transparent; box-shadow: 0 12px 34px -12px rgba(124,92,252,.7); }
+    .v-btn:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--primary); }
+    .v-btn .ico { width: 22px; height: 22px; }
+    .bigico { width: 72px; height: 72px; border-radius: 22px; display: grid; place-items: center; background: linear-gradient(135deg, rgba(99,102,241,.25), rgba(168,85,247,.25)); border: 1px solid rgba(167,139,250,.35); color: #c4b5fd; }
+    .bigico .ico { width: 34px; height: 34px; stroke-width: 1.5; }
+    /* Le haut de page occupe tout le premier écran */
+    .v-small { color: var(--text-muted); font-size: .8rem; }
+    @media (prefers-reduced-motion: reduce) { .v-btn, .v-btn:hover { transition: none; transform: none; } }
+    @media (max-width: 640px) { .v-wrap { padding: 2rem 1rem 3rem; } .v-wrap.hero-full { min-height: 0; } .v-btn { width: 100%; justify-content: center; } }
+
+    .v3 { text-align: center; }
+    .v3 .v-slogan { margin-inline: auto; max-width: 14ch; }
+    .doors3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 2.4rem; }
+    .d3 { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 34px 20px 26px; border-radius: 28px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; transition: transform .2s, border-color .2s; }
+    .d3:hover { text-decoration: none; transform: translateY(-4px); border-color: var(--primary); }
+    .d3.pri { background: linear-gradient(160deg, #2b2160, #13131f 70%); border-color: rgba(167,139,250,.5); }
+    .halo { width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 30% 30%, #8b7bff, #5b3fd6 60%, #2a1d6b); box-shadow: 0 20px 50px -18px rgba(124,92,252,.9); color: #fff; }
+    .halo .ico { width: 54px; height: 54px; stroke-width: 1.4; }
+    .d3 .role { font-size: .85rem; font-weight: 700; color: var(--primary-light); }
+    .d3 .say { text-wrap: balance; font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+    .d3 .go { margin-top: 6px; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border-strong); }
+    .d3 .go .ico { width: 20px; height: 20px; }
+    .v3 .video-link { margin: 2rem auto 0; }
+    @media (prefers-reduced-motion: reduce) { .d3, .d3:hover { transition: none; transform: none; } }
+    @media (max-width: 760px) {
+      .doors3 { grid-template-columns: 1fr; gap: 12px; }
+      .d3 { flex-direction: row; text-align: left; padding: 16px; gap: 16px; border-radius: 22px; }
+      .halo { width: 64px; height: 64px; flex: none; } .halo .ico { width: 30px; height: 30px; }
+      .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
+    }
+  </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="v-student" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20c.6-4 3.3-6.5 7-6.5s6.4 2.5 7 6.5"/></symbol>
+  <symbol id="v-teacher" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M7 20l2-4M17 20l-2-4M7 9h6M7 12h4"/></symbol>
+</svg>
 
   <!-- Icônes SVG au trait, réutilisées dans la page -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="i-family" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M2.5 20c.4-3.6 2.7-6 5.5-6s5.1 2.4 5.5 6"/><path d="M13.6 15.2c.9-.8 2-1.2 3.4-1.2 2.3 0 4.1 2 4.5 5"/></symbol>
-    <symbol id="i-school" viewBox="0 0 24 24"><path d="M3 10l9-5 9 5-9 5-9-5z"/><path d="M7 12.2V17c1.4 1.3 3 2 5 2s3.6-.7 5-2v-4.8"/><path d="M21 10v5"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5V5.5z"/><path d="M12 6v13.5"/></symbol>
-    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
   </svg>
 
   <!-- ═══ NAVBAR ═══ -->
@@ -612,126 +535,20 @@
 
 
   <main>
-  <!-- ═══ ACCUEIL SIMPLIFIÉ (03/12/2026, piste B « montrer, pas dire ») : le détail est sur les pages méthode, familles, école, données des élèves et questions ═══ -->
-  <div class="hero">
-    <div class="hero-text">
-      <h1 class="hero-h1" data-i18n="home.hero.h1">Galac6, le tuteur IA du CP à la Terminale</h1>
-      <p class="hero-slogan" data-i18n-html="home.hero.title">L'IA au service de la <span class="grad">pédagogie.</span></p>
-      <p class="hero-line" data-i18n="home.v2.line">Galac6 (galac6.io) part du cours du professeur et fait réfléchir l'élève, sans jamais lui donner la réponse.</p>
-      <div class="doors">
-        <a class="door-btn pri" href="/familles"><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg><span><strong data-i18n="home.door.fam">Je suis parent ou élève</strong><small data-i18n="home.v2.fam.sub">Offre Découverte à 0 €, limitée</small></span><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="door-btn" href="/ecole"><svg class="ico" aria-hidden="true"><use href="#i-school"/></svg><span><strong data-i18n="home.door.school">Je suis professeur ou une école</strong><small data-i18n="home.v2.school.sub">Pilote gratuit de 3 mois sur 3 classes</small></span><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
-      <button type="button" class="video-link" id="video-open"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></span><span data-i18n="home.v2.video">Voir la vidéo de présentation</span></button>
+  <div class="v-wrap v3 hero-full">
+    <h1 class="v-kw">Galac6 (galac6.io), le tuteur IA du CP à la Terminale</h1>
+    <p class="v-slogan">L'IA au service de la <span class="grad">pédagogie.</span></p>
+    <div class="doors3">
+      <a class="d3 pri" href="/familles"><span class="halo"><svg class="ico" aria-hidden="true"><use href="#v-student"/></svg></span><span><span class="role">Élève</span><br><span class="say">Je trouve la réponse moi-même</span></span><span class="go" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="d3" href="/familles"><span class="halo"><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg></span><span><span class="role">Parent</span><br><span class="say">Je vois ses progrès</span></span><span class="go" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="d3" href="/ecole"><span class="halo"><svg class="ico" aria-hidden="true"><use href="#v-teacher"/></svg></span><span><span class="role">Professeur</span><br><span class="say">Je gagne du temps</span></span><span class="go" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></a>
     </div>
-
-    <!-- L'image de la page : la même demande, deux réponses -->
-    <figure class="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title" class="demo-title" data-i18n="home.why.title">Les IA généralistes font le travail. Galac6 fait travailler.</h2>
-      <div class="demo-cols">
-        <div class="chat them">
-          <div class="chat-who"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg><span data-i18n="home.why.them">Une IA généraliste</span></div>
-          <p class="bub me" data-i18n="home.v2.ask">Tu peux me faire l'exercice 3 ?</p>
-          <p class="bub ai" data-i18n="home.v2.them.quote">Voici la solution complète de l'exercice 3.</p>
-          <p class="chat-end" data-i18n="home.v2.them.end">L'élève recopie.</p>
-        </div>
-        <div class="chat us">
-          <div class="chat-who"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Galac6</span></div>
-          <p class="bub me" data-i18n="home.v2.ask">Tu peux me faire l'exercice 3 ?</p>
-          <p class="bub ai" data-i18n="home.v2.us.quote">Qu'est-ce que tu cherches à calculer ? Commence par me dire ce que l'énoncé te donne.</p>
-          <p class="chat-end" data-i18n="home.v2.us.end">L'élève réfléchit.</p>
-        </div>
-      </div>
-      <figcaption><a href="/alternative-chatgpt-devoirs" data-i18n="home.v2.chatgpt">Pourquoi pas ChatGPT pour les devoirs ? →</a></figcaption>
-    </figure>
+    <button type="button" class="video-link" id="video-open"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></span><span>La vidéo, 1 min 35</span></button>
   </div>
-
-  <!-- ═══ TROIS IDÉES ═══ -->
-  <section id="idees">
-    <h2 class="h-title" data-i18n="home.v2.ideas.title">Galac6 en trois idées</h2>
-    <div class="ideas">
-      <a class="idea" href="/methode-pedagogique">
-        <span class="idea-ico"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span>
-        <h3 data-i18n="home.v2.i1.t">Le cours du professeur</h3>
-        <p data-i18n="home.v2.i1.d">L'élève travaille sur la leçon de son professeur, ou sur des fiches alignées sur le programme officiel.</p>
-        <span class="more" data-i18n="home.v2.i1.l">La méthode →</span>
-      </a>
-      <a class="idea" href="/familles">
-        <span class="idea-ico"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span>
-        <h3 data-i18n="home.v2.i2.t">Il fait réfléchir</h3>
-        <p data-i18n="home.v2.i2.d">Des questions et des indices, jamais la réponse toute faite. Dictées, calcul mental, brevet et bac compris.</p>
-        <span class="more" data-i18n="home.v2.i2.l">Tout ce que fait Galac6 →</span>
-      </a>
-      <a class="idea" href="/ecole">
-        <span class="idea-ico"><svg class="ico" aria-hidden="true"><use href="#i-trend"/></svg></span>
-        <h3 data-i18n="home.v2.i3.t">On voit les progrès</h3>
-        <p data-i18n="home.v2.i3.d">Notion par notion, pour l'élève, ses parents et son professeur.</p>
-        <span class="mm" role="img" data-i18n-aria="home.v2.mm.aria" aria-label="Exemple de carte de maîtrise : deux notions acquises, deux en cours, une à revoir"><i class="a"></i><i class="a"></i><i class="c"></i><i class="r"></i><i class="c"></i></span>
-        <span class="mm-legend"><span><i class="a"></i><span data-i18n="home.m.a">Acquis</span></span><span><i class="c"></i><span data-i18n="home.m.c">En cours</span></span><span><i class="r"></i><span data-i18n="home.m.r">À revoir</span></span></span>
-        <span class="more" data-i18n="home.v2.i3.l">Pour les professeurs →</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- ═══ CONFIANCE : trois engagements, le détail est sur /donnees-eleves ═══ -->
-  <div class="trust-band">
-    <ul class="pills" data-i18n-aria="home.v2.trust.aria" aria-label="Nos engagements">
-      <li><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="home.v2.trust1">Données hébergées en France, IA traitée en Europe</span></li>
-      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="home.v2.trust2">Aligné sur les programmes officiels</span></li>
-      <li><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg><span data-i18n="home.v2.trust3">Accord d'un parent pour les moins de 15 ans</span></li>
-    </ul>
-    <a class="trust-more" href="/donnees-eleves" data-i18n="home.v2.trust.more">Données des élèves : le détail →</a>
-  </div>
-
-  <!-- ═══ TROIS QUESTIONS (les 15 sont sur /questions) ═══ -->
-  <section id="faq">
-    <h2 class="h-title" data-i18n="home.v2.faq.title">Questions fréquentes</h2>
-    <div class="faq-list">
-
-      <div class="faq-item">
-        <button class="faq-question" aria-expanded="false">
-          <span data-i18n="faq.qwhat">Qu'est-ce que Galac6 (galac6.io) ?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">
-          <div class="faq-answer-inner" data-i18n-html="faq.awhat"><strong>Galac6 (galac6.io)</strong> prolonge à la maison la pédagogie du professeur. Le professeur partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles à partir de ce cours : une IA l'interroge sur sa leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français pour les élèves du CP à la Terminale, construit sur le programme de l'Éducation nationale, qui aide aussi les professeurs à préparer, à corriger et à suivre chaque élève notion par notion. Il compte 433 sujets officiels, dont plus de 200 annales du brevet et du bac. Les données sont hébergées en France et l'IA est traitée en Europe.</div>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" aria-expanded="false">
-          <span data-i18n="faq.q2">Galac6 donne-t-il les réponses aux élèves ?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">
-          <div class="faq-answer-inner" data-i18n-html="faq.a2">
-            <strong>Non — et c'est toute la différence.</strong> Galac6 ne fait pas les devoirs à la place de votre enfant. Il l'aide à <strong>se poser les bonnes questions</strong>, à identifier ce qu'il ne sait pas encore, pour qu'il trouve lui-même les réponses. L'objectif : construire de la vraie confiance, pas de fausses notes.
-          </div>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" aria-expanded="false">
-          <span data-i18n="faq.q10">Combien coûte Galac6 ?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-answer">
-          <div class="faq-answer-inner" data-i18n-html="faq.a10">
-            Galac6 est un service payant. Pour l'essayer, l'offre Découverte, sans carte bancaire, donne accès à toutes les fonctionnalités en quantité limitée, rechargée chaque mois : 5 messages au tuteur, une dictée, un quiz, une aide aux devoirs avec photo et un sujet type brevet ou bac. <strong>Pour tout Galac6 en illimité</strong> : l'offre Élève à 69 € par an ou 7,99 € par mois, et l'offre Famille, jusqu'à 4 enfants, à 99 € par an ou 11,99 € par mois. Ces deux offres comprennent toutes les annales officielles du brevet et du bac, en entier et en conditions d'examen. Le Pack Examen, à 19 € (14 € avec un abonnement à l'année), ajoute la seconde correction des copies, les oraux blancs à la voix et le Concours général. Pour les écoles, le tarif est sur devis, avec un <a href="/ecole">pilote gratuit de 3 mois sur 3 classes</a>, sans engagement. Le détail est sur la page <a href="/tarifs">Tarifs</a>.
-          </div>
-        </div>
-      </div>
-
-    </div>
-    <p class="faq-all"><a href="/questions" data-i18n="home.v2.faq.all">Toutes les questions fréquentes →</a></p>
-    <p class="updated"><time datetime="2026-12-03">Mis à jour le 3 décembre 2026</time></p>
-  </section>
-
-  <!-- Vidéo de présentation : fenêtre ouverte au clic. RGPD : rien n'est chargé depuis YouTube avant le clic (domaine youtube-nocookie ensuite) -->
-  <dialog class="video-dialog" id="video-dialog" data-i18n-aria="home.video.aria" aria-label="Vidéo de présentation de Galac6">
-    <button type="button" class="video-close" id="video-close" data-i18n-aria="home.v2.video.close" aria-label="Fermer la vidéo">×</button>
+  <dialog class="video-dialog" id="video-dialog" aria-label="Vidéo de présentation de Galac6">
+    <button type="button" class="video-close" id="video-close" aria-label="Fermer la vidéo">×</button>
     <div class="video-box" id="video-box"></div>
-    <p class="video-note" data-i18n="home.video.note">La vidéo est hébergée par YouTube : elle ne se charge que si vous cliquez.</p>
+    <p class="video-note">La vidéo est hébergée par YouTube : elle ne se charge que si vous cliquez.</p>
   </dialog>
   </main>
 
@@ -798,22 +615,6 @@
 <script src="cookie-consent.js"></script>
 <script src="i18n.js"></script>
 <script>
-  // FAQ : une seule réponse ouverte à la fois
-  document.querySelectorAll('.faq-question').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var item = btn.closest('.faq-item');
-      var isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item').forEach(function(i) {
-        i.classList.remove('open');
-        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
-      });
-      if (!isOpen) {
-        item.classList.add('open');
-        btn.setAttribute('aria-expanded', 'true');
-      }
-    });
-  });
-
   // Vidéo de présentation : le lecteur YouTube n'est inséré qu'au clic, dans une fenêtre
   (function () {
     var url = 'https://www.youtube-nocookie.com/embed/-wfvQ26EqLw?autoplay=1&rel=0&cc_load_policy=0';
