@@ -64,6 +64,10 @@ GROUPS = {
     'dictee': {'src': 'dictee-en-ligne.html', 'src_lang': 'fr'},
     'annales': {'src': 'annales-brevet-bac.html', 'src_lang': 'fr'},
     'methode': {'src': 'methode-pedagogique.html', 'src_lang': 'fr'},  # page Méthode pédagogique traduite dans les 6 langues (09/11/2026)
+    # Pages Élèves, Parents et Questions fréquentes (refonte du 03/12/2026), traduites dans les 6 langues
+    'eleves': {'src': 'eleves.html', 'src_lang': 'fr'},
+    'parents': {'src': 'parents.html', 'src_lang': 'fr'},
+    'questions': {'src': 'questions.html', 'src_lang': 'fr'},
     # Soutien scolaire : version anglaise écrite à la main (en/ai-tutoring.html), le groupe sert aux hreflang, au sélecteur de langue,
     # aux liens traduits et au plan du site ; le script ne la génère pas (handmade)
     'soutien': {'src': 'soutien-scolaire-ia.html', 'src_lang': 'fr', 'handmade': True},
@@ -87,6 +91,9 @@ SLUGS = {
     'methode': {'fr': '/methode-pedagogique', 'en': '/en/teaching-method', 'es': '/es/metodo-pedagogico', 'it': '/it/metodo-didattico',
                 'de': '/de/lernmethode', 'pt': '/pt/metodo-pedagogico', 'nl': '/nl/onderwijsmethode'},
     'soutien': {'fr': '/soutien-scolaire-ia', 'en': '/en/ai-tutoring'},
+    'eleves': {'fr': '/eleves', 'en': '/en/students', 'es': '/es/alumnos', 'it': '/it/studenti', 'de': '/de/schueler', 'pt': '/pt/alunos', 'nl': '/nl/leerlingen'},
+    'parents': {'fr': '/parents', 'en': '/en/parents', 'es': '/es/padres', 'it': '/it/genitori', 'de': '/de/eltern', 'pt': '/pt/pais', 'nl': '/nl/ouders'},
+    'questions': {'fr': '/questions', 'en': '/en/faq', 'es': '/es/preguntas', 'it': '/it/domande', 'de': '/de/fragen', 'pt': '/pt/perguntas', 'nl': '/nl/vragen'},
     'brevet': {'fr': '/reviser-brevet', 'en': '/en/brevet-revision'},
     'calcul': {'fr': '/calcul-mental-en-ligne', 'en': '/en/mental-math-online'},
     'fiches': {'fr': '/fiches-revision-ia', 'en': '/en/ai-revision-notes'},
@@ -105,6 +112,9 @@ PATH_TO_GROUP = {
     '/familles-francaises-etranger': 'expat', '/familles-francaises-etranger.html': 'expat',
     '/dictee-en-ligne': 'dictee', '/dictee-en-ligne.html': 'dictee',
     '/annales-brevet-bac': 'annales', '/annales-brevet-bac.html': 'annales',
+    '/eleves': 'eleves', '/eleves.html': 'eleves', '/students': 'eleves',
+    '/parents': 'parents', '/parents.html': 'parents',
+    '/questions': 'questions', '/questions.html': 'questions', '/faq': 'questions',
     '/methode-pedagogique': 'methode', '/methode-pedagogique.html': 'methode', '/teaching-method': 'methode',
     '/soutien-scolaire-ia': 'soutien', '/soutien-scolaire-ia.html': 'soutien', '/ai-tutoring': 'soutien',
     '/reviser-brevet': 'brevet', '/reviser-brevet.html': 'brevet', '/brevet-revision': 'brevet',
@@ -127,7 +137,8 @@ CRUMB_FR = {'familles': 'Familles', 'ecole': 'Professeurs et écoles', 'about': 
             'etranger': "Écoles françaises à l'étranger", 'expat': "Familles françaises à l'étranger",
             'dictee': 'Dictée en ligne', 'annales': 'Annales du brevet et du bac'}
 CRUMB_KEY = {'familles': 'nav.families', 'ecole': 'nav.school', 'about': 'nav.about', 'tarifs': 'nav.pricing', 'etranger': 'etranger.crumb',
-             'expat': 'expat.crumb', 'dictee': 'dictee.crumb', 'annales': 'annales.crumb', 'methode': 'method.crumb'}
+             'expat': 'expat.crumb', 'dictee': 'dictee.crumb', 'annales': 'annales.crumb', 'methode': 'method.crumb',
+             'eleves': 'eleves.crumb', 'parents': 'parents.crumb', 'questions': 'questions.crumb'}
 # Pages françaises dont les données structurées sont écrites par ce script (les autres : à la main ;
 # familles.html garde ses données faites à la main, ses versions traduites sont générées)
 # dictee-en-ligne.html (réécrite le 01/11/2026) a ses propres données structurées (SoftwareApplication, offres) : à la main
