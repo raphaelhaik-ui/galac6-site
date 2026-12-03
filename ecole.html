@@ -438,6 +438,34 @@
     @media (min-width: 901px) and (max-width: 1240px) { .navbar-links { gap: 1rem; } .navbar-links a { font-size: 0.82rem; } }
       .updated { color: var(--text-muted, #8a8aa3); font-size: 0.85rem; margin-top: 0.75rem; }
     /* ─── Page École épurée (03/12/2026) ─── */
+    /* Fiche complète d'un élève (03/12/2026) */
+    .fe-wrap { margin-top: 64px; }
+    .fe-head { margin-bottom: 24px; }
+    .fe-h { font-size: clamp(1.35rem, 2.6vw, 1.8rem); }
+    .fe-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+    .fe-box { background: var(--bg-raised); border: 1px solid var(--border); border-radius: 14px; padding: 18px; min-width: 0; }
+    .fe-box h4 { font-size: .95rem; font-weight: 700; margin: 0 0 12px; }
+    .fe-bars { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    .fe-bars li { display: grid; grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr) 5.2rem; align-items: center; gap: 10px; font-size: .88rem; }
+    .fe-sub { color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .fe-bar { height: 10px; border-radius: 6px; background: #22223a; overflow: hidden; }
+    .fe-bar i { display: block; height: 100%; border-radius: 6px; }
+    .fe-bar i.a, .fe-k.a { background: #34d399; } .fe-bar i.c { background: #fbbf24; } .fe-bar i.r { background: #f87171; }
+    .fe-tag { font-size: .75rem; font-weight: 700; text-align: right; }
+    .fe-tag.a { color: #34d399; } .fe-tag.c { color: #fbbf24; } .fe-tag.r { color: #f87171; }
+    .fe-radar, .fe-line { display: block; width: 100%; height: auto; max-width: 380px; margin: 0 auto; overflow: visible; }
+    .fe-leg { display: flex; justify-content: center; gap: 18px; font-size: .82rem; color: var(--text-muted); margin-top: 6px; }
+    .fe-leg span { display: inline-flex; align-items: center; gap: 6px; }
+    .fe-k { display: inline-block; width: 18px; height: 0; border-top: 2px solid #a78bfa; }
+    .fe-k.cls { border-top: 2px dashed #8a8aa3; }
+    .fe-note { color: var(--text-muted); font-size: .82rem; margin: -6px 0 8px; }
+    .fe-up { color: #34d399; font-weight: 700; font-size: .95rem; text-align: center; margin-top: 4px; }
+    .fe-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .fe-steps li { display: grid; gap: 2px; padding: 12px 14px; border-radius: 12px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text-muted); font-size: .9rem; }
+    .fe-steps b { color: var(--text); font-size: .92rem; }
+    .fe-steps li:first-child { border-color: var(--primary); }
+    @media (max-width: 860px) { .fe-grid { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 420px) { .fe-bars li { grid-template-columns: minmax(0, 7.2rem) minmax(0, 1fr) 4.6rem; gap: 8px; font-size: .82rem; } .fe-box { padding: 14px; } }
     .r-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
     .r-card { display: flex; flex-direction: column; gap: 12px; padding: 24px 20px; border-radius: 20px; background: var(--bg-card); border: 1px solid var(--border); }
     .r-src { font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--primary-light); }
@@ -750,6 +778,58 @@
           <span><i class="lg a"><svg class="hm" aria-hidden="true"><use href="#hm-a"/></svg></i><span data-i18n="sch.heat.a">Acquis</span></span>
           <span><i class="lg c"><svg class="hm" aria-hidden="true"><use href="#hm-c"/></svg></i><span data-i18n="sch.heat.c">En cours</span></span>
           <span><i class="lg r"><svg class="hm" aria-hidden="true"><use href="#hm-r"/></svg></i><span data-i18n="sch.heat.r">À revoir</span></span>
+        </div>
+      </div>
+
+      <!-- Vision complète d'un élève (03/12/2026) : données fictives, cohérentes avec la ligne de Tom dans le tableau ci-dessus -->
+      <div class="fe-wrap" id="fiche-eleve">
+        <div class="sec-head center fe-head">
+          <h3 class="h2 fe-h">Et chaque élève, en entier</h3>
+          <p class="lead">Pour chaque élève : ses matières, ses notions et sa progression, pour décider de la suite à lui donner.</p>
+        </div>
+        <div class="heat-wrap fe-card">
+          <div class="m-head">
+            <div><strong>Fiche élève · Tom · 4e B</strong><small>Toutes les matières, notion par notion</small></div>
+            <span class="example">Exemple · données fictives</span>
+          </div>
+          <div class="fe-grid">
+            <section class="fe-box" aria-labelledby="fe-b1">
+              <h4 id="fe-b1">Toutes ses matières</h4>
+              <ul class="fe-bars"><li><span class="fe-sub">Français</span><span class="fe-bar"><i class="a" style="width:74%"></i></span><span class="fe-tag a">Acquis</span></li><li><span class="fe-sub">Histoire-géo</span><span class="fe-bar"><i class="c" style="width:66%"></i></span><span class="fe-tag c">En cours</span></li><li><span class="fe-sub">Anglais</span><span class="fe-bar"><i class="c" style="width:61%"></i></span><span class="fe-tag c">En cours</span></li><li><span class="fe-sub">SVT</span><span class="fe-bar"><i class="a" style="width:70%"></i></span><span class="fe-tag a">Acquis</span></li><li><span class="fe-sub">Physique-chimie</span><span class="fe-bar"><i class="c" style="width:47%"></i></span><span class="fe-tag c">En cours</span></li><li><span class="fe-sub">Mathématiques</span><span class="fe-bar"><i class="r" style="width:36%"></i></span><span class="fe-tag r">À revoir</span></li></ul>
+            </section>
+            <section class="fe-box" aria-labelledby="fe-b2">
+              <h4 id="fe-b2">Ses notions en mathématiques</h4>
+              <svg class="fe-radar" viewBox="0 0 320 300" role="img" aria-labelledby="fe-r-t fe-r-d">
+              <title id="fe-r-t">Les notions de Tom en mathématiques, comparées à la classe</title>
+              <desc id="fe-r-d">Tom (données fictives) est en cours sur les nombres relatifs et la proportionnalité, et doit revoir les fractions, Pythagore, le calcul littéral et les équations. La moyenne de la classe est plus haute sur toutes les notions.</desc>
+              <polygon points="160.0,125.0 181.7,137.5 181.7,162.5 160.0,175.0 138.3,162.5 138.3,137.5" fill="none" stroke="#2c2c48" stroke-width="1"/><polygon points="160.0,100.0 203.3,125.0 203.3,175.0 160.0,200.0 116.7,175.0 116.7,125.0" fill="none" stroke="#2c2c48" stroke-width="1"/><polygon points="160.0,75.0 225.0,112.5 225.0,187.5 160.0,225.0 95.0,187.5 95.0,112.5" fill="none" stroke="#2c2c48" stroke-width="1"/><polygon points="160.0,50.0 246.6,100.0 246.6,200.0 160.0,250.0 73.4,200.0 73.4,100.0" fill="none" stroke="#2c2c48" stroke-width="1"/><line x1="160" y1="150" x2="160.0" y2="50.0" stroke="#2c2c48" stroke-width="1"/><line x1="160" y1="150" x2="246.6" y2="100.0" stroke="#2c2c48" stroke-width="1"/><line x1="160" y1="150" x2="246.6" y2="200.0" stroke="#2c2c48" stroke-width="1"/><line x1="160" y1="150" x2="160.0" y2="250.0" stroke="#2c2c48" stroke-width="1"/><line x1="160" y1="150" x2="73.4" y2="200.0" stroke="#2c2c48" stroke-width="1"/><line x1="160" y1="150" x2="73.4" y2="100.0" stroke="#2c2c48" stroke-width="1"/>
+              <polygon points="160.0,72.0 220.6,115.0 213.7,181.0 160.0,180.0 108.0,180.0 112.4,122.5" fill="none" stroke="#8a8aa3" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <polygon points="160.0,95.0 181.7,137.5 186.0,165.0 160.0,170.0 112.4,177.5 138.3,137.5" fill="rgba(124,92,252,.28)" stroke="#a78bfa" stroke-width="2"/>
+              <circle cx="160.0" cy="95.0" r="3.5" fill="#a78bfa"/><circle cx="181.7" cy="137.5" r="3.5" fill="#a78bfa"/><circle cx="186.0" cy="165.0" r="3.5" fill="#a78bfa"/><circle cx="160.0" cy="170.0" r="3.5" fill="#a78bfa"/><circle cx="112.4" cy="177.5" r="3.5" fill="#a78bfa"/><circle cx="138.3" cy="137.5" r="3.5" fill="#a78bfa"/><text x="160.0" y="36.0" text-anchor="middle" font-size="11" fill="#8a8aa3">Nombres relatifs</text><text x="262.2" y="95.0" text-anchor="start" font-size="11" fill="#8a8aa3">Fractions</text><text x="262.2" y="213.0" text-anchor="start" font-size="11" fill="#8a8aa3">Pythagore</text><text x="160.0" y="272.0" text-anchor="middle" font-size="11" fill="#8a8aa3">Calcul littéral</text><text x="57.8" y="213.0" text-anchor="end" font-size="11" fill="#8a8aa3">Proportionnalité</text><text x="57.8" y="95.0" text-anchor="end" font-size="11" fill="#8a8aa3">Équations</text>
+            </svg>
+              <p class="fe-leg"><span><i class="fe-k tom"></i>Tom</span><span><i class="fe-k cls"></i>Moyenne de la classe</span></p>
+            </section>
+            <section class="fe-box" aria-labelledby="fe-b3">
+              <h4 id="fe-b3">Sa progression</h4>
+              <p class="fe-note">Score moyen aux interrogations sur ses leçons, sur 100</p>
+              <svg class="fe-line" viewBox="0 0 320 175" role="img" aria-labelledby="fe-l-t fe-l-d">
+              <title id="fe-l-t">Progression de Tom sur six semaines</title>
+              <desc id="fe-l-d">Score moyen de Tom aux interrogations sur ses leçons (données fictives) : 32, 35, 41, 44, 50 puis 54 sur 100, de la semaine 1 à la semaine 6.</desc>
+              <defs><linearGradient id="fe-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".35"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient></defs>
+              <line x1="34" x2="300" y1="150.0" y2="150.0" stroke="#1e1e32"/><text x="28" y="154.0" text-anchor="end" font-size="10" fill="#8a8aa3">0</text><line x1="34" x2="300" y1="85.0" y2="85.0" stroke="#1e1e32"/><text x="28" y="89.0" text-anchor="end" font-size="10" fill="#8a8aa3">50</text><line x1="34" x2="300" y1="20.0" y2="20.0" stroke="#1e1e32"/><text x="28" y="24.0" text-anchor="end" font-size="10" fill="#8a8aa3">100</text><polygon points="34.0,150 34.0,108.4 87.2,104.5 140.4,96.7 193.6,92.8 246.8,85.0 300.0,79.8 300.0,150" fill="url(#fe-g)"/><polyline points="34.0,108.4 87.2,104.5 140.4,96.7 193.6,92.8 246.8,85.0 300.0,79.8" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34.0" cy="108.4" r="3.5" fill="#34d399"/><circle cx="87.2" cy="104.5" r="3.5" fill="#34d399"/><circle cx="140.4" cy="96.7" r="3.5" fill="#34d399"/><circle cx="193.6" cy="92.8" r="3.5" fill="#34d399"/><circle cx="246.8" cy="85.0" r="3.5" fill="#34d399"/><circle cx="300.0" cy="79.8" r="3.5" fill="#34d399"/><text x="34.0" y="168" text-anchor="middle" font-size="10" fill="#8a8aa3">S1</text><text x="87.2" y="168" text-anchor="middle" font-size="10" fill="#8a8aa3">S2</text><text x="140.4" y="168" text-anchor="middle" font-size="10" fill="#8a8aa3">S3</text><text x="193.6" y="168" text-anchor="middle" font-size="10" fill="#8a8aa3">S4</text><text x="246.8" y="168" text-anchor="middle" font-size="10" fill="#8a8aa3">S5</text><text x="300.0" y="168" text-anchor="middle" font-size="10" fill="#8a8aa3">S6</text>
+              <text x="300.0" y="69.8" text-anchor="end" font-size="11" font-weight="700" fill="#34d399">54</text>
+            </svg>
+              <p class="fe-up">+22 points en six semaines</p>
+            </section>
+            <section class="fe-box fe-next" aria-labelledby="fe-b4">
+              <h4 id="fe-b4">La suite à lui donner</h4>
+              <ul class="fe-steps">
+                <li><b>Remédiation</b>des exercices sur mesure sur les fractions et le calcul littéral</li>
+                <li><b>Interrogation</b>sur Pythagore, avant le prochain contrôle</li>
+                <li><b>Point fort</b>la proportionnalité progresse : à encourager</li>
+              </ul>
+            </section>
+          </div>
         </div>
       </div>
     </div>
