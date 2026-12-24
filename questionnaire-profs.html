@@ -243,7 +243,7 @@ function draw(){
  document.documentElement.lang=S.l;document.documentElement.dir=/^(ar|he)$/.test(S.l)?"rtl":"ltr";document.title=tx(["Questionnaire professeurs","Teacher survey"]);
  for(const k of["ti","intro"])$(k).textContent=tx(T[k]);
  $("lang").value=S.l;
- $("who").innerHTML=`<h3>${tx(T.who)}</h3><p>${tx(T.whop)}</p><p class="ct"><a href="https://galac6.io" target="_blank" rel="noopener">galac6.io</a><a href="mailto:hello@galac6.io">hello@galac6.io</a></p>`;
+ $("who").innerHTML=`<h3>${tx(T.who)}</h3><p>${tx(T.whop)}</p><p class="ct"><a href="mailto:hello@galac6.io">hello@galac6.io</a></p>`;
  for(const k of["ti","intro","who"])$(k).hidden=S.done;
  $("form").innerHTML=CH.map((c,n)=>`<section class="ch c${n}" ><div class="cap"><span>${ic(c[1])}</span><h2>${tx(c[0])}</h2></div>${PARTS[n].map(block).join("")}${n<CH.length-1?"":`<div class="q"><h3 class="qt">${tx(T.say)}</h3><textarea id="w-say" maxlength="6000" rows="5" aria-label="${esc(tx(T.say))}" placeholder="${esc(tx(T.sayp))}">${esc(S.w.say||"")}</textarea>${E.map(([i,t,y])=>`<label>${tx(t)}<input id="w-${i}" type="${y}" value="${esc(S.w[i]||"")}"></label>`).join("")}</div><input class="hp" id="w-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="nav"><button class="send" id="go">${tx(T.send)}</button><p id="err" role="alert"></p><p class="priv">${tx(T.priv)} <a href="/privacy.html" target="_blank" rel="noopener">${tx(T.pol)}</a></p></div>${share()}`}</section>`).join("");
  $("done").innerHTML=`<h2>${tx(T.th)}</h2><p>${tx(T.thp)}</p>${share()}<div class="nav"><button class="send alt" id="back" type="button">${tx(T.back)}</button></div>`;
