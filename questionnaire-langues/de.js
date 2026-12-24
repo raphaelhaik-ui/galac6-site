@@ -1,5 +1,9 @@
 (window.I18N??={})["de"]={
- "What makes your life as a teacher hardest?": "Was macht Ihnen das Leben als Lehrkraft am schwersten?",
+ "First name (optional)": "Vorname (freiwillig)",
+ "Last name (optional)": "Nachname (freiwillig)",
+ "School or university (optional)": "Schule oder Hochschule (freiwillig)",
+ "Please add your email, or clear your name and school.": "Bitte ergänzen Sie Ihre E-Mail-Adresse oder löschen Sie Name und Schule.",
+ "Teachers, let's build tomorrow's tools together": "Liebe Lehrkräfte, gestalten wir gemeinsam Ihre Werkzeuge von morgen",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 Fragen, etwa 4 Minuten, fast alles mit einem Klick. Diese Umfrage wird von Galac6 durchgeführt. Wir entwickeln Werkzeuge für Lehrkräfte und ihre Lernenden. Ihre Antworten entscheiden, was wir zuerst entwickeln.",
  "Other": "Sonstiges",
  "Tell us in a few words": "Bitte kurz erläutern",
@@ -134,7 +138,7 @@
  "Your classroom": "Ihre Klasse",
  "Your tools": "Ihre Werkzeuge",
  "Over to you": "Sie haben das Wort",
- "9 questions, about 4 minutes.": "9 Fragen, etwa 4 Minuten.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Sagen Sie uns, was Ihnen die Arbeit schwer macht und was Ihnen wirklich helfen würde. 9 Fragen, etwa 4 Minuten.",
  "Grades, attendance, messages to families": "Noten, Fehlzeiten, Elternnachrichten",
  "Sharing lessons and homework": "Unterricht und Aufgaben teilen",
  "Quizzes and classroom games": "Quiz und Spiele im Unterricht",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Das Senden hat nicht geklappt. Ihre Antworten sind noch da: Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
  "Please answer at least one question before sending.": "Bitte beantworten Sie mindestens eine Frage, bevor Sie absenden.",
  "Please check your email address.": "Bitte prüfen Sie Ihre E-Mail-Adresse.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Ihre Antworten werden in Frankreich gespeichert, ohne Ihren Namen und ohne Ihre E-Mail-Adresse, damit wir entscheiden können, was wir entwickeln. Ihre E-Mail-Adresse wird, falls Sie sie angeben, getrennt aufbewahrt, bis Sie sich abmelden. Bitte nennen Sie keine Schülernamen. Ihre Rechte: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Ihre Antworten werden in Frankreich gespeichert, ohne Ihren Namen und ohne Ihre E-Mail-Adresse, damit wir entscheiden können, was wir entwickeln. Ihre Kontaktdaten (E-Mail-Adresse, Name, Schule) werden, falls Sie sie angeben, getrennt aufbewahrt, bis Sie sich abmelden. Bitte nennen Sie keine Schülernamen. Ihre Rechte: hello@galac6.io.",
  "Privacy policy": "Datenschutzerklärung"
 };

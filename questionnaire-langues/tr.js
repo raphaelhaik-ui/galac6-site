@@ -1,5 +1,9 @@
 (window.I18N??={})["tr"]={
- "What makes your life as a teacher hardest?": "Öğretmenlik hayatınızı en çok ne zorlaştırıyor?",
+ "First name (optional)": "Ad (isteğe bağlı)",
+ "Last name (optional)": "Soyadı (isteğe bağlı)",
+ "School or university (optional)": "Okul veya üniversite (isteğe bağlı)",
+ "Please add your email, or clear your name and school.": "E-posta adresinizi ekleyin ya da adınızı ve okulunuzu silin.",
+ "Teachers, let's build tomorrow's tools together": "Öğretmenler, yarının araçlarını birlikte geliştirelim",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 soru, yaklaşık 4 dakika, neredeyse hepsi tek tıkla. Bu anketi, öğretmenler ve öğrencileri için araçlar geliştiren Galac6 yürütüyor. Önce neyi geliştireceğimizi sizin yanıtlarınız belirleyecek.",
  "Other": "Diğer",
  "Tell us in a few words": "Birkaç kelimeyle belirtin",
@@ -134,7 +138,7 @@
  "Your classroom": "Sınıfınız",
  "Your tools": "Araçlarınız",
  "Over to you": "Söz sizde",
- "9 questions, about 4 minutes.": "9 soru, yaklaşık 4 dakika.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "İşinizi neyin zorlaştırdığını ve size gerçekten neyin yardımcı olacağını bize anlatın. 9 soru, yaklaşık 4 dakika.",
  "Grades, attendance, messages to families": "Notlar, devamsızlık, ailelere mesajlar",
  "Sharing lessons and homework": "Ders ve ödev paylaşımı",
  "Quizzes and classroom games": "Sınıfta quiz ve oyunlar",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Gönderilemedi. Yanıtlarınız hâlâ burada: bağlantınızı kontrol edip yeniden deneyin.",
  "Please answer at least one question before sending.": "Göndermeden önce en az bir soruyu yanıtlayın.",
  "Please check your email address.": "E-posta adresinizi kontrol edin.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Yanıtlarınız, neyi geliştireceğimize karar vermek için adınız ve e-posta adresiniz olmadan Fransa'da saklanır. E-posta adresinizi bırakırsanız, abonelikten çıkana kadar ayrı tutulur. Lütfen hiçbir öğrencinin adını yazmayın. Haklarınız: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Yanıtlarınız, neyi geliştireceğimize karar vermek için adınız ve e-posta adresiniz olmadan Fransa'da saklanır. İletişim bilgilerinizi (e-posta, ad, okul) bırakırsanız, abonelikten çıkana kadar ayrı tutulur. Lütfen hiçbir öğrencinin adını yazmayın. Haklarınız: hello@galac6.io.",
  "Privacy policy": "Gizlilik politikası"
 };

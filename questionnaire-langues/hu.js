@@ -1,5 +1,9 @@
 (window.I18N??={})["hu"]={
- "What makes your life as a teacher hardest?": "Mi nehezíti meg leginkább az életét pedagógusként?",
+ "First name (optional)": "Keresztnév (nem kötelező)",
+ "Last name (optional)": "Vezetéknév (nem kötelező)",
+ "School or university (optional)": "Iskola vagy egyetem (nem kötelező)",
+ "Please add your email, or clear your name and school.": "Adja meg az e-mail-címét, vagy törölje a nevét és az iskoláját.",
+ "Teachers, let's build tomorrow's tools together": "Pedagógusok, építsük meg együtt a holnap eszközeit",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 kérdés, körülbelül 4 perc, szinte minden egy kattintás. A kérdőívet a Galac6 készítette, amely tanároknak, diákjaiknak és hallgatóiknak fejleszt eszközöket. Az Ön válaszai döntik el, mit építünk meg először.",
  "Other": "Egyéb",
  "Tell us in a few words": "Írja le néhány szóban",
@@ -134,7 +138,7 @@
  "Your classroom": "Az Ön osztálya",
  "Your tools": "Az Ön eszközei",
  "Over to you": "Öné a szó",
- "9 questions, about 4 minutes.": "9 kérdés, körülbelül 4 perc.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Mondja el, mi nehezíti meg a munkáját, és mi segítene igazán. 9 kérdés, körülbelül 4 perc.",
  "Grades, attendance, messages to families": "Jegyek, hiányzások, üzenetek a családoknak",
  "Sharing lessons and homework": "Tananyag és házi feladat megosztása",
  "Quizzes and classroom games": "Kvízek és játékok az órán",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "A küldés nem sikerült. A válaszai megmaradtak: ellenőrizze a kapcsolatot, és próbálja újra.",
  "Please answer at least one question before sending.": "Küldés előtt válaszoljon legalább egy kérdésre.",
  "Please check your email address.": "Ellenőrizze az e-mail-címét.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Válaszait Franciaországban tároljuk, a neve és az e-mail-címe nélkül, hogy eldöntsük, mit fejlesszünk. Ha megadja az e-mail-címét, azt külön őrizzük, amíg le nem iratkozik. Kérjük, ne írja le diákok nevét. Az Ön jogai: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Válaszait Franciaországban tároljuk, a neve és az e-mail-címe nélkül, hogy eldöntsük, mit fejlesszünk. Ha megadja az elérhetőségeit (e-mail-cím, név, iskola), azokat külön őrizzük, amíg le nem iratkozik. Kérjük, ne írja le diákok nevét. Az Ön jogai: hello@galac6.io.",
  "Privacy policy": "Adatvédelmi szabályzat"
 };

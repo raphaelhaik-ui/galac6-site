@@ -1,5 +1,9 @@
 (window.I18N??={})["hi"]={
- "What makes your life as a teacher hardest?": "शिक्षक के रूप में आपको सबसे ज़्यादा कठिनाई किस बात से होती है?",
+ "First name (optional)": "नाम (वैकल्पिक)",
+ "Last name (optional)": "उपनाम (वैकल्पिक)",
+ "School or university (optional)": "स्कूल या विश्वविद्यालय (वैकल्पिक)",
+ "Please add your email, or clear your name and school.": "कृपया अपना ईमेल जोड़ें, या अपना नाम और स्कूल हटा दें।",
+ "Teachers, let's build tomorrow's tools together": "शिक्षक साथियो, आइए मिलकर कल के टूल बनाएँ",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 सवाल, लगभग 4 मिनट, लगभग सब एक क्लिक में। यह सर्वेक्षण Galac6 कर रहा है, जो शिक्षकों और उनके विद्यार्थियों के लिए टूल बनाता है। आपके उत्तर तय करेंगे कि हम सबसे पहले क्या बनाएँ।",
  "Other": "अन्य",
  "Tell us in a few words": "कुछ शब्दों में बताएँ",
@@ -134,7 +138,7 @@
  "Your classroom": "आपकी कक्षा",
  "Your tools": "आपके टूल",
  "Over to you": "अब आपकी बारी",
- "9 questions, about 4 minutes.": "9 सवाल, लगभग 4 मिनट।",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "हमें बताइए कि आपको किन बातों से कठिनाई होती है और किससे सच में मदद मिलेगी। 9 सवाल, लगभग 4 मिनट।",
  "Grades, attendance, messages to families": "अंक, उपस्थिति, परिवारों को संदेश",
  "Sharing lessons and homework": "पाठ और गृहकार्य साझा करना",
  "Quizzes and classroom games": "कक्षा में क्विज़ और खेल",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "भेजा नहीं जा सका। आपके उत्तर अभी भी यहीं हैं: अपना कनेक्शन जाँचें और फिर से कोशिश करें।",
  "Please answer at least one question before sending.": "भेजने से पहले कम से कम एक प्रश्न का उत्तर दें।",
  "Please check your email address.": "कृपया अपना ईमेल पता जाँचें।",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "आपके उत्तर फ़्रांस में, आपके नाम और ईमेल के बिना, रखे जाते हैं ताकि हम तय कर सकें कि क्या बनाना है। यदि आप अपना ईमेल देते हैं, तो उसे सदस्यता समाप्त करने तक अलग रखा जाता है। कृपया किसी छात्र का नाम न लिखें। आपके अधिकार: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "आपके उत्तर फ़्रांस में, आपके नाम और ईमेल के बिना, रखे जाते हैं ताकि हम तय कर सकें कि क्या बनाना है। यदि आप अपने संपर्क विवरण (ईमेल, नाम, स्कूल) देते हैं, तो उन्हें सदस्यता समाप्त करने तक अलग रखा जाता है। कृपया किसी छात्र का नाम न लिखें। आपके अधिकार: hello@galac6.io.",
  "Privacy policy": "गोपनीयता नीति"
 };

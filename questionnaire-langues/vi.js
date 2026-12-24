@@ -1,5 +1,9 @@
 (window.I18N??={})["vi"]={
- "What makes your life as a teacher hardest?": "Điều gì khiến công việc nhà giáo của thầy cô vất vả nhất?",
+ "First name (optional)": "Tên (không bắt buộc)",
+ "Last name (optional)": "Họ (không bắt buộc)",
+ "School or university (optional)": "Trường học hoặc đại học (không bắt buộc)",
+ "Please add your email, or clear your name and school.": "Vui lòng thêm email, hoặc xóa tên và trường.",
+ "Teachers, let's build tomorrow's tools together": "Thầy cô ơi, hãy cùng xây dựng công cụ của ngày mai",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 câu hỏi, khoảng 4 phút, hầu hết chỉ cần một lần chạm. Khảo sát này do Galac6 thực hiện, đơn vị xây dựng công cụ cho giáo viên và học sinh, sinh viên. Câu trả lời của thầy cô sẽ quyết định chúng tôi làm gì trước tiên.",
  "Other": "Khác",
  "Tell us in a few words": "Vui lòng ghi rõ trong vài từ",
@@ -134,7 +138,7 @@
  "Your classroom": "Lớp học",
  "Your tools": "Công cụ",
  "Over to you": "Lời của thầy cô",
- "9 questions, about 4 minutes.": "9 câu hỏi, khoảng 4 phút.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Hãy cho chúng tôi biết điều gì khiến công việc của thầy cô vất vả và điều gì thực sự giúp ích. 9 câu hỏi, khoảng 4 phút.",
  "Grades, attendance, messages to families": "Điểm số, điểm danh, liên lạc với gia đình",
  "Sharing lessons and homework": "Chia sẻ bài giảng và bài tập",
  "Quizzes and classroom games": "Câu đố và trò chơi trong lớp",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Gửi không thành công. Câu trả lời của quý thầy cô vẫn còn đây: vui lòng kiểm tra kết nối và thử lại.",
  "Please answer at least one question before sending.": "Vui lòng trả lời ít nhất một câu hỏi trước khi gửi.",
  "Please check your email address.": "Vui lòng kiểm tra địa chỉ email.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Câu trả lời được lưu tại Pháp, không kèm tên hay email của quý thầy cô, để quyết định những gì chúng tôi sẽ phát triển. Nếu quý thầy cô để lại email, email được lưu riêng cho đến khi hủy đăng ký. Vui lòng không ghi tên học sinh. Quyền của quý thầy cô: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Câu trả lời được lưu tại Pháp, không kèm tên hay email của quý thầy cô, để quyết định những gì chúng tôi sẽ phát triển. Nếu quý thầy cô để lại thông tin liên hệ (email, tên, trường), thông tin này được lưu riêng cho đến khi hủy đăng ký. Vui lòng không ghi tên học sinh. Quyền của quý thầy cô: hello@galac6.io.",
  "Privacy policy": "Chính sách bảo mật"
 };

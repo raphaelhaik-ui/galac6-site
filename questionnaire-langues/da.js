@@ -1,5 +1,9 @@
 (window.I18N??={})["da"]={
- "What makes your life as a teacher hardest?": "Hvad gør hverdagen som underviser sværest for dig?",
+ "First name (optional)": "Fornavn (valgfrit)",
+ "Last name (optional)": "Efternavn (valgfrit)",
+ "School or university (optional)": "Skole eller universitet (valgfrit)",
+ "Please add your email, or clear your name and school.": "Tilføj din e-mail, eller slet navn og skole.",
+ "Teachers, let's build tomorrow's tools together": "Undervisere, lad os sammen bygge morgendagens værktøjer",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 spørgsmål, cirka 4 minutter, næsten alt med ét klik. Undersøgelsen laves af Galac6, som udvikler værktøjer til undervisere og deres elever og studerende. Dine svar afgør, hvad vi bygger først.",
  "Other": "Andet",
  "Tell us in a few words": "Uddyb med et par ord",
@@ -134,7 +138,7 @@
  "Your classroom": "Din klasse",
  "Your tools": "Dine værktøjer",
  "Over to you": "Ordet er dit",
- "9 questions, about 4 minutes.": "9 spørgsmål, cirka 4 minutter.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Fortæl os, hvad der gør dit arbejde svært, og hvad der virkelig ville hjælpe dig. 9 spørgsmål, cirka 4 minutter.",
  "Grades, attendance, messages to families": "Karakterer, fravær, beskeder til hjemmet",
  "Sharing lessons and homework": "Deling af undervisning og lektier",
  "Quizzes and classroom games": "Quizzer og spil i klassen",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Afsendelsen mislykkedes. Dine svar er her stadig: tjek din forbindelse, og prøv igen.",
  "Please answer at least one question before sending.": "Besvar mindst ét spørgsmål, før du sender.",
  "Please check your email address.": "Tjek din e-mailadresse.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Dine svar gemmes i Frankrig, uden dit navn eller din e-mail, for at afgøre, hvad vi skal udvikle. Din e-mail gemmes, hvis du angiver den, særskilt, indtil du afmelder dig. Skriv ikke navne på elever. Dine rettigheder: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Dine svar gemmes i Frankrig, uden dit navn eller din e-mail, for at afgøre, hvad vi skal udvikle. Dine kontaktoplysninger (e-mail, navn, skole) gemmes, hvis du angiver dem, særskilt, indtil du afmelder dig. Skriv ikke navne på elever. Dine rettigheder: hello@galac6.io.",
  "Privacy policy": "Privatlivspolitik"
 };

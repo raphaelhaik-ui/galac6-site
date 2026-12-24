@@ -1,5 +1,9 @@
 (window.I18N??={})["nl"]={
- "What makes your life as a teacher hardest?": "Wat maakt uw leven als docent het moeilijkst?",
+ "First name (optional)": "Voornaam (optioneel)",
+ "Last name (optional)": "Achternaam (optioneel)",
+ "School or university (optional)": "School of universiteit (optioneel)",
+ "Please add your email, or clear your name and school.": "Vul uw e-mailadres in, of wis uw naam en school.",
+ "Teachers, let's build tomorrow's tools together": "Docenten, laten we samen uw hulpmiddelen van morgen bouwen",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 vragen, ongeveer 4 minuten, bijna alles met één klik. Deze vragenlijst is van Galac6, dat hulpmiddelen maakt voor docenten en hun leerlingen en studenten. Uw antwoorden bepalen wat we als eerste ontwikkelen.",
  "Other": "Anders",
  "Tell us in a few words": "Licht kort toe",
@@ -134,7 +138,7 @@
  "Your classroom": "Uw klas",
  "Your tools": "Uw tools",
  "Over to you": "Het woord is aan u",
- "9 questions, about 4 minutes.": "9 vragen, ongeveer 4 minuten.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Vertel ons wat uw werk moeilijk maakt en wat u echt zou helpen. 9 vragen, ongeveer 4 minuten.",
  "Grades, attendance, messages to families": "Cijfers, absenties, berichten aan ouders",
  "Sharing lessons and homework": "Lessen en huiswerk delen",
  "Quizzes and classroom games": "Quizzen en spellen in de klas",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Het verzenden is mislukt. Uw antwoorden staan er nog: controleer uw verbinding en probeer het opnieuw.",
  "Please answer at least one question before sending.": "Beantwoord minstens één vraag voordat u verzendt.",
  "Please check your email address.": "Controleer uw e-mailadres.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Uw antwoorden worden in Frankrijk bewaard, zonder uw naam of e-mailadres, om te bepalen wat we gaan ontwikkelen. Uw e-mailadres wordt, als u het achterlaat, apart bewaard tot u zich uitschrijft. Noem geen namen van leerlingen. Uw rechten: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Uw antwoorden worden in Frankrijk bewaard, zonder uw naam of e-mailadres, om te bepalen wat we gaan ontwikkelen. Uw contactgegevens (e-mailadres, naam, school) worden, als u ze achterlaat, apart bewaard tot u zich uitschrijft. Noem geen namen van leerlingen. Uw rechten: hello@galac6.io.",
  "Privacy policy": "Privacybeleid"
 };

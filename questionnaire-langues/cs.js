@@ -1,5 +1,9 @@
 (window.I18N??={})["cs"]={
- "What makes your life as a teacher hardest?": "Co vám v učitelské práci nejvíc komplikuje život?",
+ "First name (optional)": "Jméno (nepovinné)",
+ "Last name (optional)": "Příjmení (nepovinné)",
+ "School or university (optional)": "Škola nebo univerzita (nepovinné)",
+ "Please add your email, or clear your name and school.": "Doplňte svůj e-mail, nebo smažte jméno a školu.",
+ "Teachers, let's build tomorrow's tools together": "Učitelé, vytvořme společně nástroje zítřka",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 otázek, asi 4 minuty, téměř vše na jedno kliknutí. Dotazník připravila společnost Galac6, která vytváří nástroje pro učitele, jejich žáky a studenty. Vaše odpovědi rozhodnou, co vytvoříme jako první.",
  "Other": "Jiné",
  "Tell us in a few words": "Upřesněte několika slovy",
@@ -134,7 +138,7 @@
  "Your classroom": "Vaše třída",
  "Your tools": "Vaše nástroje",
  "Over to you": "Slovo máte vy",
- "9 questions, about 4 minutes.": "9 otázek, asi 4 minuty.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Řekněte nám, co vám komplikuje práci a co by vám opravdu pomohlo. 9 otázek, asi 4 minuty.",
  "Grades, attendance, messages to families": "Známky, docházka, zprávy rodinám",
  "Sharing lessons and homework": "Sdílení výuky a úkolů",
  "Quizzes and classroom games": "Kvízy a hry ve třídě",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Odeslání se nezdařilo. Vaše odpovědi tu stále jsou: zkontrolujte připojení a zkuste to znovu.",
  "Please answer at least one question before sending.": "Před odesláním odpovězte alespoň na jednu otázku.",
  "Please check your email address.": "Zkontrolujte svou e-mailovou adresu.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Vaše odpovědi jsou uloženy ve Francii, bez vašeho jména a e-mailu, abychom rozhodli, co budeme vyvíjet. Váš e-mail, pokud ho uvedete, uchováváme odděleně, dokud se neodhlásíte. Neuvádějte jména žáků. Vaše práva: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Vaše odpovědi jsou uloženy ve Francii, bez vašeho jména a e-mailu, abychom rozhodli, co budeme vyvíjet. Vaše kontaktní údaje (e-mail, jméno, škola), pokud je uvedete, uchováváme odděleně, dokud se neodhlásíte. Neuvádějte jména žáků. Vaše práva: hello@galac6.io.",
  "Privacy policy": "Zásady ochrany osobních údajů"
 };

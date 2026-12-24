@@ -1,5 +1,9 @@
 (window.I18N??={})["ro"]={
- "What makes your life as a teacher hardest?": "Ce vă complică cel mai mult viața de profesor?",
+ "First name (optional)": "Prenume (opțional)",
+ "Last name (optional)": "Nume de familie (opțional)",
+ "School or university (optional)": "Școală sau universitate (opțional)",
+ "Please add your email, or clear your name and school.": "Adăugați adresa de e-mail sau ștergeți numele și școala.",
+ "Teachers, let's build tomorrow's tools together": "Profesori, să construim împreună instrumentele de mâine",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 întrebări, aproximativ 4 minute, aproape totul dintr-un clic. Acest chestionar este realizat de Galac6, care creează instrumente pentru profesori, elevi și studenți. Răspunsurile dumneavoastră vor decide ce vom construi mai întâi.",
  "Other": "Altceva",
  "Tell us in a few words": "Precizați în câteva cuvinte",
@@ -134,7 +138,7 @@
  "Your classroom": "Clasa dvs.",
  "Your tools": "Instrumentele dvs.",
  "Over to you": "Aveți cuvântul",
- "9 questions, about 4 minutes.": "9 întrebări, aproximativ 4 minute.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Spuneți-ne ce vă complică viața și ce v-ar ajuta cu adevărat. 9 întrebări, aproximativ 4 minute.",
  "Grades, attendance, messages to families": "Note, absențe, mesaje către familii",
  "Sharing lessons and homework": "Partajarea lecțiilor și a temelor",
  "Quizzes and classroom games": "Quizuri și jocuri în clasă",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Trimiterea nu a reușit. Răspunsurile dvs. sunt încă aici: verificați conexiunea și încercați din nou.",
  "Please answer at least one question before sending.": "Răspundeți la cel puțin o întrebare înainte de a trimite.",
  "Please check your email address.": "Verificați adresa de e-mail.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Răspunsurile dvs. sunt păstrate în Franța, fără numele sau e-mailul dvs., pentru a decide ce vom dezvolta. E-mailul, dacă îl lăsați, este păstrat separat până la dezabonare. Nu menționați numele niciunui elev. Drepturile dvs.: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Răspunsurile dvs. sunt păstrate în Franța, fără numele sau e-mailul dvs., pentru a decide ce vom dezvolta. Datele de contact (e-mail, nume, școală), dacă le lăsați, sunt păstrate separat până la dezabonare. Nu menționați numele niciunui elev. Drepturile dvs.: hello@galac6.io.",
  "Privacy policy": "Politica de confidențialitate"
 };

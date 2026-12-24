@@ -1,5 +1,9 @@
 (window.I18N??={})["pt"]={
- "What makes your life as a teacher hardest?": "O que mais complica a sua vida de docente?",
+ "First name (optional)": "Nome próprio (opcional)",
+ "Last name (optional)": "Apelido (opcional)",
+ "School or university (optional)": "Escola ou universidade (opcional)",
+ "Please add your email, or clear your name and school.": "Indique o seu e-mail, ou apague o nome e a escola.",
+ "Teachers, let's build tomorrow's tools together": "Docentes, vamos construir juntos as ferramentas de amanhã",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 perguntas, cerca de 4 minutos, quase tudo com um clique. Este questionário é realizado pela Galac6, que cria ferramentas para docentes e estudantes. As suas respostas vão decidir o que construiremos primeiro.",
  "Other": "Outro",
  "Tell us in a few words": "Explique em poucas palavras",
@@ -134,7 +138,7 @@
  "Your classroom": "A sua turma",
  "Your tools": "As suas ferramentas",
  "Over to you": "Tem a palavra",
- "9 questions, about 4 minutes.": "9 perguntas, cerca de 4 minutos.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Diga-nos o que lhe complica a vida e o que ajudaria de verdade. 9 perguntas, cerca de 4 minutos.",
  "Grades, attendance, messages to families": "Notas, faltas, mensagens às famílias",
  "Sharing lessons and homework": "Partilha de aulas e trabalhos",
  "Quizzes and classroom games": "Quizzes e jogos na aula",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "O envio falhou. As suas respostas continuam aqui: verifique a ligação e tente novamente.",
  "Please answer at least one question before sending.": "Responda a pelo menos uma pergunta antes de enviar.",
  "Please check your email address.": "Verifique o seu endereço de e-mail.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "As suas respostas são guardadas em França, sem o seu nome nem o seu e-mail, para decidir o que vamos desenvolver. O seu e-mail, se o deixar, é guardado à parte até cancelar a subscrição. Não indique o nome de nenhum aluno. Os seus direitos: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "As suas respostas são guardadas em França, sem o seu nome nem o seu e-mail, para decidir o que vamos desenvolver. Os seus contactos (e-mail, nome, escola), se os deixar, são guardados à parte até cancelar a subscrição. Não indique o nome de nenhum aluno. Os seus direitos: hello@galac6.io.",
  "Privacy policy": "Política de privacidade"
 };

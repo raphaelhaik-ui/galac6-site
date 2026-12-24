@@ -1,5 +1,9 @@
 (window.I18N??={})["el"]={
- "What makes your life as a teacher hardest?": "Τι δυσκολεύει περισσότερο τη ζωή σας ως εκπαιδευτικού;",
+ "First name (optional)": "Όνομα (προαιρετικά)",
+ "Last name (optional)": "Επώνυμο (προαιρετικά)",
+ "School or university (optional)": "Σχολείο ή πανεπιστήμιο (προαιρετικά)",
+ "Please add your email, or clear your name and school.": "Προσθέστε το email σας ή σβήστε το όνομα και το σχολείο.",
+ "Teachers, let's build tomorrow's tools together": "Εκπαιδευτικοί, ας φτιάξουμε μαζί τα εργαλεία του αύριο",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 ερωτήσεις, περίπου 4 λεπτά, σχεδόν όλα με ένα κλικ. Το ερωτηματολόγιο ετοίμασε η Galac6, που δημιουργεί εργαλεία για εκπαιδευτικούς, μαθητές και φοιτητές. Οι απαντήσεις σας θα κρίνουν τι θα φτιάξουμε πρώτα.",
  "Other": "Άλλο",
  "Tell us in a few words": "Πείτε μας με λίγα λόγια",
@@ -134,7 +138,7 @@
  "Your classroom": "Η τάξη σας",
  "Your tools": "Τα εργαλεία σας",
  "Over to you": "Ο λόγος σε εσάς",
- "9 questions, about 4 minutes.": "9 ερωτήσεις, περίπου 4 λεπτά.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Πείτε μας τι δυσκολεύει τη δουλειά σας και τι θα σας βοηθούσε πραγματικά. 9 ερωτήσεις, περίπου 4 λεπτά.",
  "Grades, attendance, messages to families": "Βαθμοί, απουσίες, μηνύματα σε γονείς",
  "Sharing lessons and homework": "Κοινή χρήση μαθημάτων και εργασιών",
  "Quizzes and classroom games": "Κουίζ και παιχνίδια στην τάξη",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Η αποστολή απέτυχε. Οι απαντήσεις σας είναι ακόμη εδώ: ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
  "Please answer at least one question before sending.": "Απαντήστε σε τουλάχιστον μία ερώτηση πριν από την αποστολή.",
  "Please check your email address.": "Ελέγξτε τη διεύθυνση email σας.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Οι απαντήσεις σας αποθηκεύονται στη Γαλλία, χωρίς το όνομα ή το email σας, για να αποφασίσουμε τι θα αναπτύξουμε. Το email σας, αν το αφήσετε, φυλάσσεται χωριστά μέχρι να διαγραφείτε. Μην αναφέρετε ονόματα μαθητών. Τα δικαιώματά σας: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Οι απαντήσεις σας αποθηκεύονται στη Γαλλία, χωρίς το όνομα ή το email σας, για να αποφασίσουμε τι θα αναπτύξουμε. Τα στοιχεία επικοινωνίας σας (email, όνομα, σχολείο), αν τα αφήσετε, φυλάσσονται χωριστά μέχρι να διαγραφείτε. Μην αναφέρετε ονόματα μαθητών. Τα δικαιώματά σας: hello@galac6.io.",
  "Privacy policy": "Πολιτική απορρήτου"
 };

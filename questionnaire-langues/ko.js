@@ -1,5 +1,9 @@
 (window.I18N??={})["ko"]={
- "What makes your life as a teacher hardest?": "교사로서 가장 힘든 점은 무엇인가요?",
+ "First name (optional)": "이름 (선택)",
+ "Last name (optional)": "성 (선택)",
+ "School or university (optional)": "학교 또는 대학교 (선택)",
+ "Please add your email, or clear your name and school.": "이메일을 입력하시거나, 이름과 학교를 지워 주세요.",
+ "Teachers, let's build tomorrow's tools together": "선생님, 내일의 도구를 함께 만들어요",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9개 문항, 약 4분이면 되고 대부분 한 번의 클릭으로 답하실 수 있습니다. 이 설문은 교사와 학생을 위한 도구를 만드는 Galac6에서 진행합니다. 무엇을 먼저 만들지는 선생님의 답변으로 결정됩니다.",
  "Other": "기타",
  "Tell us in a few words": "간단히 적어 주세요",
@@ -134,7 +138,7 @@
  "Your classroom": "선생님의 교실",
  "Your tools": "선생님의 도구",
  "Over to you": "자유롭게 한마디",
- "9 questions, about 4 minutes.": "9개 문항, 약 4분.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "무엇이 힘드신지, 무엇이 정말 도움이 될지 알려 주세요. 9개 문항, 약 4분.",
  "Grades, attendance, messages to families": "성적, 출결, 가정 연락",
  "Sharing lessons and homework": "수업 자료와 과제 공유",
  "Quizzes and classroom games": "수업용 퀴즈와 게임",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "전송하지 못했습니다. 답변은 그대로 남아 있으니 연결을 확인한 뒤 다시 시도해 주세요.",
  "Please answer at least one question before sending.": "보내기 전에 질문에 하나 이상 답해 주세요.",
  "Please check your email address.": "이메일 주소를 확인해 주세요.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "답변은 무엇을 개발할지 정하기 위해 이름과 이메일 없이 프랑스에 저장됩니다. 이메일을 남기시면 수신을 거부하실 때까지 따로 보관합니다. 학생의 이름은 적지 말아 주세요. 권리 관련 문의: hello@galac6.io",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "답변은 무엇을 개발할지 정하기 위해 이름과 이메일 없이 프랑스에 저장됩니다. 연락처(이메일, 이름, 학교)를 남기시면 수신을 거부하실 때까지 따로 보관합니다. 학생의 이름은 적지 말아 주세요. 권리 관련 문의: hello@galac6.io",
  "Privacy policy": "개인정보 처리방침"
 };

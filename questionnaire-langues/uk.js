@@ -1,5 +1,9 @@
 (window.I18N??={})["uk"]={
- "What makes your life as a teacher hardest?": "Що найбільше ускладнює ваше вчительське життя?",
+ "First name (optional)": "Ім'я (необов’язково)",
+ "Last name (optional)": "Прізвище (необов’язково)",
+ "School or university (optional)": "Школа або університет (необов’язково)",
+ "Please add your email, or clear your name and school.": "Додайте електронну адресу або видаліть ім'я та школу.",
+ "Teachers, let's build tomorrow's tools together": "Вчителі, створімо разом інструменти завтрашнього дня",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 запитань, приблизно 4 хвилини, майже все в один клік. Це опитування проводить Galac6 — ми створюємо інструменти для вчителів та їхніх учнів і студентів. Ваші відповіді визначать, що ми зробимо насамперед.",
  "Other": "Інше",
  "Tell us in a few words": "Уточніть кількома словами",
@@ -134,7 +138,7 @@
  "Your classroom": "Ваш клас",
  "Your tools": "Ваші інструменти",
  "Over to you": "Слово вам",
- "9 questions, about 4 minutes.": "9 запитань, приблизно 4 хвилини.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Розкажіть, що ускладнює вам роботу і що справді допомогло б. 9 запитань, приблизно 4 хвилини.",
  "Grades, attendance, messages to families": "Оцінки, відвідування, повідомлення батькам",
  "Sharing lessons and homework": "Обмін уроками й завданнями",
  "Quizzes and classroom games": "Вікторини та ігри на уроці",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Не вдалося надіслати. Ваші відповіді збереглися на сторінці: перевірте з'єднання та спробуйте ще раз.",
  "Please answer at least one question before sending.": "Дайте відповідь хоча б на одне запитання, перш ніж надсилати.",
  "Please check your email address.": "Перевірте свою електронну адресу.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Ваші відповіді зберігаються у Франції, без вашого імені та електронної адреси, щоб вирішити, що нам розробляти. Ваша електронна адреса, якщо ви її залишите, зберігається окремо, доки ви не відпишетеся. Не вказуйте імен учнів. Ваші права: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Ваші відповіді зберігаються у Франції, без вашого імені та електронної адреси, щоб вирішити, що нам розробляти. Ваші контактні дані (електронна адреса, ім'я, школа), якщо ви їх залишите, зберігаються окремо, доки ви не відпишетеся. Не вказуйте імен учнів. Ваші права: hello@galac6.io.",
  "Privacy policy": "Політика конфіденційності"
 };

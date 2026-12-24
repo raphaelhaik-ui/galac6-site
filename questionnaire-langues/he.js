@@ -1,5 +1,9 @@
 (window.I18N??={})["he"]={
- "What makes your life as a teacher hardest?": "מה הכי מקשה עליכם בעבודת ההוראה?",
+ "First name (optional)": "שם פרטי (לא חובה)",
+ "Last name (optional)": "שם משפחה (לא חובה)",
+ "School or university (optional)": "בית ספר או אוניברסיטה (לא חובה)",
+ "Please add your email, or clear your name and school.": "הוסיפו את כתובת האימייל שלכם, או מחקו את השם ואת בית הספר.",
+ "Teachers, let's build tomorrow's tools together": "מורים ומורות, בואו נבנה יחד את הכלים של מחר",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 שאלות, כ-4 דקות, כמעט הכול בלחיצה אחת. את הסקר עורכת Galac6, שמפתחת כלים למורים, לתלמידים ולסטודנטים שלהם. התשובות שלכם יקבעו מה נפתח קודם.",
  "Other": "אחר",
  "Tell us in a few words": "פרטו בכמה מילים",
@@ -134,7 +138,7 @@
  "Your classroom": "הכיתה שלכם",
  "Your tools": "הכלים שלכם",
  "Over to you": "תורכם לדבר",
- "9 questions, about 4 minutes.": "9 שאלות, כ-4 דקות.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "ספרו לנו מה מקשה עליכם ומה באמת יעזור לכם. 9 שאלות, כ-4 דקות.",
  "Grades, attendance, messages to families": "ציונים, נוכחות, הודעות למשפחות",
  "Sharing lessons and homework": "שיתוף שיעורים ומטלות",
  "Quizzes and classroom games": "חידונים ומשחקים בכיתה",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "השליחה נכשלה. התשובות שלכם עדיין כאן: בדקו את החיבור ונסו שוב.",
  "Please answer at least one question before sending.": "ענו על שאלה אחת לפחות לפני השליחה.",
  "Please check your email address.": "בדקו את כתובת האימייל שלכם.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "התשובות שלכם נשמרות בצרפת, ללא שמכם וללא כתובת האימייל שלכם, כדי להחליט מה נפתח. כתובת האימייל, אם תשאירו אותה, נשמרת בנפרד עד שתבטלו את ההרשמה. נא לא לציין שמות של תלמידים. הזכויות שלכם: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "התשובות שלכם נשמרות בצרפת, ללא שמכם וללא כתובת האימייל שלכם, כדי להחליט מה נפתח. פרטי הקשר שלכם (אימייל, שם, בית ספר), אם תשאירו אותם, נשמרים בנפרד עד שתבטלו את ההרשמה. נא לא לציין שמות של תלמידים. הזכויות שלכם: hello@galac6.io.",
  "Privacy policy": "מדיניות פרטיות"
 };

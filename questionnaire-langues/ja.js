@@ -1,5 +1,9 @@
 (window.I18N??={})["ja"]={
- "What makes your life as a teacher hardest?": "教員の仕事で、いちばん大変なことは何ですか？",
+ "First name (optional)": "名（任意）",
+ "Last name (optional)": "姓（任意）",
+ "School or university (optional)": "学校・大学名（任意）",
+ "Please add your email, or clear your name and school.": "メールアドレスを入力するか、お名前と学校名を消してください。",
+ "Teachers, let's build tomorrow's tools together": "先生方、明日のツールを一緒につくりませんか",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "全9問、約4分、ほとんどがワンタップで答えられます。このアンケートは、先生と児童・生徒・学生のためのツールを開発するGalac6が実施しています。皆さまの回答をもとに、最初に何を作るかを決めます。",
  "Other": "その他",
  "Tell us in a few words": "簡単にお書きください",
@@ -134,7 +138,7 @@
  "Your classroom": "先生の教室",
  "Your tools": "先生のツール",
  "Over to you": "ご意見をどうぞ",
- "9 questions, about 4 minutes.": "全9問、約4分。",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "お困りのことと、本当に役立つことを教えてください。全9問、約4分。",
  "Grades, attendance, messages to families": "成績・出欠・保護者連絡",
  "Sharing lessons and homework": "授業資料や宿題の共有",
  "Quizzes and classroom games": "授業でのクイズやゲーム",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "送信できませんでした。回答はこのページに残っています。接続を確認して、もう一度お試しください。",
  "Please answer at least one question before sending.": "送信する前に、少なくとも1つの質問にお答えください。",
  "Please check your email address.": "メールアドレスをご確認ください。",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "回答は、今後の開発内容を決めるために、お名前やメールアドレスを含めずにフランスで保管されます。メールアドレスをご記入いただいた場合は、配信停止まで別に保管します。生徒の名前は書かないでください。お客様の権利について：hello@galac6.io",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "回答は、今後の開発内容を決めるために、お名前やメールアドレスを含めずにフランスで保管されます。ご連絡先（メールアドレス、お名前、学校名）をご記入いただいた場合は、配信停止まで別に保管します。生徒の名前は書かないでください。お客様の権利について：hello@galac6.io",
  "Privacy policy": "プライバシーポリシー"
 };

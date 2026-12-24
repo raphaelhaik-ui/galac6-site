@@ -1,5 +1,9 @@
 (window.I18N??={})["id"]={
- "What makes your life as a teacher hardest?": "Apa yang paling menyulitkan Anda sebagai pengajar?",
+ "First name (optional)": "Nama depan (opsional)",
+ "Last name (optional)": "Nama belakang (opsional)",
+ "School or university (optional)": "Sekolah atau universitas (opsional)",
+ "Please add your email, or clear your name and school.": "Tambahkan email Anda, atau hapus nama dan sekolah Anda.",
+ "Teachers, let's build tomorrow's tools together": "Bapak/Ibu pengajar, mari bersama membangun alat bantu masa depan",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "9 pertanyaan, sekitar 4 menit, hampir semuanya cukup sekali klik. Survei ini diadakan oleh Galac6, yang membuat alat bantu untuk guru, siswa, dan mahasiswa. Jawaban Anda akan menentukan apa yang kami buat lebih dulu.",
  "Other": "Lainnya",
  "Tell us in a few words": "Jelaskan secara singkat",
@@ -134,7 +138,7 @@
  "Your classroom": "Kelas Anda",
  "Your tools": "Alat Anda",
  "Over to you": "Giliran Anda bicara",
- "9 questions, about 4 minutes.": "9 pertanyaan, sekitar 4 menit.",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "Ceritakan apa yang menyulitkan Anda dan apa yang benar-benar akan membantu. 9 pertanyaan, sekitar 4 menit.",
  "Grades, attendance, messages to families": "Nilai, kehadiran, pesan ke keluarga",
  "Sharing lessons and homework": "Berbagi pelajaran dan tugas",
  "Quizzes and classroom games": "Kuis dan permainan di kelas",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Pengiriman gagal. Jawaban Anda masih ada di sini: periksa koneksi Anda dan coba lagi.",
  "Please answer at least one question before sending.": "Jawab setidaknya satu pertanyaan sebelum mengirim.",
  "Please check your email address.": "Periksa alamat email Anda.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Jawaban Anda disimpan di Prancis, tanpa nama atau email Anda, untuk menentukan apa yang akan kami kembangkan. Email Anda, jika diisi, disimpan terpisah sampai Anda berhenti berlangganan. Mohon jangan menyebutkan nama siswa. Hak Anda: hello@galac6.io.",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Jawaban Anda disimpan di Prancis, tanpa nama atau email Anda, untuk menentukan apa yang akan kami kembangkan. Data kontak Anda (email, nama, sekolah), jika diisi, disimpan terpisah sampai Anda berhenti berlangganan. Mohon jangan menyebutkan nama siswa. Hak Anda: hello@galac6.io.",
  "Privacy policy": "Kebijakan privasi"
 };

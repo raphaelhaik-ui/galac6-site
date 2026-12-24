@@ -1,5 +1,9 @@
 (window.I18N??={})["zh"]={
- "What makes your life as a teacher hardest?": "教师工作中，最让您感到困难的是什么？",
+ "First name (optional)": "名（选填）",
+ "Last name (optional)": "姓（选填）",
+ "School or university (optional)": "学校或大学（选填）",
+ "Please add your email, or clear your name and school.": "请填写您的邮箱，或清除姓名和学校。",
+ "Teachers, let's build tomorrow's tools together": "老师们，让我们一起打造明天的工具",
  "9 questions, about 4 minutes, almost all one-click. This survey is run by Galac6, which builds tools for teachers and their students. Your answers will decide what we build first.": "共9道题，约需4分钟，几乎都只需点选。本问卷由Galac6发起，我们为教师和学生开发工具。您的回答将决定我们首先开发什么。",
  "Other": "其他",
  "Tell us in a few words": "请简单说明",
@@ -134,7 +138,7 @@
  "Your classroom": "您的课堂",
  "Your tools": "您的工具",
  "Over to you": "请您畅谈",
- "9 questions, about 4 minutes.": "共9道题，约需4分钟。",
+ "Tell us what makes your job hard and what would really help. 9 questions, about 4 minutes.": "请告诉我们，哪些事让您感到困难，什么能真正帮到您。共9道题，约需4分钟。",
  "Grades, attendance, messages to families": "成绩、考勤、家校沟通",
  "Sharing lessons and homework": "分享课程和作业",
  "Quizzes and classroom games": "课堂测验和游戏",
@@ -168,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "发送失败。您的回答仍在此页面：请检查网络连接后重试。",
  "Please answer at least one question before sending.": "请至少回答一个问题后再发送。",
  "Please check your email address.": "请检查您的电子邮件地址。",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "您的回答保存在法国，不包含您的姓名和电子邮件，用于决定我们接下来开发什么。如果您留下电子邮件，我们会将其单独保存，直到您退订。请勿填写任何学生的姓名。您的权利：hello@galac6.io。",
+ "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "您的回答保存在法国，不包含您的姓名和电子邮件，用于决定我们接下来开发什么。如果您留下联系方式（电子邮件、姓名、学校），我们会将其单独保存，直到您退订。请勿填写任何学生的姓名。您的权利：hello@galac6.io。",
  "Privacy policy": "隐私政策"
 };
