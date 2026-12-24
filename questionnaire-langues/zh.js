@@ -172,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "发送失败。您的回答仍在此页面：请检查网络连接后重试。",
  "Please answer at least one question before sending.": "请至少回答一个问题后再发送。",
  "Please check your email address.": "请检查您的电子邮件地址。",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "您的回答保存在法国，不包含您的姓名和电子邮件，用于决定我们接下来开发什么。如果您留下联系方式（电子邮件、姓名、学校），我们会将其单独保存，直到您退订。请勿填写任何学生的姓名。您的权利：hello@galac6.io。",
+ "Your answers are stored in France to decide what we build next. If you leave your contact details (email, name, school), they are linked to your answers so that we can get back to you, until you unsubscribe. Otherwise, your answers stay without a name. Please do not name any student. Your rights: hello@galac6.io.": "您的回答保存在法国，用于决定我们接下来开发什么。如果您留下联系方式（电子邮件、姓名、学校），我们会将其与您的回答关联，以便与您联系，直到您退订。否则，您的回答不带姓名。请勿填写任何学生的姓名。您的权利：hello@galac6.io。",
  "Privacy policy": "隐私政策"
 };

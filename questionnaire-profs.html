@@ -117,7 +117,7 @@ const T={
  empty:["Répondez à au moins une question avant d'envoyer.","Please answer at least one question before sending."],
  nomail:["Ajoutez votre e-mail, ou effacez votre nom et votre école.","Please add your email, or clear your name and school."],
  mailko:["Vérifiez votre adresse e-mail.","Please check your email address."],
- priv:["Vos réponses sont enregistrées en France, sans votre nom ni votre e-mail, pour choisir ce que nous allons développer. Vos coordonnées (e-mail, nom, école), si vous les laissez, sont gardées à part jusqu'à votre désinscription. N'indiquez aucun nom d'élève. Vos droits : hello@galac6.io.","Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io."],
+ priv:["Vos réponses sont enregistrées en France pour choisir ce que nous allons développer. Si vous laissez vos coordonnées (e-mail, nom, école), elles sont reliées à vos réponses pour que nous puissions vous recontacter, jusqu'à votre désinscription. Sinon, vos réponses restent sans nom. N'indiquez aucun nom d'élève. Vos droits : hello@galac6.io.","Your answers are stored in France to decide what we build next. If you leave your contact details (email, name, school), they are linked to your answers so that we can get back to you, until you unsubscribe. Otherwise, your answers stay without a name. Please do not name any student. Your rights: hello@galac6.io."],
  pol:["Politique de confidentialité","Privacy policy"],
  th:["Merci, c'est terminé.","Thank you, you're all done."],
  thp:["Vos réponses nous aident à construire ce qui vous sera vraiment utile. Si vous connaissez un collègue que ce sujet concerne, transmettez-lui ce questionnaire.","Your answers help us build what will really be useful to you. If you know a colleague who would have something to say, please pass this survey on."],
@@ -303,7 +303,7 @@ $("form").addEventListener("submit",async e=>{
  err();busy=true;$("go").disabled=true;$("go").textContent=tx(T.sending);
  const stop=new AbortController(),fin=setTimeout(()=>stop.abort(),25000);let ko=null;
  try{
-  const x=await fetch("https://obhzumzqullnsnnfjlbt.supabase.co/functions/v1/teacher-survey?forceFunctionRegion=eu-west-3",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:S.id??=uuid(),lang:S.l,email,firstName,lastName,school,hp:S.w.hp||"",answers}),signal:stop.signal});
+  const x=await fetch("https://obhzumzqullnsnnfjlbt.supabase.co/functions/v1/teacher-survey?forceFunctionRegion=eu-west-3",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:S.id??=uuid(),lang:S.l,email,firstName,lastName,school,link:true,hp:S.w.hp||"",answers}),signal:stop.signal});
   if(!x.ok){const d=await x.json().catch(()=>({}));ko=d.details?.some(i=>i.path==="email")?T.mailko:T.fail}
  }catch{ko=T.fail}
  clearTimeout(fin);busy=false;$("go").disabled=false;$("go").textContent=tx(T.send);

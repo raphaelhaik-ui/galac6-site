@@ -172,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "Afsendelsen mislykkedes. Dine svar er her stadig: tjek din forbindelse, og prøv igen.",
  "Please answer at least one question before sending.": "Besvar mindst ét spørgsmål, før du sender.",
  "Please check your email address.": "Tjek din e-mailadresse.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "Dine svar gemmes i Frankrig, uden dit navn eller din e-mail, for at afgøre, hvad vi skal udvikle. Dine kontaktoplysninger (e-mail, navn, skole) gemmes, hvis du angiver dem, særskilt, indtil du afmelder dig. Skriv ikke navne på elever. Dine rettigheder: hello@galac6.io.",
+ "Your answers are stored in France to decide what we build next. If you leave your contact details (email, name, school), they are linked to your answers so that we can get back to you, until you unsubscribe. Otherwise, your answers stay without a name. Please do not name any student. Your rights: hello@galac6.io.": "Dine svar gemmes i Frankrig for at afgøre, hvad vi skal udvikle. Hvis du angiver dine kontaktoplysninger (e-mail, navn, skole), knyttes de til dine svar, så vi kan kontakte dig, indtil du afmelder dig. Ellers forbliver dine svar uden navn. Skriv ikke navne på elever. Dine rettigheder: hello@galac6.io.",
  "Privacy policy": "Privatlivspolitik"
 };

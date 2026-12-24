@@ -172,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "전송하지 못했습니다. 답변은 그대로 남아 있으니 연결을 확인한 뒤 다시 시도해 주세요.",
  "Please answer at least one question before sending.": "보내기 전에 질문에 하나 이상 답해 주세요.",
  "Please check your email address.": "이메일 주소를 확인해 주세요.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "답변은 무엇을 개발할지 정하기 위해 이름과 이메일 없이 프랑스에 저장됩니다. 연락처(이메일, 이름, 학교)를 남기시면 수신을 거부하실 때까지 따로 보관합니다. 학생의 이름은 적지 말아 주세요. 권리 관련 문의: hello@galac6.io",
+ "Your answers are stored in France to decide what we build next. If you leave your contact details (email, name, school), they are linked to your answers so that we can get back to you, until you unsubscribe. Otherwise, your answers stay without a name. Please do not name any student. Your rights: hello@galac6.io.": "답변은 무엇을 개발할지 정하기 위해 프랑스에 저장됩니다. 연락처(이메일, 이름, 학교)를 남기시면 저희가 다시 연락드릴 수 있도록 수신을 거부하실 때까지 답변과 연결해 보관합니다. 남기지 않으시면 답변은 이름 없이 보관됩니다. 학생의 이름은 적지 말아 주세요. 권리 관련 문의: hello@galac6.io",
  "Privacy policy": "개인정보 처리방침"
 };

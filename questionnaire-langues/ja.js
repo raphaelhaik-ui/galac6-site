@@ -172,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "送信できませんでした。回答はこのページに残っています。接続を確認して、もう一度お試しください。",
  "Please answer at least one question before sending.": "送信する前に、少なくとも1つの質問にお答えください。",
  "Please check your email address.": "メールアドレスをご確認ください。",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "回答は、今後の開発内容を決めるために、お名前やメールアドレスを含めずにフランスで保管されます。ご連絡先（メールアドレス、お名前、学校名）をご記入いただいた場合は、配信停止まで別に保管します。生徒の名前は書かないでください。お客様の権利について：hello@galac6.io",
+ "Your answers are stored in France to decide what we build next. If you leave your contact details (email, name, school), they are linked to your answers so that we can get back to you, until you unsubscribe. Otherwise, your answers stay without a name. Please do not name any student. Your rights: hello@galac6.io.": "回答は、今後の開発内容を決めるためにフランスで保管されます。ご連絡先（メールアドレス、お名前、学校名）をご記入いただいた場合は、こちらからご連絡できるよう、配信停止まで回答と結び付けて保管します。ご記入がない場合、回答はお名前なしのまま保管されます。生徒の名前は書かないでください。お客様の権利について：hello@galac6.io",
  "Privacy policy": "プライバシーポリシー"
 };

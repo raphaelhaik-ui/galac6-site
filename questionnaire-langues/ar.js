@@ -172,6 +172,6 @@
  "Sending failed. Your answers are still here: check your connection and try again.": "تعذّر الإرسال. إجاباتكم ما زالت هنا: تحققوا من الاتصال وحاولوا مرة أخرى.",
  "Please answer at least one question before sending.": "أجيبوا عن سؤال واحد على الأقل قبل الإرسال.",
  "Please check your email address.": "تحققوا من عنوان بريدكم الإلكتروني.",
- "Your answers are stored in France, without your name or email, to decide what we build next. Your contact details (email, name, school), if you leave them, are kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io.": "تُحفظ إجاباتكم في فرنسا، دون اسمكم أو بريدكم الإلكتروني، لنقرر ما سنطوّره. وإذا تركتم بيانات الاتصال (البريد الإلكتروني والاسم والمدرسة) فإنها تُحفظ بشكل منفصل حتى إلغاء اشتراككم. يُرجى عدم ذكر اسم أي طالب. حقوقكم: hello@galac6.io.",
+ "Your answers are stored in France to decide what we build next. If you leave your contact details (email, name, school), they are linked to your answers so that we can get back to you, until you unsubscribe. Otherwise, your answers stay without a name. Please do not name any student. Your rights: hello@galac6.io.": "تُحفظ إجاباتكم في فرنسا لنقرر ما سنطوّره. وإذا تركتم بيانات الاتصال (البريد الإلكتروني والاسم والمدرسة) فإنها تُربط بإجاباتكم لنتمكن من التواصل معكم، حتى إلغاء اشتراككم. وإلا فتبقى إجاباتكم دون اسم. يُرجى عدم ذكر اسم أي طالب. حقوقكم: hello@galac6.io.",
  "Privacy policy": "سياسة الخصوصية"
 };
