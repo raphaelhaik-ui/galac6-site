@@ -11,7 +11,7 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Professeurs, construisons ensemble vos outils de demain">
 <meta property="og:description" content="Dites-nous ce qui vous complique la vie et ce qui vous aiderait vraiment. 9 questions, environ 4 minutes.">
-<meta property="og:url" content="https://galac6.io/questionnaire-profs">
+<meta property="og:url" content="https://galac6.io/questionnaire-profs?v=2">
 <meta property="og:image" content="https://galac6.io/images/questionnaire-profs-partage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -225,7 +225,8 @@ function block(q){
  return `<section class="q"><h3 class="qt">${tx(q.t).replace(/-/g,"\u2011").replace(/qu'est\u2011ce/i,"<span style='white-space:nowrap'>$&</span>")}</h3>${q.h&&!q.text?`<p class="hint">${tx(q.h)}</p>`:""}${body}</section>`;
 }
 // Partage : un bouton par moyen ; « Autres » ouvre le menu du téléphone quand il existe
-const lien=()=>location.origin+location.pathname;
+// v : à augmenter quand l'image ou le titre d'aperçu change, sinon WhatsApp ressort l'ancien aperçu gardé en mémoire (og:url aussi)
+const lien=()=>location.origin+location.pathname+"?v=2";
 const share=()=>{
  const u=encodeURIComponent(lien()),t=encodeURIComponent(tx(T.ti)),m=t+"%0A"+u;
  const a=(h,i,n)=>`<a href="${h}"${h.startsWith("http")?' target="_blank" rel="noopener"':""}>${ic(i)}<span>${n}</span></a>`;
