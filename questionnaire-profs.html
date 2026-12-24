@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Questionnaire pour les professeurs : 9 questions | Galac6</title>
+<meta name="description" content="Neuf questions, quatre minutes : dites-nous ce qui vous prend du temps, ce qui est difficile en classe et ce qu'un outil devrait faire pour vous aider.">
+<!-- Page envoyée par lien aux professeurs, donc hors index. Pas de mesure d'audience ni de cookie : aucun bandeau. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://galac6.io/questionnaire-profs">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Galac6">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Qu'est-ce qui vous complique le plus la vie de professeur ?">
+<meta property="og:description" content="Neuf questions, quatre minutes : dites-nous ce qui vous prend du temps, ce qui est difficile en classe et ce qu'un outil devrait faire pour vous aider.">
+<meta property="og:url" content="https://galac6.io/questionnaire-profs">
+<meta property="og:image" content="https://galac6.io/images/og-image-v2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Galac6, l'IA au service de la pédagogie.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Qu'est-ce qui vous complique le plus la vie de professeur ?">
+<meta name="twitter:description" content="Neuf questions, quatre minutes : dites-nous ce qui vous prend du temps, ce qui est difficile en classe et ce qu'un outil devrait faire pour vous aider.">
+<meta name="twitter:image" content="https://galac6.io/images/og-image-v2.jpg">
+<link rel="icon" type="image/png" href="/icons/32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600 700; font-stretch: 100%; font-display: swap; src: url(/fonts/bricolage-grotesque-vietnamese.woff2) format('woff2'); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600 700; font-stretch: 100%; font-display: swap; src: url(/fonts/bricolage-grotesque-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600 700; font-stretch: 100%; font-display: swap; src: url(/fonts/bricolage-grotesque-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/fonts/figtree-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Figtree'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/fonts/figtree-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root{color-scheme:light;--ink:#33203f;--mute:#64566d;--c:#5a3db3;--t:#ddd3ff;--f:Figtree,system-ui,sans-serif;--g:"Bricolage Grotesque",Figtree,system-ui,sans-serif}
+/* Une couleur par chapitre : --t le fond de la carte, --c la teinte soutenue */
+.c0{--c:#b23f1f;--t:#ffd8c4}.c1{--c:#5a3db3;--t:#ddd3ff}.c2{--c:#14694f;--t:#c3edd8}.c3{--c:#945200;--t:#ffe596}.c4{--c:#1c5c96;--t:#cde6ff}.c5{--c:#ab2560;--t:#ffd0e1}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.45 var(--f);overflow-x:clip}
+.in{max-width:680px;margin:auto;padding-inline:14px}
+header .bd{display:flex;justify-content:space-between;align-items:center;padding-block:10px}
+header b{font:700 22px var(--g)}
+#lang{min-height:44px;max-width:210px;font:600 15px var(--f);color:var(--ink);background:#f5f1f9;border:0;border-radius:22px;padding:0 12px;cursor:pointer}
+.deco{height:clamp(96px,28vw,132px);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20360%20132%27%3E%3Cpath%20fill%3D%27%23ffd8c4%27%20d%3D%27M0%200h72v66a36%2036%200%200%201-72%200z%27%2F%3E%3Ccircle%20cx%3D%27108%27%20cy%3D%2736%27%20r%3D%2736%27%20fill%3D%27%235a3db3%27%2F%3E%3Cpath%20fill%3D%27%23ddd3ff%27%20d%3D%27M72%20132a36%2036%200%200%201%2072%200z%27%2F%3E%3Cpath%20fill%3D%27%23ffe596%27%20d%3D%27M144%200h72v72a72%2072%200%200%201-72-72z%27%2F%3E%3Cpath%20fill%3D%27%23ff8f6b%27%20d%3D%27M144%20132V72a60%2060%200%200%201%2060%2060z%27%2F%3E%3Cpath%20fill%3D%27%23c3edd8%27%20d%3D%27M216%200h72v96a36%2036%200%200%201-72%200z%27%2F%3E%3Ccircle%20cx%3D%27252%27%20cy%3D%2794%27%20r%3D%2717%27%20fill%3D%27%2314694f%27%2F%3E%3Cpath%20fill%3D%27%23ff9cc0%27%20d%3D%27M288%2072a72%2072%200%200%201%2072-72v72z%27%2F%3E%3Cpath%20fill%3D%27%23ffc94d%27%20d%3D%27M288%2072h72a36%2036%200%200%201-72%200z%27%2F%3E%3C%2Fsvg%3E") center/auto 100% repeat-x}
+h1,h2,.qt{font-family:var(--g);font-weight:700;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(31px,8vw,46px);line-height:1.06;letter-spacing:-.02em;margin:22px 8px 0}
+#intro{margin:10px 8px 0;color:var(--mute)}
+aside{background:#f5f1f9;border-radius:22px;padding:16px 18px 8px;margin-block:20px 0}aside h3{margin:0;font:700 19px var(--g)}aside p{margin:4px 0 0}aside a{color:var(--c);font-weight:700}.ct{display:flex;flex-wrap:wrap;gap:0 22px}.ct a{display:flex;align-items:center;min-height:44px}
+svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+main{padding-block:12px 48px}
+.ch{background:var(--t);border-radius:26px;margin-bottom:14px;padding:16px 18px 10px}
+.cap{display:flex;align-items:center;gap:14px;margin-inline:-4px}
+.cap span{width:52px;height:52px;border-radius:50%;background:#fff;color:var(--c);display:grid;place-items:center;flex:none}.cap svg{width:28px;height:28px}
+.cap h2{font-size:clamp(27px,7.6vw,34px);line-height:1.08}
+.q{padding-block:18px 20px}
+.qt{font-size:20px;line-height:1.22}
+.hint{margin:5px 0 0;font-size:16px;color:color-mix(in srgb,var(--ink) 82%,var(--t))}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.opts button{display:flex;align-items:center;gap:9px;font:600 15px/1.2 var(--f);text-align:start;color:inherit;background:#fff;border:0;border-radius:18px;padding:8px 12px;min-height:56px;cursor:pointer;overflow-wrap:anywhere;hyphens:auto;hyphenate-limit-chars:13 5 5}
+.opts button svg{width:22px;height:22px;color:var(--c)}
+.opts [aria-pressed=true],.opts [aria-pressed=true] svg{background:var(--c);color:#fff}
+.opts button:disabled{opacity:.5;cursor:default}
+@media(max-width:619px){.opts.long{grid-template-columns:1fr}.opts.long button{min-height:50px}}
+.opts.long small{display:block;margin-top:3px;font-size:14px;font-weight:400;color:var(--mute)}.opts.long [aria-pressed=true] small{color:#fff}
+.opts.line{display:flex;gap:6px}
+.line button{flex:1 1 auto;display:block;text-align:center;padding:9px 4px;white-space:nowrap;line-height:1.25;hyphens:none}
+.line svg{margin:0 auto 3px}.line small{display:block;font-size:14px;font-weight:400}
+@media(max-width:480px){.in{padding-inline:10px}.ch{padding-inline:14px}.opts.line{gap:4px;margin-inline:-8px}.line button{font-size:14px;padding-inline:1px;border-radius:14px}.line small{font-size:13px;letter-spacing:-.2px}}
+/* Jauge : barres montantes, remplies jusqu'au niveau choisi, mot choisi dessous */
+.leg{display:flex;flex-wrap:wrap;gap:4px 20px;margin:8px 0 6px;font-size:15px;color:color-mix(in srgb,var(--ink) 82%,var(--t))}.leg span{display:flex;align-items:flex-end;gap:7px}.leg i{width:11px;border-radius:4px;background:var(--c);margin-bottom:3px}
+.r{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;min-height:70px;font-weight:600;line-height:1.22}
+.r>span{overflow-wrap:anywhere;hyphens:auto;hyphenate-limit-chars:11 4 4}
+.ga{display:flex;align-items:flex-end}
+.ga button{width:40px;height:46px;padding:0 2.5px;border:0;background:none;display:flex;align-items:flex-end;cursor:pointer;border-radius:10px}
+.ga i{display:block;width:100%;border-radius:9px;background:#fff;transition:background .12s}.ga i.on{background:var(--c)}
+.val{height:19px;font-size:14px;line-height:19px;font-weight:700;text-align:center;color:var(--c);white-space:nowrap}
+.r:has(>span:empty){grid-template-columns:auto}.r>span:empty{display:none}.r:has(>span:empty) button{flex:1}
+@media(min-width:620px){.ga button{width:58px}}
+@media(hover:hover){.ga button:hover i:not(.on){background:color-mix(in srgb,var(--c) 28%,#fff)}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 20px}
+input,textarea{display:block;font:400 17px/1.4 var(--f);width:100%;color:inherit;background:#fff;border:0;border-radius:16px;padding:12px 16px;min-height:48px;margin-top:12px}
+::placeholder{color:#6f6278;opacity:1}@media(max-width:480px){input::placeholder{font-size:15px;letter-spacing:-.2px}}
+label{display:block;margin-top:18px;font-weight:600}label input{margin-top:6px}
+.ac{position:relative}.ac input{margin-top:6px}
+.ac ul{position:absolute;z-index:3;inset-inline:0;top:100%;margin:4px 0 0;padding:6px;list-style:none;max-height:264px;overflow-y:auto;background:#fff;border-radius:16px;box-shadow:0 8px 28px #33203f40}
+.ac li{padding:10px 12px;min-height:44px;border-radius:10px;cursor:pointer}
+.ac li[aria-selected=true]{background:var(--t)}@media(hover:hover){.ac li:hover{background:var(--t)}}
+#tags{display:flex;flex-wrap:wrap;gap:8px}#tags:not(:empty){margin-top:10px}
+#tags button{font:600 16px var(--f);background:var(--c);color:#fff;border:0;border-radius:22px;min-height:44px;padding:6px 16px;cursor:pointer}#tags span{margin-inline-start:8px;font-size:20px;line-height:1}
+.nav{display:flex;flex-direction:column;gap:10px;padding-block:4px 10px}
+.send{display:flex;align-items:center;justify-content:center;gap:10px;font:700 18px/1.2 var(--f);background:var(--ink);color:#fff;border:0;border-radius:28px;padding:14px 24px;min-height:56px;cursor:pointer}
+.alt{background:#fff;color:var(--c)}
+.hp{position:absolute!important;inset-inline-start:-9999px;width:1px;height:1px;opacity:0}
+.send:disabled{opacity:.6;cursor:default}#err{margin:0;font-weight:700;color:#a3123f}#err:empty{display:none}.priv{margin:0;font-size:14px;line-height:1.45;color:var(--mute)}.priv a{color:inherit}
+.shr{padding-block:18px 12px}.shr>div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}@media(min-width:620px){.shr>div{grid-template-columns:repeat(3,1fr)}}
+.shr a,.shr button{display:flex;align-items:center;gap:9px;font:600 15px/1.2 var(--f);text-align:start;text-decoration:none;color:inherit;background:#fff;border:0;border-radius:18px;padding:8px 12px;min-height:50px;cursor:pointer}
+.shr svg{width:22px;height:22px;flex:none;color:var(--c)}.shr span{min-width:0;overflow-wrap:anywhere}.shr a:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+#lang:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+#done{padding:28px 22px 14px;margin-top:12px}#done h2{font-size:30px;line-height:1.1}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.ga i{transition:none}}
+</style></head><body>
+<header><div class="in bd"><b>Galac6</b><select id="lang" aria-label="Langue / Language"></select></div><div class="deco"></div><div class="in"><h1 id="ti">Qu'est-ce qui vous complique le plus la vie de professeur ?</h1><p id="intro">9 questions, environ 4 minutes.</p><noscript><p>Pour répondre, activez JavaScript dans votre navigateur ou écrivez-nous à hello@galac6.io.</p></noscript><aside id="who"></aside></div></header>
+<main class="in"><form id="form" novalidate tabindex="-1" style="outline:0"></form><div id="done" class="ch c5" hidden></div></main>
+<script>
+{
+// Chaque texte est un couple [français, anglais]
+const T={
+ ti:["Qu'est-ce qui vous complique le plus la vie de professeur ?","What makes your life as a teacher hardest?"],
+ intro:["9 questions, environ 4 minutes.","9 questions, about 4 minutes."],
+ other:["Autre","Other"],oph:["Précisez en quelques mots","Tell us in a few words"],
+ lev:[["Énormément","A great deal"],["Beaucoup","A lot"],["Un peu","A little"],["Pas du tout","Not at all"]],more:["Autre chose ? (facultatif)","Anything else? (optional)"],
+ cty:["Dans quel pays enseignez-vous ?","Which country do you teach in?"],ctyp:["Ex. : France","E.g. United Kingdom"],
+ sub:["Quelles matières enseignez-vous ?","What subjects do you teach?"],subp:["Ajoutez une ou plusieurs matières","Add one or more subjects"],rm:["Retirer","Remove"],
+ subs:[["Toutes les matières","Maths","Français","Histoire-géographie","EMC","Anglais","Espagnol","Allemand","Italien","Arabe","Chinois","Portugais","Latin","Grec ancien","Physique-chimie","SVT","Sciences","Technologie","NSI","Informatique","SES","Économie-gestion","Droit","Philosophie","Psychologie","Médecine et santé","Arts plastiques","Éducation musicale","Théâtre","EPS","Français langue étrangère (FLE)","Documentation"],["All subjects","Maths","English","Literature","History","Geography","Citizenship","French","Spanish","German","Italian","Arabic","Chinese","Latin","Science","Physics","Chemistry","Biology","Computer science","Design and technology","Economics","Business","Law","Philosophy","Psychology","Sociology","Religious studies","Medicine and health","Art","Music","Drama","PE","English as a second language (ESL)"]],
+ who:["Qui sommes-nous ?","Who are we?"],whop:["Galac6 est une startup française qui aide les professeurs et les élèves avec des outils de nouvelle génération.","Galac6 is a French startup that helps teachers and students with next-generation tools."],
+ say:["Que diriez-vous à une startup qui veut améliorer le quotidien des professeurs ?","What would you say to a startup that wants to improve teachers' day-to-day lives?"],sayp:["Facultatif. Exprimez-vous librement.","Optional. Write whatever you like."],
+ share:["Partager avec d'autres professeurs","Share with other teachers"],copied:["Lien copié","Link copied"],mail:["E-mail","Email"],sms:["Message (SMS)","Text message"],copy:["Copier le lien","Copy link"],plus:["Autres","More options"],
+ send:["Envoyer mes réponses","Send my answers"],sending:["Envoi en cours…","Sending…"],
+ fail:["L'envoi n'a pas fonctionné. Vos réponses sont toujours là : vérifiez votre connexion et réessayez.","Sending failed. Your answers are still here: check your connection and try again."],
+ empty:["Répondez à au moins une question avant d'envoyer.","Please answer at least one question before sending."],
+ mailko:["Vérifiez votre adresse e-mail.","Please check your email address."],
+ priv:["Vos réponses sont enregistrées en France, sans votre nom ni votre e-mail, pour choisir ce que nous allons développer. Votre e-mail, si vous le laissez, est gardé à part jusqu'à votre désinscription. N'indiquez aucun nom d'élève. Vos droits : hello@galac6.io.","Your answers are stored in France, without your name or email, to decide what we build next. Your email, if you leave it, is kept separately until you unsubscribe. Please do not name any student. Your rights: hello@galac6.io."],
+ pol:["Politique de confidentialité","Privacy policy"],
+ th:["Merci, c'est terminé.","Thank you, you're all done."],
+ thp:["Vos réponses nous aident à construire ce qui vous sera vraiment utile. Si vous connaissez un collègue que ce sujet concerne, transmettez-lui ce questionnaire.","Your answers help us build what will really be useful to you. If you know a colleague who would have something to say, please pass this survey on."],
+ back:["Revoir le questionnaire","Back to the survey"]};
+const Q=[
+ {id:"level",t:["À quel niveau enseignez-vous ?","What level do you teach?"],h:["Plusieurs réponses possibles.","Choose all that apply."],max:9,o:[
+  ["Primaire","Primary"],["Collège","Middle"],["Lycée","High"],["Supérieur","University"]],age:[["6-11 ans","6-11 yrs"],["11-15 ans","11-15 yrs"],["15-18 ans","15-18 yrs"],["18 ans et +","18+ yrs"]],x:1},
+ {id:"time",t:["En dehors des cours, qu'est-ce qui vous prend du temps ?","Outside lessons, what takes up your time?"],rate:1,o:[
+  ["Préparer mes cours","Planning lessons"],["Créer exercices et contrôles","Writing exercises and tests"],["Corriger les copies","Marking"],["M'adapter à chaque niveau","Adapting to each level"],["Remplir notes et bulletins","Grades and reports"],["Échanger avec les parents","Contact with parents","k"],["Encadrer mémoires, stages, projets","Supervising projects and placements","s"],["Réunions et administratif","Meetings and paperwork"]],x:1},
+ {id:"hours",t:["En tout, combien d'heures travaillez-vous par semaine en dehors des cours ?","In total, how many hours a week do you work outside lessons?"],bars:1,max:1,o:[
+  ["Moins de 5 heures","Less than 5 hours"],["5 à 10 heures","5 to 10 hours"],["10 à 15 heures","10 to 15 hours"],["Plus de 15 heures","More than 15 hours"]]},
+ {id:"class",t:["En classe, qu'est-ce qui est difficile ?","In the classroom, what is difficult?"],rate:1,o:[
+  ["Les écarts de niveau","Gaps between students"],["Les lacunes accumulées","Gaps from previous years"],["Savoir qui a compris","Knowing who has understood"],["Attention et motivation","Attention and motivation"],["Bruit et comportement","Noise and behaviour"],["Les besoins particuliers","Students with additional needs"],["Élèves parlant mal la langue","Students struggling with the language"],["Le travail non fait","Homework not done"],["Devoirs faits par une IA","Assignments done by AI"],["Finir le programme","Covering the curriculum"]],x:1},
+ {id:"used",t:["Quels outils numériques utilisez-vous déjà pour enseigner ?","Which digital tools do you already use for teaching?"],h:["Plusieurs réponses possibles.","Choose all that apply."],max:10,none:8,more:["Lesquels utilisez-vous le plus ? Donnez leurs noms. (facultatif)","Which ones do you use most? Please name them. (optional)"],o:[
+  ["Notes, absences, messages aux familles","Grades, attendance, messages to families"],["Partage de cours et de devoirs","Sharing lessons and homework"],["Quiz et jeux en classe","Quizzes and classroom games"],["Création de supports et de présentations","Creating materials and slides"],["Vidéos pour la classe","Videos for class"],["Exercices en ligne pour les élèves","Online exercises for students"],["Assistant IA","AI assistant"],["Manuels numériques","Digital textbooks"],["Aucun","None"]],x:1},
+ {id:"brake",t:["Qu'est-ce qui vous ferait renoncer à un nouvel outil ?","What would put you off a new tool?"],rate:1,lev:[["Oui","Yes"],["Peut-être","Maybe"],["Non","No"]],o:[
+  ["Trop long à apprendre","Too long to learn"],["Déjà trop d'outils","Too many tools already"],["Réponses peu fiables","Unreliable answers"],["Données des élèves mal protégées","Weak student data protection"],["Le prix","The price"],["Manque de matériel","Not enough devices"],["Refus de mon établissement","My school says no"]],x:1},
+ {id:"tool",t:["Que devrait faire un outil pour vous être vraiment utile dès lundi ?","What should a tool do to be really useful to you from Monday?"],h:["3 réponses maximum.","Choose up to 3."],max:3,none:8,o:[
+  ["Différenciation","Differentiation"],["Remédiation","Closing gaps"],["Travail en groupe","Group work"],["Préparation aux contrôles","Test preparation"],["Tutorat 24h/24 et 7j/7","24/7 tutoring"],["Préparation des cours","Lesson planning"],["Correction des copies","Marking work"],["Appréciations et messages","Reports and messages"],["Rien de tout cela","None of these"]],
+  sub:[["Des exercices adaptés au niveau de chaque élève","Exercises matched to each student's level"],["Repérer les lacunes et aider à les combler","Spot gaps and help students catch up"],["Former les groupes et préparer les activités","Form groups and prepare activities"],["Voir qui n'est pas prêt et le faire réviser","See who isn't ready and help them revise"],["Un tuteur pour mes élèves, qui suit ma méthode","A tutor for my students that follows my method"],["Les construire avec moi, plus vite","Build lessons with me, faster"],["Corriger et repérer les erreurs fréquentes","Mark and spot common mistakes"],["M'aider à les rédiger","Help me write them"]],x:1},
+ {id:"free",t:["Si un outil s'occupait de ces tâches, à quoi passeriez-vous le temps gagné ?","If a tool took care of these tasks, how would you spend the time you gained?"],rate:1,o:[
+  ["Aider les élèves en difficulté","Helping students who struggle"],["Suivre chaque élève de plus près","Following each student more closely"],["Imaginer des cours plus vivants","Designing livelier lessons"],["Monter des projets avec mes classes","Running projects with my classes"],["Travailler avec mes collègues","Working with colleagues"],["Échanger avec les familles","Talking with families","k"],["Faire de la recherche","Doing research","s"],["Me former","Professional development"],["Me reposer et profiter de ma vie personnelle","Rest and personal life"]],x:1},
+ {id:"help",t:["Et dans ces activités-là, comment un outil pourrait-il vous aider ?","And in those activities, how could a tool help you?"],h:["Facultatif. Une phrase ou une idée suffit.","Optional. One sentence or idea is enough."],text:1}];
+const E=[["email",["Votre e-mail, pour être tenu au courant des innovations et des sorties de Galac6 (facultatif, désinscription à tout moment)","Your email, to hear about Galac6 innovations and releases (optional, unsubscribe at any time)"],"email"]];
+// Icônes Lucide, puis icône de chaque réponse dans l'ordre
+const I={"whatsapp":"<path d='m3 21 1.65-3.8a9 9 0 1 1 3.4 2.9L3 21'/><path d='M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1'/>","facebook":"<path d='M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z'/>","linkedin":"<path d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/><rect width='4' height='12' x='2' y='9'/><circle cx='4' cy='4' r='2'/>","link":"<path d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/><path d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/>","ellipsis":"<circle cx='12' cy='12' r='1'/><circle cx='19' cy='12' r='1'/><circle cx='5' cy='12' r='1'/>","message-square":"<path d='M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z'/>","sunrise":"<path d='M12 2v8'/><path d='m4.93 10.93 1.41 1.41'/><path d='M2 18h2'/><path d='M20 18h2'/><path d='m19.07 10.93-1.41 1.41'/><path d='M22 22H2'/><path d='m8 6 4-4 4 4'/><path d='M16 18a4 4 0 0 0-8 0'/>","smile":"<circle cx='12' cy='12' r='10'/><path d='M8 14s1.5 2 4 2 4-2 4-2'/><line x1='9' x2='9.01' y1='9' y2='9'/><line x1='15' x2='15.01' y1='9' y2='9'/>","presentation":"<path d='M2 3h20'/><path d='M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3'/><path d='m7 21 5-5 5 5'/>","wrench":"<path d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z'/>","shapes":"<path d='M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z'/><rect x='3' y='14' width='7' height='7' rx='1'/><circle cx='17.5' cy='17.5' r='3.5'/>","compass":"<path d='m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z'/><circle cx='12' cy='12' r='10'/>","atom":"<circle cx='12' cy='12' r='1'/><path d='M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z'/><path d='M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z'/>","graduation-cap":"<path d='M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'/><path d='M22 10v6'/><path d='M6 12.5V16a6 3 0 0 0 12 0v-3.5'/>","book-open":"<path d='M12 7v14'/><path d='M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'/>","file-check":"<path d='M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z'/><path d='M14 2v5a1 1 0 0 0 1 1h5'/><path d='m9 15 2 2 4-4'/>","layers":"<path d='M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z'/><path d='M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12'/><path d='M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17'/>","clock":"<path d='M12 6v6l4 2'/><circle cx='12' cy='12' r='10'/>","message-circle":"<path d='M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719'/>","mail":"<path d='m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7'/><rect x='2' y='4' width='20' height='16' rx='2'/>","x":"<path d='M18 6 6 18'/><path d='m6 6 12 12'/>","clipboard-list":"<rect width='8' height='4' x='8' y='2' rx='1' ry='1'/><path d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2'/><path d='M12 11h4'/><path d='M12 16h4'/><path d='M8 11h.01'/><path d='M8 16h.01'/>","folder-open":"<path d='m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2'/>","gamepad-2":"<line x1='6' x2='10' y1='11' y2='11'/><line x1='8' x2='8' y1='9' y2='13'/><line x1='15' x2='15.01' y1='12' y2='12'/><line x1='18' x2='18.01' y1='10' y2='10'/><path d='M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z'/>","palette":"<path d='M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z'/><circle cx='13.5' cy='6.5' r='.5' fill='currentColor'/><circle cx='17.5' cy='10.5' r='.5' fill='currentColor'/><circle cx='6.5' cy='12.5' r='.5' fill='currentColor'/><circle cx='8.5' cy='7.5' r='.5' fill='currentColor'/>","video":"<path d='m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5'/><rect x='2' y='6' width='14' height='12' rx='2'/>","list-checks":"<path d='M13 5h8'/><path d='M13 12h8'/><path d='M13 19h8'/><path d='m3 17 2 2 4-4'/><path d='m3 7 2 2 4-4'/>","bot":"<path d='M12 8V4H8'/><rect width='16' height='12' x='4' y='8' rx='2'/><path d='M2 14h2'/><path d='M20 14h2'/><path d='M15 13v2'/><path d='M9 13v2'/>","life-buoy":"<circle cx='12' cy='12' r='10'/><path d='m4.93 4.93 4.24 4.24'/><path d='m14.83 9.17 4.24-4.24'/><path d='m14.83 14.83 4.24 4.24'/><path d='m9.17 14.83-4.24 4.24'/><circle cx='12' cy='12' r='4'/>","users":"<path d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/><path d='M16 3.128a4 4 0 0 1 0 7.744'/><path d='M22 21v-2a4 4 0 0 0-3-3.87'/><circle cx='9' cy='7' r='4'/>","clipboard-check":"<rect width='8' height='4' x='8' y='2' rx='1' ry='1'/><path d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2'/><path d='m9 14 2 2 4-4'/>"};
+const IC={"level":["shapes","compass","atom","graduation-cap"],"tool":["layers","life-buoy","users","clipboard-check","message-circle","book-open","file-check","mail","x"],"used":["clipboard-list","folder-open","gamepad-2","palette","video","list-checks","bot","book-open","x"]};
+const ic=n=>n?`<svg viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`:"";
+// Chapitres : [titre, icône, nombre de questions], dans l'ordre de Q
+const CH=[[["Vous","About you"],"smile",1],[["Votre temps","Your time"],"clock",2],[["Votre classe","Your classroom"],"presentation",1],[["Vos outils","Your tools"],"wrench",2],[["Et demain ?","Looking ahead"],"sunrise",3],[["À vous la parole","Over to you"],"message-circle",0]];
+let deb=0;const PARTS=CH.map(c=>Q.slice(deb,deb+=c[2]));
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+let S={l:"en",a:{},v:{},w:{},done:false};
+// Langues proposées ; les textes hors français et anglais sont dans lang/<code>.js, rangés par texte anglais
+const LANGS={fr:"Français",en:"English",es:"Español",pt:"Português",it:"Italiano",ro:"Română",de:"Deutsch",nl:"Nederlands",sv:"Svenska",da:"Dansk",pl:"Polski",cs:"Čeština",hu:"Magyar",el:"Ελληνικά",uk:"Українська",ru:"Русский",tr:"Türkçe",ar:"العربية",he:"עברית",hi:"हिन्दी",zh:"简体中文",ja:"日本語",ko:"한국어",vi:"Tiếng Việt",id:"Bahasa Indonesia"};
+const tx=p=>{
+ if(S.l==="fr")return p[0];
+ const d=window.I18N?.[S.l]||{},t=x=>d[x]??x;
+ return Array.isArray(p[1])?p[1].map(t):t(p[1]);
+};
+// Exemples d'outils par usage, propres à chaque langue ; "" = exemple commun de la ligne _
+const EX={_:["","Google Classroom, Teams, Moodle","Kahoot, Quizlet, Wordwall","Canva, Genially, PowerPoint","YouTube, Edpuzzle","Khan Academy, LearningApps","ChatGPT, Gemini, Claude",""],
+ fr:["Pronote, École Directe, Mozaïk","","Kahoot, Quizlet, Wooclap","","YouTube, Lumni","","","Lelivrescolaire, Biblio Manuels"],
+ en:["PowerSchool, Arbor, Compass","","","","","Khan Academy, IXL","","Pearson, McGraw Hill, Kerboodle"],
+ es:["Additio, Alexia, Séneca","","","","","Khan Academy, Liveworksheets","","Santillana, SM"],
+ pt:["Inovar, GIAE","","","","","Khan Academy, Escola Virtual","","Porto Editora, LeYa"],
+ it:["ClasseViva, Argo","","","","","","","Zanichelli, Mondadori"],
+ ro:["Adservio, Kinderpedia","","","","","","","manuale.edu.ro"],
+ de:["WebUntis, IServ","","","","","Anton, LearningApps","","Cornelsen, Westermann"],
+ nl:["Magister, Somtoday","","","","","Snappet, Gynzy","","Noordhoff, Malmberg"],
+ sv:["SchoolSoft, Unikum","","","","","NOKflex, Bingel","","Gleerups, Liber"],
+ da:["Aula, Lectio","","","","","MatematikFessor, Grammatip","","Gyldendal, Alinea"],
+ pl:["Librus, Vulcan","","","","","","","Nowa Era, WSiP"],
+ cs:["Bakaláři, Škola OnLine","","","","","Umíme to, Khan Academy","","Fraus, Nová škola"],
+ hu:["KRÉTA","","Kahoot, Quizlet, Redmenta","","","Okos Doboz, LearningApps","","NKP"],
+ el:["myschool","e-class, e-me, Teams","","","","Φωτόδεντρο, LearningApps","","Διαδραστικά Σχολικά Βιβλία"],
+ uk:["HUMAN, Нові знання","","","","","На Урок, Всеосвіта","","ІМЗО"],
+ ru:["Дневник.ру, ЭлЖур","Сферум, Moodle","Wordwall, LearningApps","PowerPoint, Canva","RuTube, YouTube","Учи.ру, ЯКласс","GigaChat, ChatGPT","Просвещение"],
+ tr:["e-Okul, K12NET","","","","","EBA, Khan Academy","","EBA"],
+ ar:["مسار، نور","","","","","","","عين"],
+ he:["משוב, סמארט סקול","","","","","","","מט\"ח, כותר"],
+ hi:["Teachmint","","","","","Khan Academy, DIKSHA","","NCERT, DIKSHA"],
+ zh:["钉钉、企业微信","钉钉、雨课堂","希沃、问卷星","WPS、PowerPoint、希沃白板","哔哩哔哩","作业帮、猿题库","豆包、DeepSeek、Kimi","国家中小学智慧教育平台"],
+ ja:["C4th","Google Classroom、ロイロノート","","","YouTube、NHK for School","Qubena、すらら","","東京書籍、光村図書"],
+ ko:["나이스(NEIS)","Google Classroom, 클래스팅","Kahoot, 띵커벨","","YouTube, EBS","EBS, Khan Academy","","천재교육, 미래엔"],
+ vi:["vnEdu, SMAS","","","","","OLM, Khan Academy","","NXB Giáo dục"],
+ id:["e-Rapor, Dapodik","","","","","Ruangguru, Khan Academy","","SIBI"]};
+const exemple=k=>EX[S.l]?.[k]||EX._[k]||"";
+const sel=i=>S.a[i]||[];
+// Options réservées : "s" si le supérieur est coché, "k" masquée si seul le supérieur est coché
+const vis=(o,l=sel("level"))=>o[2]==="s"?l.includes(3):o[2]==="k"?!(l.length===1&&l[0]===3):true;
+// Réponses de 3 (Énormément) à 0 (Pas du tout), propositions masquées exclues
+const rated=q=>Object.keys(S.v[q.id]||{}).map(Number).filter(k=>vis(q.o[k])).sort((a,b)=>a-b);
+const PAYS_ISO="AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI KH CM CA CV CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KW KG LA LV LB LS LR LY LI LT LU MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG KP MK NO OM PK PW PS PA PG PY PE PH PL PT QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW".split(" ");
+// Noms de pays traduits par le navigateur
+function countries(){
+ try{const n=new Intl.DisplayNames([S.l],{type:"region"}),en=new Intl.DisplayNames(["en"],{type:"region"});return PAYS_ISO.map(c=>[n.of(c),(ALIAS[c]||"")+" "+norm(en.of(c))]).sort((a,b)=>a[0].localeCompare(b[0]))}catch{return []}
+}
+// Matières choisies, en étiquettes
+const tags=()=>(S.sj||[]).map((x,j)=>`<button type="button" data-tag="${j}" aria-label="${tx(T.rm)} ${esc(x)}">${esc(x)}<span aria-hidden="true">×</span></button>`).join("");
+function addTag(x){
+ x=x.trim();S.sj??=[];if(x&&!S.sj.includes(x))S.sj.push(x);
+ S.w.subject=$("w-subject").value="";$("tags").innerHTML=tags();
+}
+const H={3:[12,28,44],4:[9,20,32,44]};
+// Jauge : n barres de plus en plus hautes, remplies jusqu'au niveau choisi v
+const gauge=(names,v,name,attr)=>`<div><div class="ga">${names.map((t,n)=>`<button type="button" ${attr(n)} aria-label="${esc(name+" : "+tx(t))}" aria-pressed="${v===n}"><i class="${v>=n?"on":""}" style="height:${H[names.length][n]}px"></i></button>`).join("")}</div><div class="val">${v===undefined?"":tx(names[v])}</div></div>`;
+const legend=a=>`<div class="leg"><span><i style="height:7px"></i>${tx(a[0])}</span><span><i style="height:19px"></i>${tx(a.at(-1))}</span></div>`;
+const extraField=(q,t)=>`<label>${tx(t)}<input id="w-${q.id}" maxlength="500" value="${esc(S.w[q.id]||"")}"></label>`;
+function block(q){
+ let body="";
+ if(q.text)body=`<textarea id="w-${q.id}" maxlength="4000" rows="2" aria-label="${esc(tx(q.t))}" placeholder="${esc(tx(q.h))}">${esc(S.w[q.id]||"")}</textarea>`;
+ else if(q.bars)body=legend(q.o)+`<div class="r"><span></span>${gauge(q.o,sel(q.id)[0],tx(q.t),n=>`id="o-${q.id}-${n}" data-q="${q.id}" data-k="${n}"`)}</div>`;
+ else if(q.rate){const L=[...(q.lev||T.lev)].reverse();body=legend(L)+[...q.o.keys()].filter(k=>vis(q.o[k])).map(k=>`<div class="r"><span>${tx(q.o[k])}</span>${gauge(L,S.v[q.id]?.[k],tx(q.o[k]),n=>`id="v-${q.id}-${k}-${n}" data-v="${q.id}" data-k="${k}" data-n="${n}"`)}</div>`).join("")+extraField(q,T.more)}
+ else{
+  const keys=[...[...q.o.keys()].filter(k=>vis(q.o[k])),...(q.x?["x"]:[])],full=q.max>1&&sel(q.id).length>=q.max;
+  body=`<div class="opts${q.age?" line":/^(tool|used)$/.test(q.id)?" long":""}">${keys.map(k=>{const on=sel(q.id).includes(k);return `<button type="button" id="o-${q.id}-${k}" data-q="${q.id}" data-k="${k}" aria-pressed="${on}"${full&&!on?" disabled":""}>${ic(IC[q.id]?.[k])}${q.age?"":"<span>"}${esc(k==="x"?tx(T.other):tx(q.o[k]))}${q.age?.[k]?`<small>${tx(q.age[k])}</small>`:""}${q.id==="used"&&exemple(k)?`<small><bdi>${esc(exemple(k))}</bdi></small>`:q.sub?.[k]?`<small>${esc(tx(q.sub[k]))}</small>`:""}${q.age?"":"</span>"}</button>`}).join("")}</div>`;
+  if(q.x&&!q.more&&sel(q.id).includes("x"))body+=`<input id="w-${q.id}" maxlength="300" aria-label="${tx(T.oph)}" placeholder="${tx(T.oph)}" value="${esc(S.w[q.id]||"")}">`;
+ }
+ if(q.more)body+=extraField(q,q.more);
+ if(q.id==="level")body+=`<div class="two">${[["subject",T.sub,T.subp],["country",T.cty,T.ctyp]].map(([n,t,ph])=>`<div class="ac"><label for="w-${n}">${tx(t)}</label>${n==="subject"?`<div id="tags">${tags()}</div>`:""}<input id="w-${n}" maxlength="80" data-ac="${n}" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="ac-${n}" autocomplete="off" placeholder="${tx(ph)}" value="${esc(S.w[n]||"")}"><ul id="ac-${n}" role="listbox" hidden></ul></div>`).join("")}</div>`;
+ return `<section class="q"><h3 class="qt">${tx(q.t).replace(/-/g,"\u2011").replace(/qu'est\u2011ce/i,"<span style='white-space:nowrap'>$&</span>")}</h3>${q.h&&!q.text?`<p class="hint">${tx(q.h)}</p>`:""}${body}</section>`;
+}
+// Partage : un bouton par moyen ; « Autres » ouvre le menu du téléphone quand il existe
+const lien=()=>location.origin+location.pathname;
+const share=()=>{
+ const u=encodeURIComponent(lien()),t=encodeURIComponent(tx(T.ti)),m=t+"%0A"+u;
+ const a=(h,i,n)=>`<a href="${h}"${h.startsWith("http")?' target="_blank" rel="noopener"':""}>${ic(i)}<span>${n}</span></a>`;
+ return `<div class="shr"><h3 class="qt">${tx(T.share)}</h3><div>${a("https://wa.me/?text="+m,"whatsapp","WhatsApp")}${a(`mailto:?subject=${t}&body=${m}`,"mail",tx(T.mail))}${a("sms:?&body="+m,"message-square",tx(T.sms))}${a("https://www.facebook.com/sharer/sharer.php?u="+u,"facebook","Facebook")}${a("https://www.linkedin.com/sharing/share-offsite/?url="+u,"linkedin","LinkedIn")}<button type="button" data-copy>${ic("link")}<span aria-live="polite">${tx(T.copy)}</span></button>${navigator.share?`<button type="button" data-plus>${ic("ellipsis")}<span>${tx(T.plus)}</span></button>`:""}</div></div>`;
+};
+document.addEventListener("click",async e=>{
+ if(e.target.closest("[data-plus]")){try{await navigator.share({title:document.title,text:tx(T.ti),url:lien()})}catch{}return}
+ const b=e.target.closest("[data-copy]");if(!b)return;
+ const t=b.querySelector("span");
+ try{await navigator.clipboard.writeText(lien());t.textContent=tx(T.copied);setTimeout(()=>t.textContent=tx(T.copy),2500)}
+ // Copie refusée par le navigateur : le lien s'affiche, prêt à copier
+ catch{const z=b.parentNode;if(!z.nextElementSibling)z.insertAdjacentHTML("afterend",`<input class="url" readonly dir="ltr" aria-label="${esc(tx(T.copy))}" value="${esc(lien())}">`);z.nextElementSibling.select()}
+});
+// Brouillon gardé dans cet onglet seulement, effacé après l'envoi : un retour en arrière ne fait rien perdre
+const garde=()=>{try{S.done?sessionStorage.removeItem("qp"):sessionStorage.setItem("qp",JSON.stringify({a:S.a,v:S.v,w:S.w,sj:S.sj,id:S.id}))}catch{}};
+addEventListener("pagehide",garde);document.addEventListener("visibilitychange",garde);
+function draw(){
+ const f=document.activeElement?.id;
+ document.documentElement.lang=S.l;document.documentElement.dir=/^(ar|he)$/.test(S.l)?"rtl":"ltr";document.title=tx(["Questionnaire professeurs","Teacher survey"]);
+ for(const k of["ti","intro"])$(k).textContent=tx(T[k]);
+ $("lang").value=S.l;
+ $("who").innerHTML=`<h3>${tx(T.who)}</h3><p>${tx(T.whop)}</p><p class="ct"><a href="https://galac6.io" target="_blank" rel="noopener">galac6.io</a><a href="mailto:hello@galac6.io">hello@galac6.io</a></p>`;
+ for(const k of["ti","intro","who"])$(k).hidden=S.done;
+ $("form").innerHTML=CH.map((c,n)=>`<section class="ch c${n}" ><div class="cap"><span>${ic(c[1])}</span><h2>${tx(c[0])}</h2></div>${PARTS[n].map(block).join("")}${n<CH.length-1?"":`<div class="q"><h3 class="qt">${tx(T.say)}</h3><textarea id="w-say" maxlength="6000" rows="5" aria-label="${esc(tx(T.say))}" placeholder="${esc(tx(T.sayp))}">${esc(S.w.say||"")}</textarea>${E.map(([i,t,y])=>`<label>${tx(t)}<input id="w-${i}" type="${y}" value="${esc(S.w[i]||"")}"></label>`).join("")}</div><input class="hp" id="w-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="nav"><button class="send" id="go">${tx(T.send)}</button><p id="err" role="alert"></p><p class="priv">${tx(T.priv)} <a href="/privacy.html" target="_blank" rel="noopener">${tx(T.pol)}</a></p></div>${share()}`}</section>`).join("");
+ $("done").innerHTML=`<h2>${tx(T.th)}</h2><p>${tx(T.thp)}</p>${share()}<div class="nav"><button class="send alt" id="back" type="button">${tx(T.back)}</button></div>`;
+ $("form").hidden=S.done;$("done").hidden=!S.done;
+ if(f)$(f)?.focus({preventScroll:true});
+ garde();
+}
+$("form").addEventListener("click",e=>{
+ const m=e.target.closest("[data-v]");
+ if(m){const{v:i,k,n}=m.dataset,o=S.v[i]??={};if(o[k]===+n)delete o[k];else o[k]=+n;draw();return}
+ const b=e.target.closest("[data-q]");if(!b)return;
+ const q=Q.find(z=>z.id===b.dataset.q),k=b.dataset.k==="x"?"x":+b.dataset.k,c=sel(q.id);
+ S.a[q.id]=c.includes(k)?c.filter(v=>v!==k):q.max===1?[k]:[...c,k];
+ // « Aucun » annule les autres choix, et inversement
+ if(q.none&&!c.includes(k))S.a[q.id]=k===q.none?[k]:S.a[q.id].filter(v=>v!==q.none);
+ draw();
+});
+$("form").addEventListener("input",e=>{S.w[e.target.id.slice(2)]=e.target.value});
+// Codes enregistrés, dans l'ordre des réponses de Q. Les mêmes que dans la fonction teacher-survey (codes.ts).
+const CODE={level:["primaire","college","lycee","superieur"],hours:["moins_5","5_10","10_15","plus_15"],
+ used:["notes_absences","partage_cours","quiz","supports","videos","exercices_ligne","assistant_ia","manuels","aucun"],
+ tool:["differenciation","remediation","groupe","controles","tutorat","preparation","correction","appreciations","rien"],
+ time:["preparer_cours","creer_exercices","corriger","adapter_niveaux","notes_bulletins","parents","encadrer_projets","reunions_admin"],
+ class:["ecarts_niveau","lacunes","savoir_compris","attention_motivation","bruit_comportement","besoins_particuliers","langue","travail_non_fait","devoirs_ia","finir_programme"],
+ brake:["trop_long","trop_outils","peu_fiable","donnees","prix","materiel","refus_etablissement"],
+ free:["aider_difficulte","suivre_eleve","cours_vivants","projets","collegues","familles","recherche","me_former","repos"]};
+// Matière : nom français ou anglais de la liste, quelle que soit la langue affichée ; sinon ce que le professeur a écrit
+const matiere=x=>{if(T.subs[0].includes(x)||T.subs[1].includes(x))return x;for(const d of Object.values(window.I18N||{})){const e=T.subs[1].find(y=>d[y]===x);if(e)return e}return x};
+// Pays : code à deux lettres si le nom est reconnu, sinon le texte
+const pays=x=>{for(const l of new Set([S.l,...Object.keys(LANGS)]))try{const n=new Intl.DisplayNames([l],{type:"region"}),c=PAYS_ISO.find(c=>norm(n.of(c))===norm(x));if(c)return c}catch{}return x};
+function reponses(){
+ const a={},w=k=>(S.w[k]||"").trim();
+ for(const k of["level","hours","used","tool"])if(sel(k).length)a[k]=sel(k).map(n=>n==="x"?"autre":CODE[k][n]);
+ for(const k of["time","class","brake","free"]){const q=Q.find(z=>z.id===k),v=rated(q);if(v.length)a[k]=Object.fromEntries(v.map(n=>[CODE[k][n],S.v[k][n]]))}
+ const sj=[...(S.sj||[]),w("subject")].filter(Boolean);if(sj.length)a.subjects=[...new Set(sj.map(x=>matiere(x.slice(0,80))))].slice(0,30);
+ if(w("country"))a.country=pays(w("country").slice(0,80));
+ const t={};for(const k of["time","class","used","brake","free","help","say"])if(w(k))t[k]=w(k);
+ for(const k of["level","tool"])if(sel(k).includes("x")&&w(k))t[k]=w(k);
+ if(Object.keys(t).length)a.texts=t;
+ return a;
+}
+// Identifiant au hasard : renvoyer après une correction remplace l'envoi précédent au lieu de compter deux fois
+const uuid=()=>{const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;return[...b].map((x,i)=>([4,6,8,10].includes(i)?"-":"")+x.toString(16).padStart(2,"0")).join("")};
+let busy=false;
+$("form").addEventListener("submit",async e=>{
+ e.preventDefault();if(busy)return;
+ const answers=reponses(),email=(S.w.email||"").trim(),err=t=>{$("err").textContent=t?tx(t):""};
+ if(!Object.keys(answers).length&&!email)return err(T.empty);
+ if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))return err(T.mailko);
+ err();busy=true;$("go").disabled=true;$("go").textContent=tx(T.sending);
+ const stop=new AbortController(),fin=setTimeout(()=>stop.abort(),25000);let ko=null;
+ try{
+  const x=await fetch("https://obhzumzqullnsnnfjlbt.supabase.co/functions/v1/teacher-survey?forceFunctionRegion=eu-west-3",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:S.id??=uuid(),lang:S.l,email,hp:S.w.hp||"",answers}),signal:stop.signal});
+  if(!x.ok){const d=await x.json().catch(()=>({}));ko=d.details?.some(i=>i.path==="email")?T.mailko:T.fail}
+ }catch{ko=T.fail}
+ clearTimeout(fin);busy=false;$("go").disabled=false;$("go").textContent=tx(T.send);
+ if(ko)return err(ko);
+ S.done=true;draw();scrollTo(0,0);
+});
+$("done").addEventListener("click",e=>{if(e.target.id==="back"){S.done=false;draw();scrollTo(0,0)}});
+// Autocomplétion : sans tenir compte des accents ni des majuscules
+const norm=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[’']/g," ").trim();
+const ALIAS={GB:"uk angleterre england ecosse scotland pays de galles wales grande-bretagne britain",US:"usa etats-unis d amerique america",NL:"hollande holland",AE:"dubai abu dhabi uae",CD:"rdc drc",CZ:"republique tcheque czech republic"};
+const SYN={Maths:"mathematiques mathematics",SVT:"biologie geologie sciences de la vie",EPS:"sport education physique",PE:"sport physical education",SES:"sciences economiques",EMC:"education civique morale",NSI:"numerique programmation",Informatique:"programmation","Computer science":"it computing ict","Français":"lettres litterature","Arts plastiques":"dessin","Éducation musicale":"musique",Documentation:"cdi professeur documentaliste",Science:"sciences"};
+let act=-1;
+function matches(n,v){
+ const q=norm(v);
+ const L=n==="subject"?tx(T.subs).map((x,j)=>[x,(SYN[x]||"")+(S.l==="fr"?"":" "+norm(T.subs[1][j]))]):countries();
+ if(!q)return n==="subject"?L.map(x=>x[0]).filter(x=>!S.sj?.includes(x)):[];
+ const rank=([x,al])=>{const y=norm(x);return y.startsWith(q)?0:(" "+y.replace(/[-(]/g," ")+" "+al).includes(" "+q)?1:9};
+ return L.map(x=>[rank(x),x[0]]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]).slice(0,8).map(x=>x[1]);
+}
+function closeAc(){document.querySelectorAll(".ac ul").forEach(u=>u.hidden=true);document.querySelectorAll("[data-ac]").forEach(e=>{e.setAttribute("aria-expanded","false");e.removeAttribute("aria-activedescendant")});act=-1}
+function openAc(e){
+ closeAc();const n=e.dataset.ac,m=matches(n,e.value),u=$("ac-"+n);
+ if(!m.length||(n==="country"&&m.length===1&&norm(m[0])===norm(e.value)))return;
+ u.innerHTML=m.map((x,j)=>`<li role="option" id="ac-${n}-${j}">${esc(x)}</li>`).join("");u.hidden=false;u.scrollTop=0;e.setAttribute("aria-expanded","true");
+}
+function pick(li){
+ const n=li.parentNode.id.slice(3);
+ if(n==="subject")addTag(li.textContent);else S.w[n]=$("w-"+n).value=li.textContent;
+ closeAc();
+}
+$("form").addEventListener("focusin",e=>e.target.dataset.ac?openAc(e.target):closeAc());
+$("form").addEventListener("focusout",e=>{if(e.target.dataset.ac)closeAc()});
+$("form").addEventListener("input",e=>{if(e.target.dataset.ac)openAc(e.target)});
+$("form").addEventListener("mousedown",e=>{if(e.target.closest(".ac ul"))e.preventDefault()});
+$("form").addEventListener("click",e=>{const li=e.target.closest(".ac li"),b=e.target.closest("[data-tag]");
+ if(li)pick(li);
+ else if(b){S.sj.splice(+b.dataset.tag,1);$("tags").innerHTML=tags()}
+ else if(e.target.dataset.ac&&$("ac-"+e.target.dataset.ac).hidden)openAc(e.target)});
+$("form").addEventListener("keydown",e=>{
+ if(e.target.tagName!=="INPUT")return;
+ if(e.key==="Enter")e.preventDefault(); // Entrée n'envoie jamais le questionnaire par erreur
+ if(!e.target.dataset.ac)return;
+ const u=$("ac-"+e.target.dataset.ac),l=[...u.children];
+ if(e.key==="Escape")return closeAc();
+ const sj=e.target.dataset.ac==="subject",v=e.target.value.trim();
+ if(sj&&!v&&e.key==="Backspace"&&S.sj?.length){S.sj.pop();$("tags").innerHTML=tags();return}
+ if(sj&&v&&(e.key===","||(e.key==="Enter"&&u.hidden))){e.preventDefault();addTag(u.hidden?v:l[Math.max(act,0)].textContent);return closeAc()}
+ if(u.hidden){if(e.key==="ArrowDown")openAc(e.target);return}
+ if(e.key==="Enter"){if(v||act>=0)pick(l[Math.max(act,0)]);return}
+ if(e.key!=="ArrowDown"&&e.key!=="ArrowUp")return;
+ e.preventDefault();act=(act+(e.key==="ArrowDown"?1:act<0?0:-1)+l.length)%l.length;
+ l.forEach((x,j)=>x.setAttribute("aria-selected",j===act));l[act].scrollIntoView({block:"nearest"});e.target.setAttribute("aria-activedescendant",l[act].id);
+});
+function setLang(l,save){
+ const go=()=>{S.l=l;draw()};
+ if(save)try{localStorage.setItem("qp-lang",l)}catch{}
+ if(l==="fr"||l==="en"||window.I18N?.[l])return go();
+ const e=document.createElement("script");e.src=`/questionnaire-langues/${l}.js`;e.onload=go;e.onerror=()=>{S.l="en";draw()};document.head.append(e);
+}
+// Langue : choix déjà fait sur cet appareil, sinon langue de l'appareil, sinon anglais
+function guess(){
+ let c;try{c=localStorage.getItem("qp-lang")}catch{}
+ const u=new URLSearchParams(location.search).get("lang"); // lien vers une langue précise : ?lang=es
+ return [u,c,...(navigator.languages||[navigator.language])].map(x=>(x||"").toLowerCase().split("-")[0]).find(x=>x in LANGS)||"en";
+}
+// Drapeau : pays de la langue (code du pays s'il diffère du code de langue ; deux pays pour l'anglais)
+const PAYS={en:"gbus",sv:"se",da:"dk",cs:"cz",el:"gr",uk:"ua",ar:"ma",he:"il",hi:"in",zh:"cn",ja:"jp",ko:"kr",vi:"vn"};
+const flag=k=>[...(PAYS[k]||k)].map(c=>String.fromCodePoint(c.charCodeAt(0)+127365)).join("");
+$("lang").innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${flag(k)} ${v}</option>`).join("");
+$("lang").onchange=e=>setLang(e.target.value,true);
+try{const b=JSON.parse(sessionStorage.getItem("qp"));if(b?.a&&b.v&&b.w)Object.assign(S,b)}catch{}
+setLang(guess());
+}
+</script></body></html>
