@@ -137,8 +137,8 @@ const Q=[
  {id:"brake",t:["Qu'est-ce qui vous ferait renoncer à un nouvel outil ?","What would put you off a new tool?"],rate:1,lev:[["Oui","Yes"],["Peut-être","Maybe"],["Non","No"]],o:[
   ["Trop long à apprendre","Too long to learn"],["Déjà trop d'outils","Too many tools already"],["Réponses peu fiables","Unreliable answers"],["Données des élèves mal protégées","Weak student data protection"],["Le prix","The price"],["Manque de matériel","Not enough devices"],["Refus de mon établissement","My school says no"]],x:1},
  {id:"tool",t:["Que devrait faire un outil pour vous être vraiment utile ?","What should a tool do to be really useful to you?"],rate:1,o:[
-  ["Correction des copies","Marking work"],["Différenciation","Differentiation"],["Remédiation","Closing gaps"],["Travail en groupe","Group work"],["Préparation aux contrôles","Test preparation"],["Tutorat 24h/24 et 7j/7","24/7 tutoring"],["Préparation des cours","Lesson planning"],["Appréciations et messages","Reports and messages"]],
-  sub:[["Corriger et repérer les erreurs fréquentes","Mark and spot common mistakes"],["Des exercices adaptés au niveau de chaque élève","Exercises matched to each student's level"],["Repérer les lacunes et aider à les combler","Spot gaps and help students catch up"],["Former les groupes et préparer les activités","Form groups and prepare activities"],["Voir qui n'est pas prêt et le faire réviser","See who isn't ready and help them revise"],["Un tuteur pour mes élèves, qui suit ma méthode","A tutor for my students that follows my method"],["Les construire avec moi, plus vite","Build lessons with me, faster"],["M'aider à les rédiger","Help me write them"]],x:1},
+  ["Différenciation","Differentiation"],["Remédiation","Closing gaps"],["Préparation des cours","Lesson planning"],["Préparation aux contrôles","Test preparation"],["Correction des copies","Marking work"],["Tutorat 24h/24 et 7j/7","24/7 tutoring"],["Travail en groupe","Group work"],["Appréciations et messages","Reports and messages"]],
+  sub:[["Des exercices adaptés au niveau de chaque élève","Exercises matched to each student's level"],["Repérer les lacunes et aider à les combler","Spot gaps and help students catch up"],["Les construire avec moi, plus vite","Build lessons with me, faster"],["Voir qui n'est pas prêt et le faire réviser","See who isn't ready and help them revise"],["Corriger et repérer les erreurs fréquentes","Mark and spot common mistakes"],["Un tuteur pour mes élèves, qui suit ma méthode","A tutor for my students that follows my method"],["Former les groupes et préparer les activités","Form groups and prepare activities"],["M'aider à les rédiger","Help me write them"]],x:1},
  {id:"free",t:["Si un outil s'occupait de ces tâches, à quoi passeriez-vous le temps gagné ?","If a tool took care of these tasks, how would you spend the time you gained?"],rate:1,o:[
   ["Aider les élèves en difficulté","Helping students who struggle"],["Suivre chaque élève de plus près","Following each student more closely"],["Imaginer des cours plus vivants","Designing livelier lessons"],["Monter des projets avec mes classes","Running projects with my classes"],["Travailler avec mes collègues","Working with colleagues"],["Échanger avec les familles","Talking with families","k"],["Faire de la recherche","Doing research","s"],["Me former","Professional development"],["Me reposer et profiter de ma vie personnelle","Rest and personal life"]],x:1},
  {id:"help",t:["Et dans ces activités-là, comment un outil pourrait-il vous aider ?","And in those activities, how could a tool help you?"],h:["Facultatif. Une phrase ou une idée suffit.","Optional. One sentence or idea is enough."],text:1}];
@@ -242,7 +242,7 @@ document.addEventListener("click",async e=>{
  catch{const z=b.parentNode;if(!z.nextElementSibling)z.insertAdjacentHTML("afterend",`<input class="url" readonly dir="ltr" aria-label="${esc(tx(T.copy))}" value="${esc(lien())}">`);z.nextElementSibling.select()}
 });
 // Brouillon gardé dans cet onglet seulement, effacé après l'envoi : un retour en arrière ne fait rien perdre
-const garde=()=>{try{S.done?sessionStorage.removeItem("qp2"):sessionStorage.setItem("qp2",JSON.stringify({a:S.a,v:S.v,w:S.w,sj:S.sj,id:S.id}))}catch{}};
+const garde=()=>{try{S.done?sessionStorage.removeItem("qp3"):sessionStorage.setItem("qp3",JSON.stringify({a:S.a,v:S.v,w:S.w,sj:S.sj,id:S.id}))}catch{}};
 addEventListener("pagehide",garde);document.addEventListener("visibilitychange",garde);
 function draw(){
  const f=document.activeElement?.id;
@@ -271,7 +271,7 @@ $("form").addEventListener("input",e=>{S.w[e.target.id.slice(2)]=e.target.value}
 // Codes enregistrés, dans l'ordre des réponses de Q. Les mêmes que dans la fonction teacher-survey (codes.ts).
 const CODE={level:["primaire","college","lycee","superieur"],hours:["moins_5","5_10","10_15","plus_15"],
  used:["notes_absences","partage_cours","quiz","supports","videos","exercices_ligne","assistant_ia","manuels","aucun"],
- tool:["correction","differenciation","remediation","groupe","controles","tutorat","preparation","appreciations"],
+ tool:["differenciation","remediation","preparation","controles","correction","tutorat","groupe","appreciations"],
  time:["corriger","preparer_cours","creer_exercices","adapter_niveaux","notes_bulletins","parents","encadrer_projets","reunions_admin"],
  class:["ecarts_niveau","lacunes","savoir_compris","apprendre_cours","entrainement_controle","attention_motivation","besoins_particuliers","langue","devoirs_ia","finir_programme"],
  brake:["trop_long","trop_outils","peu_fiable","donnees","prix","materiel","refus_etablissement"],
@@ -375,7 +375,7 @@ const PAYS={en:"gbus",sv:"se",da:"dk",cs:"cz",el:"gr",uk:"ua",ar:"ma",he:"il",hi
 const flag=k=>[...(PAYS[k]||k)].map(c=>String.fromCodePoint(c.charCodeAt(0)+127365)).join("");
 $("lang").innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${flag(k)} ${v}</option>`).join("");
 $("lang").onchange=e=>setLang(e.target.value,true);
-try{const b=JSON.parse(sessionStorage.getItem("qp2"));if(b?.a&&b.v&&b.w)Object.assign(S,b)}catch{}
+try{const b=JSON.parse(sessionStorage.getItem("qp3"));if(b?.a&&b.v&&b.w)Object.assign(S,b)}catch{}
 setLang(guess());
 }
 </script></body></html>
