@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Ποια ψηφιακά εργαλεία χρησιμοποιείτε ήδη στη διδασκαλία;",
  "Digital textbooks": "Ψηφιακά σχολικά βιβλία",
  "None": "Κανένα",
- "What should a tool do to be really useful to you from Monday?": "Τι θα έπρεπε να κάνει ένα εργαλείο για να σας είναι πραγματικά χρήσιμο ήδη από τη Δευτέρα;",
+ "What should a tool do to be really useful to you?": "Τι θα έπρεπε να κάνει ένα εργαλείο για να σας είναι πραγματικά χρήσιμο;",
  "None of these": "Τίποτα από αυτά",
  "What would put you off a new tool?": "Τι θα σας απέτρεπε από ένα νέο εργαλείο;",
  "Yes": "Ναι",

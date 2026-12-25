@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Derslerinizde şu anda hangi dijital araçları kullanıyorsunuz?",
  "Digital textbooks": "Dijital ders kitapları",
  "None": "Hiçbiri",
- "What should a tool do to be really useful to you from Monday?": "Bir araç, pazartesiden itibaren size gerçekten yararlı olmak için ne yapmalı?",
+ "What should a tool do to be really useful to you?": "Bir araç, size gerçekten yararlı olmak için ne yapmalı?",
  "None of these": "Bunların hiçbiri",
  "What would put you off a new tool?": "Yeni bir araçtan sizi ne vazgeçirir?",
  "Yes": "Evet",

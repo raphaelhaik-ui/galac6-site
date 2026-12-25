@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Které digitální nástroje už při výuce používáte?",
  "Digital textbooks": "Digitální učebnice",
  "None": "Žádné",
- "What should a tool do to be really useful to you from Monday?": "Co by měl nástroj umět, aby vám byl opravdu užitečný hned od pondělí?",
+ "What should a tool do to be really useful to you?": "Co by měl nástroj umět, aby vám byl opravdu užitečný?",
  "None of these": "Nic z uvedeného",
  "What would put you off a new tool?": "Co by vás od nového nástroje odradilo?",
  "Yes": "Ano",

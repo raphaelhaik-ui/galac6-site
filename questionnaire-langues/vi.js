@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Thầy cô đang dùng những công cụ số nào để dạy học?",
  "Digital textbooks": "Sách giáo khoa điện tử",
  "None": "Không dùng",
- "What should a tool do to be really useful to you from Monday?": "Công cụ cần làm được gì để thật sự hữu ích với thầy cô ngay từ thứ Hai tới?",
+ "What should a tool do to be really useful to you?": "Công cụ cần làm được gì để thật sự hữu ích với thầy cô?",
  "None of these": "Không có điều nào ở trên",
  "What would put you off a new tool?": "Điều gì khiến thầy cô từ bỏ một công cụ mới?",
  "Yes": "Có",

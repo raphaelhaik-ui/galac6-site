@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Hvilke digitale værktøjer bruger du allerede i undervisningen?",
  "Digital textbooks": "Digitale læremidler",
  "None": "Ingen",
- "What should a tool do to be really useful to you from Monday?": "Hvad skulle et værktøj kunne for at være virkelig nyttigt for dig allerede på mandag?",
+ "What should a tool do to be really useful to you?": "Hvad skulle et værktøj kunne for at være virkelig nyttigt for dig?",
  "None of these": "Intet af dette",
  "What would put you off a new tool?": "Hvad ville få dig til at fravælge et nyt værktøj?",
  "Yes": "Ja",

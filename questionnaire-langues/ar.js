@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "ما الأدوات الرقمية التي تستخدمونها حاليًا في التدريس؟",
  "Digital textbooks": "الكتب المدرسية الرقمية",
  "None": "لا أستخدم أي أداة",
- "What should a tool do to be really useful to you from Monday?": "ما الذي ينبغي أن تفعله أداة ما لتفيدكم حقًا منذ بداية الأسبوع المقبل؟",
+ "What should a tool do to be really useful to you?": "ما الذي ينبغي أن تفعله أداة ما لتفيدكم حقًا؟",
  "None of these": "لا شيء مما سبق",
  "What would put you off a new tool?": "ما الذي قد يثنيكم عن استخدام أداة جديدة؟",
  "Yes": "نعم",

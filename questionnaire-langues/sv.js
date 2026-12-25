@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Vilka digitala verktyg använder du redan i undervisningen?",
  "Digital textbooks": "Digitala läromedel",
  "None": "Inget",
- "What should a tool do to be really useful to you from Monday?": "Vad borde ett verktyg göra för att vara till verklig nytta för dig redan på måndag?",
+ "What should a tool do to be really useful to you?": "Vad borde ett verktyg göra för att vara till verklig nytta för dig?",
  "None of these": "Inget av detta",
  "What would put you off a new tool?": "Vad skulle få dig att avstå från ett nytt verktyg?",
  "Yes": "Ja",

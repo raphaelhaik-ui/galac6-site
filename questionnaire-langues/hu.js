@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Milyen digitális eszközöket használ már a tanításhoz?",
  "Digital textbooks": "Digitális tankönyvek",
  "None": "Egyiket sem",
- "What should a tool do to be really useful to you from Monday?": "Mit kellene tudnia egy eszköznek, hogy már hétfőtől igazán hasznos legyen Önnek?",
+ "What should a tool do to be really useful to you?": "Mit kellene tudnia egy eszköznek, hogy igazán hasznos legyen Önnek?",
  "None of these": "Egyik sem",
  "What would put you off a new tool?": "Mi tartaná vissza egy új eszköztől?",
  "Yes": "Igen",

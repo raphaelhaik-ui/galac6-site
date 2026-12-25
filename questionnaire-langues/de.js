@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Welche digitalen Tools nutzen Sie bereits für den Unterricht?",
  "Digital textbooks": "Digitale Schulbücher",
  "None": "Keine",
- "What should a tool do to be really useful to you from Monday?": "Was müsste ein Tool können, um Ihnen schon ab Montag wirklich zu nützen?",
+ "What should a tool do to be really useful to you?": "Was müsste ein Tool können, um Ihnen wirklich zu nützen?",
  "None of these": "Nichts davon",
  "What would put you off a new tool?": "Was würde Sie von einem neuen Tool abhalten?",
  "Yes": "Ja",

@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "באילו כלים דיגיטליים אתם כבר משתמשים בהוראה?",
  "Digital textbooks": "ספרי לימוד דיגיטליים",
  "None": "אף כלי",
- "What should a tool do to be really useful to you from Monday?": "מה כלי צריך לעשות כדי שבאמת יועיל לכם כבר מהשבוע הקרוב?",
+ "What should a tool do to be really useful to you?": "מה כלי צריך לעשות כדי שבאמת יועיל לכם?",
  "None of these": "אף אחד מאלה",
  "What would put you off a new tool?": "מה היה גורם לכם לוותר על כלי חדש?",
  "Yes": "כן",

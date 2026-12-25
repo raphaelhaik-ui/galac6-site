@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Alat digital apa yang sudah Anda gunakan untuk mengajar?",
  "Digital textbooks": "Buku pelajaran digital",
  "None": "Tidak ada",
- "What should a tool do to be really useful to you from Monday?": "Apa yang harus bisa dilakukan sebuah alat agar benar-benar berguna bagi Anda mulai Senin depan?",
+ "What should a tool do to be really useful to you?": "Apa yang harus bisa dilakukan sebuah alat agar benar-benar berguna bagi Anda?",
  "None of these": "Tidak satu pun",
  "What would put you off a new tool?": "Apa yang membuat Anda enggan memakai alat baru?",
  "Yes": "Ya",

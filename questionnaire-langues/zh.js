@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "您在教学中已经使用哪些数字工具？",
  "Digital textbooks": "数字教材",
  "None": "没有使用",
- "What should a tool do to be really useful to you from Monday?": "一个工具要能做什么，才能从下周一起就真正帮到您？",
+ "What should a tool do to be really useful to you?": "一个工具要能做什么，才能真正帮到您？",
  "None of these": "以上都不是",
  "What would put you off a new tool?": "哪些原因会让您放弃使用一个新工具？",
  "Yes": "会",

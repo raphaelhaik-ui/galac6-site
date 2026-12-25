@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Ce instrumente digitale folosiți deja la predare?",
  "Digital textbooks": "Manuale digitale",
  "None": "Niciunul",
- "What should a tool do to be really useful to you from Monday?": "Ce ar trebui să facă un instrument ca să vă fie cu adevărat util chiar de luni?",
+ "What should a tool do to be really useful to you?": "Ce ar trebui să facă un instrument ca să vă fie cu adevărat util?",
  "None of these": "Nimic din toate acestea",
  "What would put you off a new tool?": "Ce v-ar face să renunțați la un instrument nou?",
  "Yes": "Da",

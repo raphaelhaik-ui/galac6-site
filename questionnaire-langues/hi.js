@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "पढ़ाने के लिए आप पहले से कौन-से डिजिटल टूल इस्तेमाल करते हैं?",
  "Digital textbooks": "डिजिटल पाठ्यपुस्तकें",
  "None": "कोई नहीं",
- "What should a tool do to be really useful to you from Monday?": "सोमवार से ही आपके सचमुच काम आने के लिए किसी टूल को क्या करना चाहिए?",
+ "What should a tool do to be really useful to you?": "आपके सचमुच काम आने के लिए किसी टूल को क्या करना चाहिए?",
  "None of these": "इनमें से कोई नहीं",
  "What would put you off a new tool?": "किन कारणों से आप कोई नया टूल नहीं अपनाएँगे?",
  "Yes": "हाँ",

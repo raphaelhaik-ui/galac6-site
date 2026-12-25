@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "수업에 이미 사용하고 계신 디지털 도구는 무엇인가요?",
  "Digital textbooks": "디지털 교과서",
  "None": "없음",
- "What should a tool do to be really useful to you from Monday?": "당장 다음 주 월요일부터 정말 도움이 되려면 도구가 무엇을 해 주어야 할까요?",
+ "What should a tool do to be really useful to you?": "정말 도움이 되려면 도구가 무엇을 해 주어야 할까요?",
  "None of these": "해당 없음",
  "What would put you off a new tool?": "어떤 점 때문에 새 도구를 쓰지 않게 될까요?",
  "Yes": "예",

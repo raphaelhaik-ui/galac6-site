@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Welke digitale hulpmiddelen gebruikt u al bij het lesgeven?",
  "Digital textbooks": "Digitale lesboeken",
  "None": "Geen",
- "What should a tool do to be really useful to you from Monday?": "Wat zou een hulpmiddel moeten doen om vanaf maandag echt nuttig voor u te zijn?",
+ "What should a tool do to be really useful to you?": "Wat zou een hulpmiddel moeten doen om echt nuttig voor u te zijn?",
  "None of these": "Niets van dit alles",
  "What would put you off a new tool?": "Waardoor zou u afzien van een nieuw hulpmiddel?",
  "Yes": "Ja",

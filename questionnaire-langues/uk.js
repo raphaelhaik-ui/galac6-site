@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "Які цифрові інструменти ви вже використовуєте у викладанні?",
  "Digital textbooks": "Електронні підручники",
  "None": "Не використовую",
- "What should a tool do to be really useful to you from Monday?": "Що мав би робити інструмент, щоб справді стати вам у пригоді вже з понеділка?",
+ "What should a tool do to be really useful to you?": "Що мав би робити інструмент, щоб справді стати вам у пригоді?",
  "None of these": "Нічого з переліченого",
  "What would put you off a new tool?": "Що змусило б вас відмовитися від нового інструмента?",
  "Yes": "Так",

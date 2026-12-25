@@ -109,7 +109,7 @@
  "Which digital tools do you already use for teaching?": "授業や校務ですでに使っているデジタルツールは何ですか？",
  "Digital textbooks": "デジタル教科書",
  "None": "なし",
- "What should a tool do to be really useful to you from Monday?": "来週の月曜日からすぐに役立つツールには、何ができてほしいですか？",
+ "What should a tool do to be really useful to you?": "本当に役立つツールには、何ができてほしいですか？",
  "None of these": "どれも当てはまらない",
  "What would put you off a new tool?": "次のような点は、新しいツールの利用をやめる理由になりますか？",
  "Yes": "はい",
