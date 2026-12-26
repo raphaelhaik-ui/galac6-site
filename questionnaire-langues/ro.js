@@ -91,7 +91,6 @@
  "Talking with families": "Să discut cu familiile",
  "Doing research": "Să fac cercetare",
  "Professional development": "Să mă perfecționez",
- "Rest and personal life": "Să mă odihnesc și să mă bucur de viața personală",
  "And in those activities, how could a tool help you?": "Și în aceste activități, cum v-ar putea ajuta un instrument?",
  "Optional. One sentence or idea is enough.": "Opțional. O propoziție sau o idee este suficientă.",
  "In the classroom, what is difficult?": "La clasă, ce vă este greu?",

@@ -91,7 +91,6 @@
  "Talking with families": "Trò chuyện với gia đình học sinh",
  "Doing research": "Nghiên cứu",
  "Professional development": "Bồi dưỡng chuyên môn",
- "Rest and personal life": "Nghỉ ngơi và cuộc sống riêng",
  "And in those activities, how could a tool help you?": "Còn trong những hoạt động đó, công cụ có thể giúp thầy cô thế nào?",
  "Optional. One sentence or idea is enough.": "Không bắt buộc. Một câu hoặc một ý là đủ.",
  "In the classroom, what is difficult?": "Trong lớp học, điều gì gây khó khăn cho thầy cô?",

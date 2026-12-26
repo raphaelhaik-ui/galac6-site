@@ -91,7 +91,6 @@
  "Talking with families": "Rozmowy z rodzinami uczniów",
  "Doing research": "Badania naukowe",
  "Professional development": "Doskonalenie zawodowe",
- "Rest and personal life": "Odpoczynek i życie prywatne",
  "And in those activities, how could a tool help you?": "A jak narzędzie mogłoby Państwu pomóc właśnie w tych działaniach?",
  "Optional. One sentence or idea is enough.": "Opcjonalnie. Wystarczy jedno zdanie lub pomysł.",
  "In the classroom, what is difficult?": "Co sprawia Państwu trudności w klasie?",

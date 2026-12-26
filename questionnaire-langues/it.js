@@ -91,7 +91,6 @@
  "Talking with families": "Parlare con le famiglie",
  "Doing research": "Fare ricerca",
  "Professional development": "Formarmi e aggiornarmi",
- "Rest and personal life": "Riposarmi e godermi la vita privata",
  "And in those activities, how could a tool help you?": "E in queste attività, come potrebbe aiutarla uno strumento?",
  "Optional. One sentence or idea is enough.": "Facoltativo. Basta una frase o un’idea.",
  "In the classroom, what is difficult?": "In classe, che cosa le risulta difficile?",

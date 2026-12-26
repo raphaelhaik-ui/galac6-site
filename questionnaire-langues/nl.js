@@ -91,7 +91,6 @@
  "Talking with families": "Praten met ouders en verzorgers",
  "Doing research": "Onderzoek doen",
  "Professional development": "Mezelf bijscholen",
- "Rest and personal life": "Uitrusten en genieten van mijn privéleven",
  "And in those activities, how could a tool help you?": "En hoe zou een hulpmiddel u bij die activiteiten kunnen helpen?",
  "Optional. One sentence or idea is enough.": "Optioneel. Eén zin of idee is genoeg.",
  "In the classroom, what is difficult?": "Wat kost u moeite in de klas?",

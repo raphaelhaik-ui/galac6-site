@@ -91,7 +91,6 @@
  "Talking with families": "与学生家庭交流",
  "Doing research": "开展研究",
  "Professional development": "进修提升",
- "Rest and personal life": "休息和个人生活",
  "And in those activities, how could a tool help you?": "在这些活动中，工具可以怎样帮助您？",
  "Optional. One sentence or idea is enough.": "选填。一句话或一个想法就够了。",
  "In the classroom, what is difficult?": "在课堂教学中，哪些方面让您感到困难？",

@@ -91,7 +91,6 @@
  "Talking with families": "Общаться с семьями",
  "Doing research": "Заниматься научной работой",
  "Professional development": "Повышать квалификацию",
- "Rest and personal life": "Отдыхать и уделять время личной жизни",
  "And in those activities, how could a tool help you?": "А как инструмент мог бы помочь вам в этих делах?",
  "Optional. One sentence or idea is enough.": "Необязательно. Достаточно одной фразы или идеи.",
  "In the classroom, what is difficult?": "Что вызывает у вас трудности на уроке?",

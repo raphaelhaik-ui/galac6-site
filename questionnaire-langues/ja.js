@@ -91,7 +91,6 @@
  "Talking with families": "家庭とのコミュニケーション",
  "Doing research": "研究",
  "Professional development": "研修・自己研鑽",
- "Rest and personal life": "休息とプライベートの充実",
  "And in those activities, how could a tool help you?": "では、そうした活動の中で、ツールはどのように役立てそうですか？",
  "Optional. One sentence or idea is enough.": "任意です。一言やアイデア一つで十分です。",
  "In the classroom, what is difficult?": "授業や学級で、難しいと感じることは何ですか？",

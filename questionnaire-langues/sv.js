@@ -91,7 +91,6 @@
  "Talking with families": "Prata med familjerna",
  "Doing research": "Forska",
  "Professional development": "Kompetensutveckling",
- "Rest and personal life": "Vila och privatliv",
  "And in those activities, how could a tool help you?": "Och hur skulle ett verktyg kunna hjälpa dig med just det?",
  "Optional. One sentence or idea is enough.": "Frivilligt. En mening eller en idé räcker.",
  "In the classroom, what is difficult?": "Vad är svårt i klassrummet?",

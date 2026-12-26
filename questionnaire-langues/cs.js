@@ -91,7 +91,6 @@
  "Talking with families": "Mluvit s rodinami",
  "Doing research": "Věnovat se výzkumu",
  "Professional development": "Dál se vzdělávat",
- "Rest and personal life": "Odpočívat a věnovat se osobnímu životu",
  "And in those activities, how could a tool help you?": "A jak by vám nástroj mohl pomoci právě při těchto činnostech?",
  "Optional. One sentence or idea is enough.": "Nepovinné. Stačí jedna věta nebo nápad.",
  "In the classroom, what is difficult?": "Co vám ve třídě dělá potíže?",

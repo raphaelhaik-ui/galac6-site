@@ -91,7 +91,6 @@
  "Talking with families": "Hablar con las familias",
  "Doing research": "Investigar",
  "Professional development": "Formarme",
- "Rest and personal life": "Descansar y disfrutar de mi vida personal",
  "And in those activities, how could a tool help you?": "Y en esas actividades, ¿cómo podría ayudarle una herramienta?",
  "Optional. One sentence or idea is enough.": "Opcional. Basta con una frase o una idea.",
  "In the classroom, what is difficult?": "En el aula, ¿qué le resulta difícil?",

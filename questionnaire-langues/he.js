@@ -91,7 +91,6 @@
  "Talking with families": "שיחות עם המשפחות",
  "Doing research": "מחקר",
  "Professional development": "התפתחות מקצועית",
- "Rest and personal life": "מנוחה וחיים אישיים",
  "And in those activities, how could a tool help you?": "ואיך כלי כזה יכול לעזור לכם בפעילויות האלה?",
  "Optional. One sentence or idea is enough.": "לא חובה. מספיק משפט או רעיון אחד.",
  "In the classroom, what is difficult?": "בכיתה, מה מקשה עליכם?",

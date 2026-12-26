@@ -91,7 +91,6 @@
  "Talking with families": "Berbincang dengan keluarga siswa",
  "Doing research": "Melakukan penelitian",
  "Professional development": "Mengikuti pelatihan",
- "Rest and personal life": "Istirahat dan kehidupan pribadi",
  "And in those activities, how could a tool help you?": "Lalu dalam kegiatan tersebut, bagaimana alat bisa membantu Anda?",
  "Optional. One sentence or idea is enough.": "Opsional. Satu kalimat atau ide sudah cukup.",
  "In the classroom, what is difficult?": "Di kelas, apa yang menyulitkan Anda?",

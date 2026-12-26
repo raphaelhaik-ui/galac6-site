@@ -91,7 +91,6 @@
  "Talking with families": "Спілкуватися з родинами",
  "Doing research": "Займатися науковою роботою",
  "Professional development": "Підвищувати кваліфікацію",
- "Rest and personal life": "Відпочивати й мати час на особисте життя",
  "And in those activities, how could a tool help you?": "А як інструмент міг би допомогти вам у цих справах?",
  "Optional. One sentence or idea is enough.": "Необов’язково. Достатньо одного речення чи ідеї.",
  "In the classroom, what is difficult?": "Що завдає вам труднощів на уроці?",

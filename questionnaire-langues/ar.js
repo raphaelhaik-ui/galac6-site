@@ -91,7 +91,6 @@
  "Talking with families": "التواصل مع الأسر",
  "Doing research": "إجراء البحوث",
  "Professional development": "التطوير المهني",
- "Rest and personal life": "الراحة والحياة الشخصية",
  "And in those activities, how could a tool help you?": "وكيف يمكن لأداة أن تساعدكم في هذه الأنشطة؟",
  "Optional. One sentence or idea is enough.": "اختياري. تكفي جملة أو فكرة واحدة.",
  "In the classroom, what is difficult?": "داخل الصف، ما الذي يسبب لكم صعوبة؟",

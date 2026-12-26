@@ -91,7 +91,6 @@
  "Talking with families": "Beszélgetés a családokkal",
  "Doing research": "Kutatás",
  "Professional development": "Szakmai továbbképzés",
- "Rest and personal life": "Pihenés és magánélet",
  "And in those activities, how could a tool help you?": "És ezekben hogyan tudna segíteni Önnek egy eszköz?",
  "Optional. One sentence or idea is enough.": "Nem kötelező. Egy mondat vagy ötlet is elég.",
  "In the classroom, what is difficult?": "Az osztályteremben mi mennyire okoz nehézséget?",

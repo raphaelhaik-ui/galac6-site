@@ -91,7 +91,6 @@
  "Talking with families": "Tale med familierne",
  "Doing research": "Forske",
  "Professional development": "Efteruddannelse",
- "Rest and personal life": "Hvile og privatliv",
  "And in those activities, how could a tool help you?": "Og hvordan kunne et værktøj hjælpe dig med netop det?",
  "Optional. One sentence or idea is enough.": "Valgfrit. En sætning eller en idé er nok.",
  "In the classroom, what is difficult?": "Hvad er svært i klassen?",

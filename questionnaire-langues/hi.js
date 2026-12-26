@@ -91,7 +91,6 @@
  "Talking with families": "परिवारों से बातचीत",
  "Doing research": "शोध करना",
  "Professional development": "अपना पेशेवर विकास",
- "Rest and personal life": "आराम और निजी जीवन",
  "And in those activities, how could a tool help you?": "और इन कामों में कोई टूल आपकी मदद कैसे कर सकता है?",
  "Optional. One sentence or idea is enough.": "वैकल्पिक। एक वाक्य या एक विचार काफ़ी है।",
  "In the classroom, what is difficult?": "कक्षा में किन बातों से कठिनाई होती है?",

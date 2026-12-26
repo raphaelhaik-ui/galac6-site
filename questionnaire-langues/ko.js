@@ -91,7 +91,6 @@
  "Talking with families": "학부모와 소통하기",
  "Doing research": "연구하기",
  "Professional development": "연수와 자기 계발",
- "Rest and personal life": "휴식과 개인 생활",
  "And in those activities, how could a tool help you?": "그렇다면 그런 활동에서는 도구가 어떻게 도움이 될 수 있을까요?",
  "Optional. One sentence or idea is enough.": "선택 문항입니다. 한 문장이나 아이디어 하나면 충분합니다.",
  "In the classroom, what is difficult?": "교실에서 어떤 점이 어려우신가요?",

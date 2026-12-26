@@ -91,7 +91,6 @@
  "Talking with families": "Ailelerle görüşmeye",
  "Doing research": "Araştırma yapmaya",
  "Professional development": "Mesleki gelişimime",
- "Rest and personal life": "Dinlenmeye ve özel hayatıma",
  "And in those activities, how could a tool help you?": "Peki bir araç bu konularda size nasıl yardımcı olabilir?",
  "Optional. One sentence or idea is enough.": "İsteğe bağlı. Bir cümle ya da bir fikir yeterli.",
  "In the classroom, what is difficult?": "Sınıfta sizi neler zorluyor?",

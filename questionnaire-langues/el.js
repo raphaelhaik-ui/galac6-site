@@ -91,7 +91,6 @@
  "Talking with families": "Συζήτηση με τις οικογένειες",
  "Doing research": "Έρευνα",
  "Professional development": "Επιμόρφωση",
- "Rest and personal life": "Ξεκούραση και προσωπική ζωή",
  "And in those activities, how could a tool help you?": "Και σε αυτές τις δραστηριότητες, πώς θα μπορούσε να σας βοηθήσει ένα εργαλείο;",
  "Optional. One sentence or idea is enough.": "Προαιρετικά. Αρκεί μία πρόταση ή ιδέα.",
  "In the classroom, what is difficult?": "Μέσα στην τάξη, τι σας δυσκολεύει;",
