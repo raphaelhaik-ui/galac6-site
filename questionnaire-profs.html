@@ -293,6 +293,19 @@ function reponses(){
 }
 // Identifiant au hasard : renvoyer après une correction remplace l'envoi précédent au lieu de compter deux fois
 const uuid=()=>{const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;return[...b].map((x,i)=>([4,6,8,10].includes(i)?"-":"")+x.toString(16).padStart(2,"0")).join("")};
+// Mesure d'audience anonyme : trois compteurs (ouvert, commencé, envoyé), sans cookie ni identifiant. Site en ligne seulement.
+const vu={},SITE=/^(www\.)?galac6\.io$/;
+const source=()=>{let h="";try{h=new URL(document.referrer).hostname}catch{}const u=new URLSearchParams(location.search);
+ if(u.has("fbclid")||/(^|\.)(facebook\.com|fb\.com|messenger\.com)$/.test(h))return"facebook";
+ if(/(^|\.)(linkedin\.com|lnkd\.in)$/.test(h)||h==="com.linkedin.android")return"linkedin";
+ if(/(^|\.)google\.[a-z.]+$/.test(h))return"google";
+ return SITE.test(h)?"galac6":h?"autre":"direct"};
+const compte=step=>{
+ if(vu[step]||!SITE.test(location.hostname)||navigator.webdriver)return;vu[step]=1;
+ fetch("https://obhzumzqullnsnnfjlbt.supabase.co/functions/v1/teacher-survey-visit?forceFunctionRegion=eu-west-3",{method:"POST",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify({step,lang:S.l,source:source()})}).catch(()=>{});
+};
+$("form").addEventListener("input",()=>compte("start"));
+$("form").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&b.id!=="go")compte("start")});
 let busy=false;
 $("form").addEventListener("submit",async e=>{
  e.preventDefault();if(busy)return;
@@ -309,7 +322,7 @@ $("form").addEventListener("submit",async e=>{
  }catch{ko=T.fail}
  clearTimeout(fin);busy=false;$("go").disabled=false;$("go").textContent=tx(T.send);
  if(ko)return err(ko);
- S.done=true;draw();scrollTo(0,0);
+ compte("start");compte("sent");S.done=true;draw();scrollTo(0,0);
 });
 $("done").addEventListener("click",e=>{if(e.target.id==="back"){S.done=false;draw();scrollTo(0,0)}});
 // Autocomplétion : sans tenir compte des accents ni des majuscules
@@ -377,5 +390,6 @@ $("lang").innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${f
 $("lang").onchange=e=>setLang(e.target.value,true);
 try{const b=JSON.parse(sessionStorage.getItem("qp4"));if(b?.a&&b.v&&b.w)Object.assign(S,b)}catch{}
 setLang(guess());
+compte("visit");
 }
 </script></body></html>
