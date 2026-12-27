@@ -300,9 +300,13 @@ const source=()=>{let h="";try{h=new URL(document.referrer).hostname}catch{}cons
  if(/(^|\.)(linkedin\.com|lnkd\.in)$/.test(h)||h==="com.linkedin.android")return"linkedin";
  if(/(^|\.)google\.[a-z.]+$/.test(h))return"google";
  return SITE.test(h)?"galac6":h?"autre":"direct"};
-const compte=step=>{
+// Pays seul (netlify/edge-functions/pays-visite.js) ; après 2 secondes sans réponse, il reste inconnu
+let paysVu;
+const paysVisite=()=>paysVu??=Promise.race([fetch("/pays-visite").then(r=>r.ok?r.text():"").catch(()=>""),new Promise(r=>setTimeout(r,2000,""))]).then(c=>/^[A-Z]{2}$/.test(c)?c:undefined);
+const compte=async step=>{
  if(vu[step]||!SITE.test(location.hostname)||navigator.webdriver)return;vu[step]=1;
- fetch("https://obhzumzqullnsnnfjlbt.supabase.co/functions/v1/teacher-survey-visit?forceFunctionRegion=eu-west-3",{method:"POST",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify({step,lang:S.l,source:source()})}).catch(()=>{});
+ const l=S.l,country=await paysVisite();
+ fetch("https://obhzumzqullnsnnfjlbt.supabase.co/functions/v1/teacher-survey-visit?forceFunctionRegion=eu-west-3",{method:"POST",keepalive:true,headers:{"Content-Type":"text/plain"},body:JSON.stringify({step,lang:l,source:source(),country})}).catch(()=>{});
 };
 $("form").addEventListener("input",()=>compte("start"));
 $("form").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&b.id!=="go")compte("start")});
