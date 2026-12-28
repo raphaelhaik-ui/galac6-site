@@ -1412,5 +1412,7 @@
  "v3.par.s5.5": "¿Puedo darme de baja cuando quiera?",
  "v3.par.s5.6": "Sí. El plan mensual no tiene permanencia. En el plan anual, puede desactivar la renovación automática en cualquier momento, y le enviamos un recordatorio antes.",
  "tarifs.parent": "Espacio para padres: el progreso de su hijo, concepto por concepto",
- "v3.home.sub": "Herramientas para preparar y corregir más rápido, y estadísticas claras para seguir a cada alumno, concepto por concepto."
+ "v3.home.sub": "Herramientas para preparar y corregir más rápido, y estadísticas claras para seguir a cada alumno, concepto por concepto.",
+ "footer.revise.college": "Collège (de la 6e a la 3e, en francés)",
+ "footer.chatgpt": "Alternativa a ChatGPT (en francés)"
 }

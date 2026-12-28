@@ -877,5 +877,7 @@
   "v3.par.s5.5": "Can I stop whenever I want?",
   "v3.par.s5.6": "Yes. The monthly plan has no commitment. With the yearly plan, you can turn off automatic renewal at any time, and a reminder is sent to you beforehand.",
   "tarifs.parent": "Parent area: your child's progress, topic by topic",
-  "v3.home.sub": "Tools to plan lessons and mark work faster, and clear statistics to follow every pupil, topic by topic."
+  "v3.home.sub": "Tools to plan lessons and mark work faster, and clear statistics to follow every pupil, topic by topic.",
+  "footer.revise.college": "Middle school (6th to 9th grade, in French)",
+  "footer.chatgpt": "Alternative to ChatGPT (in French)"
 }

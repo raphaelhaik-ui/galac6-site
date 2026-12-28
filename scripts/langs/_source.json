@@ -2835,6 +2835,13 @@
    "vote"
   ]
  },
+ "footer.chatgpt": {
+  "fr": "Alternative à ChatGPT",
+  "en": "Alternative to ChatGPT (in French)",
+  "pages": [
+   "index"
+  ]
+ },
  "footer.contact.about": {
   "fr": "À propos",
   "en": "About",
@@ -3026,6 +3033,13 @@
  "footer.revise.brevet": {
   "fr": "Réviser le Brevet",
   "en": "Revise for the brevet",
+  "pages": [
+   "index"
+  ]
+ },
+ "footer.revise.college": {
+  "fr": "Collège (6e à la 3e)",
+  "en": "Middle school (6th to 9th grade, in French)",
   "pages": [
    "index"
   ]
