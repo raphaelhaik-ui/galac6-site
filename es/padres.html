@@ -354,6 +354,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "Nos gustaría medir las visitas a este sitio (Google Analytics) y los resultados de nuestros anuncios (Google Ads, Meta). Estos servicios instalan cookies y solo se cargan si usted da su consentimiento. Puede cambiar de opinión en cualquier momento con el enlace «Gestionar las cookies» al pie de cada página.", "plus": "Más información", "refuser": "Rechazar todo", "perso": "Personalizar", "accepter": "Aceptar todo", "titrePerso": "Elija sus cookies", "audienceTitre": "Medición de audiencia", "audienceTexte": "Google Analytics: cuenta las visitas y las páginas vistas, para mejorar el sitio.", "pubTitre": "Publicidad", "pubTexte": "Google Ads y Meta (Facebook, Instagram): miden los resultados de nuestros anuncios.", "enregistrer": "Guardar mis opciones", "necessaires": "El sitio también guarda su idioma y esta elección en su dispositivo (imprescindible, sin necesidad de consentimiento).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -431,6 +452,61 @@
 <div><span class="bigico"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><span>Datos alojados en Francia</span></div>
 </div>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>Lo que ve en su espacio para padres</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li>Los conceptos adquiridos, en curso y por repasar, asignatura por asignatura.</li>
+<li>Lo que su hijo ha trabajado y su progreso, semana tras semana.</li>
+<li>Sus puntos débiles, para saber dónde ayudarle antes del próximo examen.</li>
+</ul>
+<p>Este seguimiento está incluido en todos los planes, también en Descubrimiento.</p>
+</div>
+</section>
+<section class="tx">
+<h2>Una ayuda con los deberes que hace pensar</h2>
+<div class="tx-body">
+<p>Una IA generalista puede escribir los deberes en lugar de su hijo. Galac6 hace lo contrario: hace preguntas, da una pista, explica el error y luego hace trabajar de nuevo el concepto. Se apoya en el curso del profesor cuando está compartido; si no, en una foto de la lección o en una ficha alineada con el programa oficial francés.</p>
+<p><a href="/blog/ia-devoirs-enfant-sans-reponses" hreflang="fr">¿Qué IA para los deberes, sin dar las respuestas?</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>Del CP a la Terminale, según la edad de su hijo</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>En primaria:</b> dictados, cálculo mental y lecciones, <a href="/primaire" hreflang="fr">del CP al CM2</a>.</li>
+<li><b>En el collège:</b> exámenes, deberes y brevet, <a href="/soutien-scolaire-college" hreflang="fr">de la 6e a la 3e</a>.</li>
+<li><b>En el liceo:</b> <a href="/reviser-bac-francais" hreflang="fr">bac de francés</a>, <a href="/reviser-bac-maths" hreflang="fr">bac de matemáticas</a> y especialidades.</li>
+<li><b>En el extranjero:</b> <a href="/es/programa-escolar-frances">el programa francés</a>, viva donde viva.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>¿Cuánto cuesta?</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>Descubrimiento, 0 €:</b> todas las funciones, en cantidad limitada cada mes, sin tarjeta bancaria.</li>
+<li><b>Alumno, 69 € al año</b> o 7,99 € al mes: un hijo, sin límites.</li>
+<li><b>Familia, 99 € al año</b> o 11,99 € al mes: hasta 4 hijos, sin límites, con un seguimiento para cada uno.</li>
+</ul>
+<p>Los planes Alumno y Familia incluyen los exámenes oficiales del brevet y del bac. <a href="/es/tarifs">Comparar los planes</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>Sus preguntas</h2>
+<div class="tx-body">
+<h3>¿Galac6 sustituye a un profesor o a las clases particulares?</h3>
+<p>No sustituye al profesor. Ayuda a su hijo cuando está solo ante sus deberes, por la noche, por ejemplo. <a href="/cours-particulier-en-ligne" hreflang="fr">Comparar con las clases particulares</a></p>
+<h3>¿Están protegidos los datos de mi hijo?</h3>
+<p>Sí. Se alojan en Francia, nunca se revenden y nunca se usan para publicidad. La IA se procesa en Europa; algunos servicios técnicos, como el alojamiento del sitio web, están fuera de la Unión Europea. Antes de los 15 años, su consentimiento es obligatorio. <a href="/donnees-eleves" hreflang="fr">Los detalles</a></p>
+<h3>¿Puedo darme de baja cuando quiera?</h3>
+<p>Sí. El plan mensual no tiene permanencia. En el plan anual, puede desactivar la renovación automática en cualquier momento, y le enviamos un recordatorio antes.</p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 </main>
 <!-- ═══ FOOTER ═══ -->
 <!-- intl-banner --><!-- /intl-banner -->

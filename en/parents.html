@@ -354,6 +354,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "We would like to measure visits to this site (Google Analytics) and the results of our ads (Google Ads, Meta). These services set cookies and are only loaded if you agree. You can change your mind at any time with the “Manage cookies” link at the bottom of each page.", "plus": "Learn more", "refuser": "Refuse all", "perso": "Customise", "accepter": "Accept all", "titrePerso": "Choose your cookies", "audienceTitre": "Audience measurement", "audienceTexte": "Google Analytics: counts visits and the pages viewed, to improve the site.", "pubTitre": "Advertising", "pubTexte": "Google Ads and Meta (Facebook, Instagram): measure the results of our ads.", "enregistrer": "Save my choices", "necessaires": "The site also remembers your language and this choice on your device (required, no consent needed).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -431,6 +452,61 @@
 <div><span class="bigico"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><span>Data hosted in France</span></div>
 </div>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>What you see in your parent area</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li>Topics mastered, in progress and to review, subject by subject.</li>
+<li>What your child has worked on and their progress, week after week.</li>
+<li>Their weak points, so you know where to help before the next class test.</li>
+</ul>
+<p>This tracking is included in every plan, even Discovery.</p>
+</div>
+</section>
+<section class="tx">
+<h2>Homework help that makes children think</h2>
+<div class="tx-body">
+<p>A general-purpose AI can write the homework for your child. Galac6 does the opposite: it asks questions, gives a hint, explains the mistake, then has your child work on the topic again. It relies on the teacher's lesson when it has been shared, otherwise on a photo of the lesson or on a sheet aligned with the French national curriculum.</p>
+<p><a href="/blog/ia-devoirs-enfant-sans-reponses" hreflang="fr">Which AI for homework, without giving the answers?</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>From CP to Terminale, depending on your child's age</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>In primary school:</b> dictations, mental maths and lessons, <a href="/primaire" hreflang="fr">from CP to CM2</a>.</li>
+<li><b>In middle school:</b> class tests, homework and the brevet, <a href="/soutien-scolaire-college" hreflang="fr">from 6e to 3e</a>.</li>
+<li><b>In lycée:</b> <a href="/reviser-bac-francais" hreflang="fr">French bac</a>, <a href="/reviser-bac-maths" hreflang="fr">maths bac</a> and specialist subjects.</li>
+<li><b>Abroad:</b> <a href="/en/french-curriculum-abroad">the French curriculum</a>, wherever you live.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>How much does it cost?</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>Discovery, €0:</b> every feature, in limited amounts each month, with no bank card.</li>
+<li><b>Student, €69 a year</b> or €7.99 a month: one child, unlimited.</li>
+<li><b>Family, €99 a year</b> or €11.99 a month: up to 4 children, unlimited, with tracking for each one.</li>
+</ul>
+<p>The Student and Family plans include the official brevet and bac past papers. <a href="/en/tarifs">Compare the plans</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>Your questions</h2>
+<div class="tx-body">
+<h3>Does Galac6 replace a teacher or private tuition?</h3>
+<p>It does not replace the teacher. It helps your child when they are alone with their homework, in the evening for example. <a href="/cours-particulier-en-ligne" hreflang="fr">Compare with private tuition</a></p>
+<h3>Is my child's data protected?</h3>
+<p>Yes. It is hosted in France, never sold and never used for advertising. The AI is processed in Europe; a few technical services, such as the hosting of the website, are outside the European Union. Under 15, your consent is required. <a href="/en/student-data">The details</a></p>
+<h3>Can I stop whenever I want?</h3>
+<p>Yes. The monthly plan has no commitment. With the yearly plan, you can turn off automatic renewal at any time, and a reminder is sent to you beforehand.</p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 </main>
 <!-- ═══ FOOTER ═══ -->
 <!-- intl-banner --><div class="g6-intl-banner" dir="ltr" id="g6-intl-banner" lang="en" role="note"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>Galac6 follows the French national curriculum, for French schools and families in France and abroad. Want Galac6 for your country’s curriculum? <a href="/international">Send a request →</a></span></div><script id="g6-banner-js">(function(){var b=document.getElementById('g6-intl-banner');if(!b)return;var r=document.documentElement;function h(){r.style.setProperty('--g6-banner-h',b.offsetHeight+'px');}h();if(window.ResizeObserver)new ResizeObserver(h).observe(b);else window.addEventListener('resize',h);})();</script><!-- /intl-banner -->

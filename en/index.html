@@ -503,6 +503,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "We would like to measure visits to this site (Google Analytics) and the results of our ads (Google Ads, Meta). These services set cookies and are only loaded if you agree. You can change your mind at any time with the “Manage cookies” link at the bottom of each page.", "plus": "Learn more", "refuser": "Refuse all", "perso": "Customise", "accepter": "Accept all", "titrePerso": "Choose your cookies", "audienceTitre": "Audience measurement", "audienceTexte": "Google Analytics: counts visits and the pages viewed, to improve the site.", "pubTitre": "Advertising", "pubTexte": "Google Ads and Meta (Facebook, Instagram): measure the results of our ads.", "enregistrer": "Save my choices", "necessaires": "The site also remembers your language and this choice on your device (required, no consent needed).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -553,6 +574,63 @@
 </div>
 <button class="video-link" id="video-open" type="button"><span aria-hidden="true" class="play"><svg viewbox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"></path></svg></span><span>The video, 1 min 35</span></button>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>An AI tutor that starts from the teacher's lesson</h2>
+<div class="tx-body">
+<p>Galac6 is a French AI tutor for pupils from CP to Terminale (grades 1 to 12), built on the French national curriculum. The teacher shares their lesson in Galac6. At home, the pupil learns the lesson, does their homework and prepares for class tests from that same lesson.</p>
+<p>No shared lesson? The pupil takes a photo of their lesson, or uses a Galac6 revision sheet aligned with the official curriculum.</p>
+<p><a href="/en/teaching-method">See the teaching method</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>From the lesson to the class test</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>Learn the lesson.</b> A <a href="/en/ai-revision-notes">revision sheet</a>, then Galac6 quizzes the pupil and shows them what they still need to learn.</li>
+<li><b>Do homework.</b> The <a href="/en/ai-tutoring">homework help</a> guides with questions, without ever giving the answer.</li>
+<li><b>Practise every day.</b> Over 2,000 <a href="/en/french-dictation-online">French dictations</a>, read aloud and marked, and <a href="/en/mental-math-online">mental maths</a>.</li>
+<li><b>Prepare for an exam.</b> Over 400 official papers, including over 200 <a href="/en/brevet-bac-past-papers">brevet and bac past papers</a>, and marked mock exams.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>For every level</h2>
+<div class="tx-body">
+<ul class="tx-chips">
+<li><a href="/primaire" hreflang="fr">Primary school, from CP to CM2</a></li>
+<li><a href="/soutien-scolaire-college" hreflang="fr">Middle school, from 6e to 3e</a></li>
+<li><a href="/en/brevet-revision">Brevet</a></li>
+<li><a href="/reviser-bac-francais" hreflang="fr">French bac</a></li>
+<li><a href="/reviser-bac-maths" hreflang="fr">Maths bac</a></li>
+<li><a href="/en/french-curriculum-abroad">Families abroad</a></li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>How much does Galac6 cost?</h2>
+<div class="tx-body">
+<p>The Discovery plan, at €0 and with no bank card, lets you try every feature in limited amounts each month. For unlimited access, the Student plan costs €69 a year and the Family plan, for up to 4 children, €99 a year. For schools, the price is on quote, after a free 3-month pilot on 3 classes.</p>
+<p><a href="/en/tarifs">See pricing</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>Frequently asked questions</h2>
+<div class="tx-body">
+<h3>Does Galac6 do the homework for the pupil?</h3>
+<p>No. It asks questions and gives hints, so that the pupil finds the answer themselves.</p>
+<h3>How is it different from ChatGPT?</h3>
+<p>ChatGPT is a general-purpose AI. Galac6 is designed for school: it follows the French curriculum, starts from the teacher's lesson and shows what has been mastered and what still needs work. <a href="/alternative-chatgpt-devoirs" hreflang="fr">Read the comparison</a></p>
+<h3>Where is pupils' data stored?</h3>
+<p>It is hosted in France, and the AI is processed in Europe. It is never sold. Under 15, a parent's consent is required. <a href="/en/student-data">All about pupils' data</a></p>
+<h3>Which subjects are covered?</h3>
+<p>French, maths, history-geography, sciences, English and more, from CP to Terminale.</p>
+<p><a href="/en/faq">All the questions</a></p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 <dialog aria-label="Galac6 introduction video" class="video-dialog" id="video-dialog">
 <button aria-label="Close the video" class="video-close" id="video-close" type="button">×</button>
 <div class="video-box" id="video-box"></div>

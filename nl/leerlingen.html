@@ -354,6 +354,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "We willen graag de bezoeken aan deze website meten (Google Analytics) en de resultaten van onze advertenties (Google Ads, Meta). Deze diensten plaatsen cookies en worden alleen geladen als u toestemming geeft. U kunt op elk moment van gedachten veranderen via de link «Cookies beheren» onderaan elke pagina.", "plus": "Meer weten", "refuser": "Alles weigeren", "perso": "Aanpassen", "accepter": "Alles accepteren", "titrePerso": "Kies uw cookies", "audienceTitre": "Bezoekersstatistieken", "audienceTexte": "Google Analytics: telt de bezoeken en bekeken pagina's, om de website te verbeteren.", "pubTitre": "Reclame", "pubTexte": "Google Ads en Meta (Facebook, Instagram): meten de resultaten van onze advertenties.", "enregistrer": "Mijn keuzes opslaan", "necessaires": "De website bewaart ook uw taal en deze keuze op uw apparaat (noodzakelijk, geen toestemming nodig).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -429,6 +450,53 @@
 <a href="/annales-brevet-bac" hreflang="fr"><span class="bigico"><svg aria-hidden="true" class="ico"><use href="#i-exam"></use></svg></span><span>Proefexamens brevet en bac, schriftelijk en mondeling</span></a>
 </nav>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>Hoe Galac6 je helpt om een toets voor te bereiden</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>Je vertrekt van je eigen cursus.</b> Die je leerkracht heeft gedeeld, of een foto van je les.</li>
+<li><b>Je leert je les.</b> Galac6 overhoort je, schriftelijk of mondeling, en toont je wat je nog moet leren.</li>
+<li><b>Je oefent.</b> Oefeningen en quizzen op jouw niveau, over je zwakke punten.</li>
+<li><b>Je bent klaar.</b> Een werkplan begeleidt je tot de dag van de toets.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>Een AI-tutor die je het antwoord niet geeft</h2>
+<div class="tx-body">
+<p>Zit je vast bij een oefening? Maak er een foto van. Galac6 vraagt je wat je zoekt en wat er in de opgave staat, en geeft je dan een hint. Jij vindt het antwoord, en zo onthoud je het.</p>
+</div>
+</section>
+<section class="tx">
+<h2>Alles wat je kunt doen</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><a href="/fiches-revision-ia" hreflang="fr">Samenvattingen</a> op basis van een foto van je cursus.</li>
+<li><a href="/dictee-en-ligne" hreflang="fr">Franse dictees</a>, voorgelezen, met uitleg bij elke fout.</li>
+<li><a href="/calcul-mental-en-ligne" hreflang="fr">Hoofdrekenen</a>, schriftelijk of met je stem.</li>
+<li><a href="/reviser-maths" hreflang="fr">Wiskundeoefeningen</a>, van CP tot Terminale.</li>
+<li><a href="/reviser-brevet" hreflang="fr">Proefexamens van het brevet</a> en <a href="/oral-du-brevet" hreflang="fr">het mondelinge brevet</a>, met een cijfer op 20.</li>
+<li><a href="/reviser-bac-francais" hreflang="fr">Het bac Frans</a> en <a href="/reviser-bac-maths" hreflang="fr">het bac wiskunde</a>, met officiële examens.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>Jouw vragen</h2>
+<div class="tx-body">
+<h3>Is dat valsspelen?</h3>
+<p>Nee. Galac6 maakt je huiswerk niet, het helpt je om het zelf te maken. <a href="/blog/ia-devoirs-sans-tricher" hreflang="fr">AI gebruiken zonder vals te spelen</a></p>
+<h3>Hoeveel tijd per dag?</h3>
+<p>15 tot 30 minuten volstaan. Een paar korte sessies in de week zijn beter dan één lange sessie de dag voor de toets.</p>
+<h3>Voor welke klassen is het?</h3>
+<p>Van CP tot Terminale, volgens het Franse curriculum: <a href="/primaire" hreflang="fr">basisonderwijs</a>, <a href="/soutien-scolaire-college" hreflang="fr">collège</a> en lycée.</p>
+<h3>Hoeveel kost het?</h3>
+<p>Je kunt het proberen met het Ontdekkingsabonnement, voor € 0 en elke maand beperkt. Het abonnement Leerling, zonder limiet, kost € 69 per jaar. <a href="/nl/tarifs">Prijzen bekijken</a></p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 </main>
 <!-- ═══ FOOTER ═══ -->
 <!-- intl-banner --><!-- /intl-banner -->

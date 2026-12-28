@@ -503,6 +503,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "Nos gustaría medir las visitas a este sitio (Google Analytics) y los resultados de nuestros anuncios (Google Ads, Meta). Estos servicios instalan cookies y solo se cargan si usted da su consentimiento. Puede cambiar de opinión en cualquier momento con el enlace «Gestionar las cookies» al pie de cada página.", "plus": "Más información", "refuser": "Rechazar todo", "perso": "Personalizar", "accepter": "Aceptar todo", "titrePerso": "Elija sus cookies", "audienceTitre": "Medición de audiencia", "audienceTexte": "Google Analytics: cuenta las visitas y las páginas vistas, para mejorar el sitio.", "pubTitre": "Publicidad", "pubTexte": "Google Ads y Meta (Facebook, Instagram): miden los resultados de nuestros anuncios.", "enregistrer": "Guardar mis opciones", "necessaires": "El sitio también guarda su idioma y esta elección en su dispositivo (imprescindible, sin necesidad de consentimiento).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -553,6 +574,63 @@
 </div>
 <button class="video-link" id="video-open" type="button"><span aria-hidden="true" class="play"><svg viewbox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"></path></svg></span><span>El vídeo, 1 min 35</span></button>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>Un tutor de IA que parte del curso del profesor</h2>
+<div class="tx-body">
+<p>Galac6 es un tutor de IA francés para alumnos del CP a la Terminale, construido sobre el programa oficial francés. El profesor comparte su curso en Galac6. En casa, el alumno aprende su lección, hace sus deberes y prepara sus exámenes con ese mismo curso.</p>
+<p>¿No hay curso compartido? El alumno hace una foto de su lección o utiliza una ficha de Galac6 alineada con el programa oficial.</p>
+<p><a href="/es/metodo-pedagogico">Ver el método pedagógico</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>De la lección al examen</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>Aprender la lección.</b> Una <a href="/fiches-revision-ia" hreflang="fr">ficha de repaso</a>; después, Galac6 hace preguntas al alumno y le muestra lo que aún debe aprender.</li>
+<li><b>Hacer los deberes.</b> La <a href="/soutien-scolaire-ia" hreflang="fr">ayuda con los deberes</a> guía con preguntas, sin dar nunca la respuesta.</li>
+<li><b>Practicar cada día.</b> Más de 2 000 <a href="/dictee-en-ligne" hreflang="fr">dictados en francés</a> leídos y corregidos, y <a href="/calcul-mental-en-ligne" hreflang="fr">cálculo mental</a>.</li>
+<li><b>Preparar un examen oficial.</b> Más de 400 exámenes oficiales, de ellos más de 200 <a href="/annales-brevet-bac" hreflang="fr">del brevet y del bac</a>, y simulacros de examen corregidos.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>Para cada nivel</h2>
+<div class="tx-body">
+<ul class="tx-chips">
+<li><a href="/primaire" hreflang="fr">Primaria, del CP al CM2</a></li>
+<li><a href="/soutien-scolaire-college" hreflang="fr">Collège, de la 6e a la 3e</a></li>
+<li><a href="/reviser-brevet" hreflang="fr">Brevet</a></li>
+<li><a href="/reviser-bac-francais" hreflang="fr">Bac de francés</a></li>
+<li><a href="/reviser-bac-maths" hreflang="fr">Bac de matemáticas</a></li>
+<li><a href="/es/programa-escolar-frances">Familias en el extranjero</a></li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>¿Cuánto cuesta Galac6?</h2>
+<div class="tx-body">
+<p>El plan Descubrimiento, a 0 € y sin tarjeta bancaria, permite probar todas las funciones en cantidad limitada cada mes. Para un acceso sin límites, el plan Alumno cuesta 69 € al año y el plan Familia, hasta 4 hijos, 99 € al año. Para los centros educativos, la tarifa se fija según presupuesto, tras un piloto gratuito de 3 meses en 3 clases.</p>
+<p><a href="/es/tarifs">Ver las tarifas</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>Preguntas frecuentes</h2>
+<div class="tx-body">
+<h3>¿Galac6 hace los deberes en lugar del alumno?</h3>
+<p>No. Hace preguntas y da pistas, para que el alumno encuentre la respuesta por sí mismo.</p>
+<h3>¿En qué se diferencia de ChatGPT?</h3>
+<p>ChatGPT es una IA generalista. Galac6 está diseñado para la escuela: sigue el programa francés, parte del curso del profesor y muestra lo que está adquirido y lo que queda por trabajar. <a href="/alternative-chatgpt-devoirs" hreflang="fr">Leer la comparación</a></p>
+<h3>¿Dónde están los datos de los alumnos?</h3>
+<p>Se alojan en Francia, y la IA se procesa en Europa. Nunca se revenden. Antes de los 15 años, el consentimiento del padre o de la madre es obligatorio. <a href="/donnees-eleves" hreflang="fr">Todo sobre los datos</a></p>
+<h3>¿Qué asignaturas abarca?</h3>
+<p>Francés, matemáticas, historia y geografía, ciencias, inglés y otras más, del CP a la Terminale.</p>
+<p><a href="/es/preguntas">Todas las preguntas</a></p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 <dialog aria-label="Vídeo de presentación de Galac6" class="video-dialog" id="video-dialog">
 <button aria-label="Cerrar el vídeo" class="video-close" id="video-close" type="button">×</button>
 <div class="video-box" id="video-box"></div>

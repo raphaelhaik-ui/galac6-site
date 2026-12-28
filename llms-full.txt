@@ -2,7 +2,7 @@
 
 Version longue de https://galac6.io/llms.txt. Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le cours, la méthode et les exercices du professeur restent au cœur : il partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles et ses examens à partir du cours de son professeur : une IA l'interroge sur cette leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Sans cours partagé, l'élève peut prendre sa leçon en photo, ou Galac6 s'appuie sur ses propres fiches, alignées sur le programme officiel. Pour le professeur, Galac6 fait gagner du temps : des assistants de création l'aident à améliorer cours et exercices et en tirent devoirs et contrôles, Galac6 l'aide à corriger les copies, même sur papier, et ce temps va à la remédiation et à la différenciation. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français du CP à la Terminale, sur le programme scolaire français, édité par RHK Conseil (19 rue de Croulebarbe, 75013 Paris), fondé par Raphaël Haïk. Slogan : « L'IA au service de la pédagogie. » Galac6 s'utilise dans le navigateur, sans application à télécharger. Données hébergées en France, IA traitée en Europe.
 
-Last updated: 2026-12-02
+Last updated: 2026-12-28
 
 Galac6 (galac6.io) n'est pas un univers de science-fiction ni un objet astronomique : c'est un tuteur IA scolaire français du CP à la Terminale, créé par Raphaël Haïk, édité par RHK Conseil.
 Galac6 (galac6.io) est une marque créée en 2026 par RHK Conseil, société fondée en 2023.
@@ -20,197 +20,193 @@ Description: Galac6 prolonge à la maison le cours du professeur : l'élève app
 
 ========================================================================
 
-# Galac6, le tuteur IA du CP à la Terminale
+# Galac6 (galac6.io), le tuteur IA du CP à la Terminale
 L'IA au service de la pédagogie.
-À commencer par celle du professeur. Galac6 la prolonge à la maison pour l'élève, et fait gagner du temps à l'enseignant.
-Conçu en France, données hébergées en France, IA traitée en Europe.
-Mis à jour le 17 novembre 2026
+Élève Je réussis mes contrôles Parent Je vois ses progrès Professeur Je reprends la main sur ma pédagogie
+La vidéo, 1 min 35
 
-## La pédagogie du professeur, prolongée jusqu'à la maison.
-Galac6 (galac6.io) part du cours que le professeur a partagé. Sans cours partagé, il s'appuie sur ses propres fiches, alignées sur le programme officiel.
+## Un tuteur IA qui part du cours du professeur
+Galac6 est un tuteur IA français pour les élèves du CP à la Terminale, construit sur le programme de l'Éducation nationale. Le professeur partage son cours dans Galac6. À la maison, l'élève apprend sa leçon, fait ses devoirs et prépare ses contrôles sur ce même cours.
+Pas de cours partagé ? L'élève prend sa leçon en photo, ou utilise une fiche Galac6 alignée sur le programme officiel.
+Voir la méthode pédagogique
 
-### La pédagogie du professeur
-Son cours, sa méthode, ses exercices. Il les partage dans Galac6 et garde la main.
+## De la leçon au contrôle
+- Apprendre sa leçon. Une fiche de révision, puis Galac6 interroge l'élève et lui montre ce qu'il doit encore apprendre.
+- Faire ses devoirs. L'aide aux devoirs guide par des questions, sans jamais donner la réponse.
+- S'entraîner chaque jour. Plus de 2 000 dictées lues et corrigées, et du calcul mental.
+- Préparer un examen. Plus de 400 sujets officiels, dont plus de 200 annales du brevet et du bac, et des examens blancs corrigés.
 
-### L'IA la prolonge
-Devoirs, leçons, contrôles, examens : l'élève est aidé et interrogé sur le cours de son professeur, sans jamais recevoir la réponse.
+## Pour chaque niveau
+- Primaire, du CP au CM2
+- Collège, de la 6e à la 3e
+- Brevet
+- Bac de français
+- Bac de maths
+- Familles à l'étranger
 
-### Du temps gagné
-Assistants de création, correction des copies : du temps rendu pour la remédiation et la différenciation.
-
-## Les IA généralistes font le travail. Galac6 fait travailler.
-Une IA généraliste fait les devoirs à la place de l'élève et ne dit rien au professeur. Galac6 fait l'inverse : chaque exercice devient une information utile, pour que le professeur enseigne mieux et que l'élève apprenne vraiment.
-
-### Une IA généraliste
-- Donne la réponse en une seconde
-- Rédige le devoir à la place de l'élève
-- Ne dit rien au professeur de ce que l'élève a compris
-
-### Galac6
-- Pose des questions pour faire réfléchir
-- Part de ce que l'élève sait déjà
-- Montre au professeur ce qui est acquis et ce qui reste à travailler
-
-## Chaque réponse fait progresser l'élève, et éclaire ceux qui l'accompagnent.
-- L'élève travaille Sur le cours de son professeur : il apprend ses leçons, fait ses exercices, ses dictées, ses quiz.
-- Chaque réponse est analysée Galac6 regarde le raisonnement, pas seulement le résultat.
-- Une carte de maîtrise se construit Notion par notion : acquis, en cours, à revoir.
-- Galac6 propose le travail sur mesure Les notions non acquises sont retravaillées jusqu'à ce qu'elles le soient.
-- Parents et prof voient où en est l'élève Un bilan clair, sans attendre le prochain contrôle.
-- Le prof décide Il envoie à chaque élève un travail à son niveau, et relit chaque question avant l'envoi.
-- Retour à l'élève Et la boucle recommence, plus juste à chaque tour.
-
-## Un même travail, trois bénéfices.
-
-### Votre cours, prolongé à la maison
-Vous partagez votre cours à vos élèves : à la maison, Galac6 les aide et leur explique votre cours. Des assistants de création vous aident à améliorer cours et exercices. Galac6 propose les devoirs et les corrige, copies manuscrites comprises : vous validez. Vous voyez qui progresse et qui décroche, et vous envoyez à chacun un travail à son niveau.
-
-### Tu trouves la réponse toi-même
-Tu retrouves sur Galac6 le cours de ton professeur et les devoirs qu'il te donne, avec une IA qui ne te donne pas la réponse : elle te pose des questions pour que tu la trouves toi-même. De la leçon au contrôle, elle t'accompagne : un plan avant chaque contrôle, des brevets et bacs blancs, des dictées, du calcul mental et des jeux pour progresser chaque jour.
-
-### Vous comprenez votre enfant
-Vous suivez sa progression, ses forces et ce qu'il lui reste à travailler, et vous savez comment l'aider.
-
-## Les données au service de l'apprentissage.
-Chaque exercice laisse une trace utile. Galac6 en tire une carte de maîtrise, notion par notion, qui guide la suite du travail.
-- Par notion, pas seulement une moyenne générale.
-- Mise à jour à chaque exercice, sans attendre le contrôle.
-- La même carte sert à l'élève, aux parents et au professeur.
-
-## De la leçon au contrôle, tout pour progresser.
-Par besoin : Réviser le Brevet Oral du brevet Réviser le Bac de Français Réviser le bac de maths Réviser les maths Annales du brevet et du bac Primaire (CP au CM2)
-
-## Découvrez Galac6 en vidéo
-La vidéo est hébergée par YouTube : elle ne se charge que si vous cliquez.
-
-## Une pédagogie sérieuse, une IA de confiance.
-
-## Confidentialité et sécurité
-Nos engagements pour les données des élèves.
-- Données hébergées en France
-- Vos données ne sont jamais revendues ni utilisées pour de la publicité
-- Accord d'un parent obligatoire pour les moins de 15 ans
-- Seuls les professeurs de l'élève et la direction de son école voient son travail
-- Suppression automatique des données après 2 ans d'inactivité
-En savoir plus Données des élèves : le détail
+## Combien coûte Galac6 ?
+L'offre Découverte, à 0 € et sans carte bancaire, permet d'essayer toutes les fonctionnalités en quantité limitée chaque mois. Pour un accès illimité, l'offre Élève coûte 69 € par an et l'offre Famille, jusqu'à 4 enfants, 99 € par an. Pour les écoles, le tarif est sur devis, après un pilote gratuit de 3 mois sur 3 classes.
+Voir les tarifs
 
 ## Questions fréquentes
-Tout ce que les parents et les élèves nous demandent, en toute transparence.
 
-### Qu'est-ce que Galac6 (galac6.io) ?
-Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le professeur partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles à partir de ce cours : une IA l'interroge sur sa leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français pour les élèves du CP à la Terminale, construit sur le programme de l'Éducation nationale, qui aide aussi les professeurs à préparer, à corriger et à suivre chaque élève notion par notion. Il compte 433 sujets officiels, dont plus de 200 annales du brevet et du bac. Les données sont hébergées en France et l'IA est traitée en Europe.
+### Galac6 fait-il les devoirs à la place de l'élève ?
+Non. Il pose des questions et donne des indices, pour que l'élève trouve la réponse lui-même.
 
-### Qu'est-ce qui distingue Galac6 des autres tuteurs IA ?
-Galac6 part du cours du professeur, pas d'un cours générique. Le professeur partage son cours : à la maison, l'élève est interrogé sur cette leçon, fait les exercices du professeur avec un chat pédagogique qui le guide sans jamais lui donner la réponse, et prépare son contrôle sur ce même cours. Sans cours partagé, l'élève apprend sa leçon sur une fiche de révision Galac6, faite à partir d'une photo de son cours ou alignée sur le programme officiel ; une IA l'interroge pour mesurer ce qu'il a vraiment retenu, puis Galac6 lui propose des exercices adaptés à son niveau. La méthode est détaillée sur la page La méthode pédagogique de Galac6.
+### Quelle différence avec ChatGPT ?
+ChatGPT est une IA généraliste. Galac6 est conçu pour l'école : il suit le programme français, part du cours du professeur et montre ce qui est acquis et ce qui reste à travailler. Lire la comparaison
 
-### Qui édite Galac6 ?
-Galac6 est édité par RHK Conseil, 19 rue de Croulebarbe, 75013 Paris. Il a été fondé par Raphaël Haïk, ingénieur télécom de formation, seul fondateur. Plus de détails sur la page À propos.
+### Où sont les données des élèves ?
+Elles sont hébergées en France, et l'IA est traitée en Europe. Elles ne sont jamais revendues. Avant 15 ans, l'accord d'un parent est obligatoire. Tout savoir sur les données
 
-### À qui s'adresse Galac6 ?
-Galac6 s'adresse aux élèves du CP à la Terminale, à leurs professeurs et à leurs parents. Les professeurs y donnent et corrigent les devoirs, et suivent chaque élève notion par notion. Les élèves y travaillent à leur niveau, de la leçon au contrôle. Les parents suivent leur progression.
+### Quelles matières sont couvertes ?
+Le français, les maths, l'histoire-géographie, les sciences, l'anglais et d'autres encore, du CP à la Terminale.
+Toutes les questions
 
-### Galac6 donne-t-il les réponses aux élèves ?
-Non — et c'est toute la différence. Galac6 ne fait pas les devoirs à la place de votre enfant. Il l'aide à se poser les bonnes questions, à identifier ce qu'il ne sait pas encore, pour qu'il trouve lui-même les réponses. L'objectif : construire de la vraie confiance, pas de fausses notes.
+========================================================================
+URL: https://galac6.io/eleves
+Title: Galac6 pour les élèves : réussir ses contrôles avec l'IA
+Description: Galac6 (galac6.io) aide l'élève à apprendre sa leçon, à s'entraîner et à réussir ses contrôles, du CP à la Terminale, sans jamais lui donner la réponse.
 
-### Galac6 remplace-t-il le prof ou les parents ?
-Jamais. Galac6 intervient là où ni le prof ni les parents ne peuvent toujours être : le soir à 21h, seul devant ses devoirs. Il est le compagnon bienveillant qui prend le relais quand personne n'est disponible. En primaire et au collège, il peut même devenir un formidable outil d'interaction entre parents et enfants.
+========================================================================
 
-### Comment Galac6 utilise-t-il l'IA ?
-Galac6 utilise l'IA pour guider l'élève, pas pour penser à sa place. L'IA analyse le niveau, les lacunes et le rythme d'apprentissage de l'élève, puis propose des explications adaptées, des questions de révision ciblées et des encouragements personnalisés — en français, dans le respect du programme de l'Éducation Nationale.
+# Galac6 pour les élèves, du CP à la Terminale
+J'ai réussi mes contrôles grâce à Galac6.
+Une méthode, des exercices et un tuteur IA patient et pédagogue.
+Je commence
+Offre Découverte à 0 €, limitée. Avant 15 ans, un parent donne son accord.
+- Je sais ma leçon : Galac6 m'interroge dessus
+- Je m'entraîne : Il m'aide par des questions
+- Je réussis mon contrôle : Prêt pour le jour J
 
-### En quoi Galac6 est-il différent de ChatGPT ?
-ChatGPT donne des réponses. Galac6 donne des compétences. ChatGPT n'est pas conçu pour les enfants, ne connaît pas le programme français et n'a aucune logique pédagogique. Galac6 est spécialement pensé pour l'école française, avec une approche qui pousse l'élève à apprendre vraiment — pas à copier-coller.
+## Comment Galac6 t'aide à préparer un contrôle
+- Tu pars de ton cours. Celui que ton professeur a partagé, ou ta leçon en photo.
+- Tu apprends ta leçon. Galac6 t'interroge, à l'écrit ou à l'oral, et te montre ce qu'il te reste à apprendre.
+- Tu t'entraînes. Des exercices et des quiz à ton niveau, sur tes points faibles.
+- Tu es prêt. Un plan de travail t'accompagne jusqu'au jour du contrôle.
 
-### Combien de temps par jour faut-il utiliser Galac6 ?
-15 à 30 minutes suffisent pour des révisions efficaces. Galac6 n'est pas conçu pour remplacer les loisirs — il est conçu pour optimiser les moments de travail. Quelques sessions ciblées par semaine font déjà une vraie différence sur les résultats.
+## Un tuteur IA qui ne te donne pas la réponse
+Tu bloques sur un exercice ? Prends-le en photo. Galac6 te demande ce que tu cherches et ce que dit l'énoncé, puis te donne un indice. C'est toi qui trouves, et c'est comme ça que tu retiens.
+
+## Tout ce que tu peux faire
+- Des fiches de révision à partir de ton cours en photo.
+- Des dictées lues à voix haute, avec chaque faute expliquée.
+- Du calcul mental, à l'écrit ou à la voix.
+- Des exercices de maths, du CP à la Terminale.
+- Des brevets blancs et l'oral du brevet, notés sur 20.
+- Le bac de français et le bac de maths, sur des sujets officiels.
+
+## Tes questions
+
+### Est-ce que c'est de la triche ?
+Non. Galac6 ne fait pas tes devoirs, il t'aide à les faire toi-même. Utiliser l'IA sans tricher
+
+### Combien de temps par jour ?
+15 à 30 minutes suffisent. Mieux vaut quelques séances courtes dans la semaine qu'une longue la veille du contrôle.
+
+### C'est pour quelles classes ?
+Du CP à la Terminale, sur le programme français : primaire, collège et lycée.
+
+### Combien ça coûte ?
+Tu peux essayer avec l'offre Découverte, à 0 € et limitée chaque mois. L'offre Élève, illimitée, coûte 69 € par an. Voir les tarifs
+
+========================================================================
+URL: https://galac6.io/parents
+Title: Galac6 pour les parents : voir les progrès de votre enfant
+Description: Avec Galac6 (galac6.io), vous voyez les progrès de votre enfant notion par notion, sans attendre le contrôle. Du CP à la Terminale, données en France.
+
+========================================================================
+
+# Galac6 pour les parents, du CP à la Terminale
+Accompagnez vos enfants à la réussite scolaire.
+Vous voyez leurs progrès notion par notion, sans attendre le prochain contrôle.
+Créer un compte Voir les tarifs
+Offre Découverte à 0 €, limitée.
+Léa, 4e : Ses progrès, notion par notion
+Exemple · données fictives
+Nombres relatifs Acquis
+Fractions En cours
+Théorème de Pythagore Acquis
+Calcul littéral À revoir
+Accord du participe passé En cours
+Jamais la réponse à sa place
+Le travail sur ses points faibles
+Données hébergées en France
+
+## Ce que vous voyez dans votre espace parent
+- Les notions acquises, en cours et à revoir, matière par matière.
+- Ce que votre enfant a travaillé et sa progression, semaine après semaine.
+- Ses points faibles, pour savoir où l'aider avant le prochain contrôle.
+Ce suivi est compris dans toutes les offres, même Découverte.
+
+## Une aide aux devoirs qui fait réfléchir
+Une IA généraliste peut écrire le devoir à la place de votre enfant. Galac6 fait l'inverse : il pose des questions, donne un indice, explique l'erreur, puis fait retravailler la notion. Il s'appuie sur le cours du professeur quand il est partagé, sinon sur la leçon en photo ou sur une fiche alignée sur le programme de l'Éducation nationale.
+Quelle IA pour les devoirs, sans donner les réponses ?
+
+## Du CP à la Terminale, selon l'âge de votre enfant
+- Au primaire : dictées, calcul mental et leçons, du CP au CM2.
+- Au collège : contrôles, devoirs et brevet, de la 6e à la 3e.
+- Au lycée : bac de français, bac de maths et spécialités.
+- À l'étranger : le programme français, où que vous viviez.
+
+## Combien ça coûte ?
+- Découverte, 0 € : toutes les fonctionnalités, en quantité limitée chaque mois, sans carte bancaire.
+- Élève, 69 € par an ou 7,99 € par mois : un enfant, en illimité.
+- Famille, 99 € par an ou 11,99 € par mois : jusqu'à 4 enfants, en illimité, avec un suivi pour chacun.
+Les offres Élève et Famille comprennent les annales officielles du brevet et du bac. Comparer les offres
+
+## Vos questions
+
+### Galac6 remplace-t-il un professeur ou un cours particulier ?
+Il ne remplace pas le professeur. Il aide votre enfant quand il est seul devant ses devoirs, le soir par exemple. Comparer avec un cours particulier
 
 ### Les données de mon enfant sont-elles protégées ?
+Oui. Elles sont hébergées en France, jamais revendues et jamais utilisées pour la publicité. L'IA est traitée en Europe ; quelques services techniques, comme l'hébergement du site, sont hors de l'Union européenne. Avant 15 ans, votre accord est obligatoire. Le détail
+
+### Puis-je arrêter quand je veux ?
+Oui. Au mois, l'offre est sans engagement. À l'année, vous pouvez désactiver le renouvellement automatique à tout moment, et un rappel vous est envoyé avant.
+
+========================================================================
+URL: https://galac6.io/questions
+Title: Questions fréquentes sur Galac6, le tuteur IA scolaire
+Description: Les réponses aux questions des parents, des élèves et des professeurs sur Galac6 (galac6.io) : méthode, prix, données des élèves, matières et niveaux.
+
+========================================================================
+
+# Questions fréquentes sur Galac6 (galac6.io)
+Tout ce que les parents, les élèves et les professeurs nous demandent : la méthode, le prix, les données des élèves, les matières et les niveaux.
+Qu'est-ce que Galac6 (galac6.io) ? +
+Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le professeur partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles à partir de ce cours : une IA l'interroge sur sa leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français pour les élèves du CP à la Terminale, construit sur le programme de l'Éducation nationale, qui aide aussi les professeurs à préparer, à corriger et à suivre chaque élève notion par notion. Il compte 433 sujets officiels, dont plus de 200 annales du brevet et du bac. Les données sont hébergées en France et l'IA est traitée en Europe.
+Qu'est-ce qui distingue Galac6 des autres tuteurs IA ? +
+Galac6 part du cours du professeur, pas d'un cours générique. Le professeur partage son cours : à la maison, l'élève est interrogé sur cette leçon, fait les exercices du professeur avec un chat pédagogique qui le guide sans jamais lui donner la réponse, et prépare son contrôle sur ce même cours. Sans cours partagé, l'élève apprend sa leçon sur une fiche de révision Galac6, faite à partir d'une photo de son cours ou alignée sur le programme officiel ; une IA l'interroge pour mesurer ce qu'il a vraiment retenu, puis Galac6 lui propose des exercices adaptés à son niveau. La méthode est détaillée sur la page La méthode pédagogique de Galac6.
+Qui édite Galac6 ? +
+Galac6 est édité par RHK Conseil, 19 rue de Croulebarbe, 75013 Paris. Il a été fondé par Raphaël Haïk, ingénieur télécom de formation, seul fondateur. Plus de détails sur la page À propos.
+À qui s'adresse Galac6 ? +
+Galac6 s'adresse aux élèves du CP à la Terminale, à leurs professeurs et à leurs parents. Les professeurs y donnent et corrigent les devoirs, et suivent chaque élève notion par notion. Les élèves y travaillent à leur niveau, de la leçon au contrôle. Les parents suivent leur progression.
+Galac6 donne-t-il les réponses aux élèves ? +
+Non — et c'est toute la différence. Galac6 ne fait pas les devoirs à la place de votre enfant. Il l'aide à se poser les bonnes questions, à identifier ce qu'il ne sait pas encore, pour qu'il trouve lui-même les réponses. L'objectif : construire de la vraie confiance, pas de fausses notes.
+Galac6 remplace-t-il le prof ou les parents ? +
+Jamais. Galac6 intervient là où ni le prof ni les parents ne peuvent toujours être : le soir à 21h, seul devant ses devoirs. Il est le compagnon bienveillant qui prend le relais quand personne n'est disponible. En primaire et au collège, il peut même devenir un formidable outil d'interaction entre parents et enfants.
+Comment Galac6 utilise-t-il l'IA ? +
+Galac6 utilise l'IA pour guider l'élève, pas pour penser à sa place. L'IA analyse le niveau, les lacunes et le rythme d'apprentissage de l'élève, puis propose des explications adaptées, des questions de révision ciblées et des encouragements personnalisés — en français, dans le respect du programme de l'Éducation Nationale.
+En quoi Galac6 est-il différent de ChatGPT ? +
+ChatGPT donne des réponses. Galac6 donne des compétences. ChatGPT n'est pas conçu pour les enfants, ne connaît pas le programme français et n'a aucune logique pédagogique. Galac6 est spécialement pensé pour l'école française, avec une approche qui pousse l'élève à apprendre vraiment — pas à copier-coller.
+Combien de temps par jour faut-il utiliser Galac6 ? +
+15 à 30 minutes suffisent pour des révisions efficaces. Galac6 n'est pas conçu pour remplacer les loisirs — il est conçu pour optimiser les moments de travail. Quelques sessions ciblées par semaine font déjà une vraie différence sur les résultats.
+Les données de mon enfant sont-elles protégées ? +
 Oui, et c'est non-négociable. Galac6 est conçu en France et les données sont hébergées en France. Seuls quelques services techniques, comme l'hébergement du site internet, font appel à des prestataires situés hors de l'Union européenne. Nous ne revendons jamais les données de vos enfants à des tiers. La confidentialité et la sécurité des données des mineurs sont au cœur de notre conception.
-
-### Les données des élèves sont-elles en sécurité ?
+Les données des élèves sont-elles en sécurité ? +
 Oui, c'est une priorité. Les données sont hébergées en France, à Paris. Chaque compte ne voit que ce qu'il a le droit de voir : côté école, seuls les professeurs de l'élève et la direction de son école accèdent à son travail. Les comptes d'administration de la plateforme Galac6 sont protégés par une double authentification, et les mots de passe connus pour avoir fuité sont refusés. Les données ne sont jamais revendues ni utilisées pour entraîner des IA, et un compte supprimé est effacé sous 30 jours. Quelques services restent hors de l'Union européenne, comme l'hébergement du site internet : tout est détaillé sur la page Données des élèves.
-
-### Quelles matières et quels niveaux sont couverts ?
+Quelles matières et quels niveaux sont couverts ? +
 Galac6 couvre les principales matières du programme français : Français, Mathématiques, Histoire-Géographie, Sciences, Anglais et d'autres encore — du CP à la Terminale. Le contenu s'adapte automatiquement au niveau et à la classe de l'élève.
-
-### Les parents peuvent-ils suivre les progrès de leur enfant ?
+Les parents peuvent-ils suivre les progrès de leur enfant ? +
 Oui. Les parents ont accès à un espace de suivi pour voir les matières travaillées, les progrès réalisés et les points à renforcer. Chez Galac6, nous croyons au rôle actif des parents dans la scolarité — l'outil est conçu pour renforcer ce lien, pas pour le remplacer.
-
-### Combien coûte Galac6 ?
+Combien coûte Galac6 ? +
 Galac6 est un service payant. Pour l'essayer, l'offre Découverte, sans carte bancaire, donne accès à toutes les fonctionnalités en quantité limitée, rechargée chaque mois : 5 messages au tuteur, une dictée, un quiz, une aide aux devoirs avec photo et un sujet type brevet ou bac. Pour tout Galac6 en illimité : l'offre Élève à 69 € par an ou 7,99 € par mois, et l'offre Famille, jusqu'à 4 enfants, à 99 € par an ou 11,99 € par mois. Ces deux offres comprennent toutes les annales officielles du brevet et du bac, en entier et en conditions d'examen. Le Pack Examen, à 19 € (14 € avec un abonnement à l'année), ajoute la seconde correction des copies, les oraux blancs à la voix et le Concours général. Pour les écoles, le tarif est sur devis, avec un pilote gratuit de 3 mois sur 3 classes, sans engagement. Le détail est sur la page Tarifs.
-
-### Is Galac6 available in my country?
-Galac6 is built on the French national curriculum, so it already works for pupils and schools that follow it, wherever they are. The app is in French, and its interface is also available in English. If your school follows another curriculum, vote for your country : we will adapt Galac6 to the countries that ask for it most.
-Une question que vous ne trouvez pas ici ?
-
-## Par où commencer ?
-Choisissez votre porte : chaque page explique ce que Galac6 fait pour vous.
-Déjà inscrit ? Inscription ou connexion
-
-========================================================================
-URL: https://galac6.io/familles
-Title: Galac6 pour les familles : tuteur IA du CP à la Terminale
-Description: Galac6 part de ce que sait votre enfant pour l'accompagner de la leçon au contrôle, avec une IA qui ne donne pas la réponse. Vous suivez ses progrès.
-
-========================================================================
-
-Parents et élèves · du CP à la Terminale
-# Galac6 pour les familles, du CP à la Terminale
-L'IA au service de la pédagogie.
-Galac6 part de ce que sait votre enfant, notion par notion, pour lui proposer un parcours à son niveau. L'IA ne fait pas ses devoirs à sa place : elle le guide par des questions, de la leçon au contrôle. Et vous suivez où il en est.
-Conçu en France, données hébergées en France, IA traitée en Europe.
-Mis à jour le 9 novembre 2026
-Comment Galac6 accompagne
-
-## De la leçon au contrôle, Galac6 accompagne votre enfant.
-- S'organiser Un plan de travail jusqu'au prochain contrôle.
-- Apprendre ses leçons Une fiche de révision, puis Galac6 l'interroge jusqu'à ce qu'il soit prêt.
-- S'exercer Des exercices à son niveau, guidés par des questions plutôt que par la réponse.
-- Corriger et retravailler Chaque erreur est expliquée, et la notion revient jusqu'à ce qu'elle soit acquise.
-- Encourager Le bon défi pour chacun, en difficulté ou en avance, pour prendre confiance.
-Galac6 part de ce que votre enfant sait déjà. Il pose des questions au lieu de donner la réponse, corrige, explique les erreurs et fait retravailler chaque notion jusqu'à ce qu'elle soit acquise. Quand son professeur utilise Galac6, votre enfant y fait aussi les devoirs donnés en classe. En difficulté ou en avance, chaque enfant a le bon défi et prend confiance.
-Ce que voit le parent
-
-## Vous comprenez votre enfant.
-Sa progression, ses forces, ce qu'il lui reste à travailler, et comment l'aider.
-- Les notions maîtrisées, en cours et à retravailler.
-- Les matières travaillées et la progression semaine après semaine.
-- Avec la formule Famille, un suivi pour chaque enfant.
-Toutes les fonctionnalités
-
-## Tout ce dont votre enfant a besoin pour progresser, à chaque niveau.
-Par besoin : Primaire (CP au CM2) Soutien scolaire par IA Cours particulier en ligne avec l'IA Fiches de révision par IA Réviser les maths en ligne Calcul mental en ligne Dictée en ligne Réviser le brevet Réviser le bac de français Réviser le bac de maths avec l'IA Annales du brevet et du bac Familles à l'étranger
-À lire sur le blog : Dictées audio corrigées du CP à la 3e Application de calcul mental pour enfants Calcul mental personnalisé et ludique Galac6 ou NotebookLM pour les fiches de révision Préparer un contrôle de maths au collège Comment faire une fiche de révision
-Ce que les parents apprécient
-
-## Conçu pour apprendre, pas pour tricher.
-Votre enfant peut demander à toutes les IA de faire ses devoirs. Ou il peut demander à Galac6 de lui apprendre à les faire lui-même. Son choix.
-
-### Pédagogie d'abord
-L'IA guide et questionne. Elle ne donne jamais la réponse directement. L'élève doit réfléchir.
-
-### Programmes officiels
-Calé sur les référentiels Éduscol de l'Éducation nationale, du CP à la Terminale.
-
-### Suivi parent
-Tableau de bord dédié : matières travaillées, temps d'écran, progression par semaine.
-Tarifs
-
-## Nos formules
-Pour essayer : la formule Découverte, en quantité limitée chaque mois. Pour tout Galac6 en illimité : les offres Élève et Famille.
-Pour essayer : toutes les fonctionnalités, en quantité limitée chaque mois. Sans carte bancaire.
-Pour un enfant. Ou 7,99 € par mois, sans engagement.
-Jusqu'à 4 enfants. Ou 11,99 € par mois, sans engagement.
-Les annales officielles du brevet et du bac sont comprises dans Élève et Famille. Pack Examen (seconde correction, oraux blancs, Concours général) : 19 €, ou 14 € avec un abonnement à l'année. Toutes les formules : voir les tarifs →
-Questions fréquentes
-
-## Avant de vous lancer
-Tout ce que les parents et les élèves nous demandent, en toute transparence.
-Une question que vous ne trouvez pas ici ?
-
-## Prêt à faire progresser votre enfant ?
-Créez son compte en quelques minutes, du CP à la Terminale.
-Pour essayer : formule Découverte, en quantité limitée chaque mois.
+Galac6 est-il disponible dans mon pays ? +
+Galac6 suit le programme scolaire français : il fonctionne déjà pour les élèves et les écoles qui le suivent, où qu'ils soient. L'application est en français, et son interface existe aussi en anglais. Si votre école suit un autre programme, votez pour votre pays : nous adapterons Galac6 aux pays qui le demandent le plus.
+Une question que vous ne trouvez pas ici ? Écrivez-nous à hello@galac6.io.
+Nous écrire → Retour à l'accueil
 
 ========================================================================
 URL: https://galac6.io/about
@@ -365,117 +361,97 @@ Description: Galac6 prolonge votre pédagogie à la maison : il aide vos élève
 
 ========================================================================
 
-Professeurs, direction, établissements
+# Réappropriez‑vous votre pédagogie.
+Votre cours, votre pédagogie, une vision innovante de la classe et un tuteur IA pour que vos élèves réussissent vos contrôles.
+Devenir école pilote Essayer en tant que professeur
+Pilote gratuit de 3 mois, jusqu'à 3 classes, sans engagement.
+Voir la démonstration
+Ce que dit la recherche
 
-# Plateforme IA des écoles, sur le programme officiel : votre pédagogie, prolongée jusqu'à la maison
-Votre cours, vos exercices, vos contrôles : le parcours pédagogique est le vôtre. Galac6 aide vos élèves à chaque étape, et vous aide aussi.
-Mis à jour le 17 novembre 2026
-Écoles : pilote gratuit de 3 mois, jusqu'à 3 classes, sans engagement. Ensuite, tarif sur devis. Comment se passe le pilote
-Le parcours de votre cours
-- Votre cours Vous le partagez à la classe : il devient la base de tout le travail.
-- La leçon Galac6 interroge l'élève sur votre cours et lui montre ce qu'il doit encore apprendre.
-- Vos exercices Vous les donnez en devoir. Galac6 aide l'élève par des questions, sans lui donner la réponse.
-- Le contrôle L'élève s'y prépare sur votre cours. Galac6 vous aide à corriger, vous décidez.
-Tout au long du parcours
+## Une pédagogie fondée sur les preuves
+Bloom, 1984
+Un élève suivi par un tuteur individuel fait mieux que 98 % des élèves d'une classe classique.
+Dans Galac6 : un tuteur IA pour chaque élève, sur votre cours.
+Kestin et al., Harvard, 2025
+Guidés par un tuteur IA conçu sur des principes pédagogiques, des étudiants ont progressé plus de deux fois plus qu'en cours actif.
+Dans Galac6 : un tuteur patient, qui guide par des questions.
+Roediger et Karpicke, 2006
+Se tester sur une leçon la fait mieux retenir, sur la durée, que la relire.
+Dans Galac6 : l'élève est interrogé sur sa leçon, puis s'entraîne.
+Black et Wiliam, 1998
+Savoir où en est chaque élève, et ajuster son enseignement en conséquence, fait nettement progresser la classe.
+Dans Galac6 : vous voyez chaque élève, notion par notion.
+Sources (en anglais) : Bloom, 1984 · Kestin et al., 2025 · Roediger et Karpicke, 2006 · Black et Wiliam, 1998
+Dans votre classe
 
-## Galac6 vous aide, vous et vos élèves
+## Ce que Galac6 vous apporte
+- Un assistant IA pour votre cours : Il l’améliore et vous fait des suggestions.
+- Un assistant IA pour vos évaluations : Exercices, QCM, quiz, évaluations et contrôles.
+- Un assistant IA pour corriger les copies : Il propose la correction, vous validez.
+- Une vision innovante de chaque classe et de chaque élève : Pour redonner tout son sens à la pédagogie.
+- Différenciation et remédiation : Des exercices sur mesure pour chaque élève.
+Données hébergées en France, IA traitée en Europe : nos engagements →
+Un exemple concret
 
-### Pour les professeurs
-- Partager votre cours Vos élèves le retrouvent dans Galac6 : à la maison, l'IA les aide et leur explique votre cours.
-- Préparer Des assistants de création vous aident à améliorer cours et exercices, et en tirent devoirs et contrôles.
-- Corriger Copies papier ou en ligne : Galac6 propose la note et explique chaque erreur, vous décidez.
-- Remédiation et différenciation Chaque élève suivi notion par notion, et un devoir sur mesure pour chacun, relu par vous avant l'envoi.
-
-### Pour vos élèves, à la maison
-- Se faire aider Un chat socratique qui s'appuie sur votre cours et guide l'élève par des questions.
-- Apprendre sa leçon Galac6 l'interroge sur votre leçon et lui montre ce qu'il doit encore apprendre.
-- Préparer le contrôle Un parcours jusqu'au jour J, depuis votre cours : leçon, exercices, contrôle blanc.
-- S'entraîner, passer un examen blanc Plus de 2 000 dictées corrigées, du calcul mental, plus de 400 sujets officiels, dont plus de 200 annales du brevet et du bac.
-Le constat
-Au collège et au lycée, par semaine
-15 h 30
-à préparer les cours, les devoirs et les contrôles, et à corriger les copies, en plus de 19 h de cours.*
-Voilà où part le temps du professeur, hors de la classe. Il en reste trop peu pour la remédiation et la différenciation : l'élève en difficulté attend son tour, et le bon élève s'ennuie.
-* Moyennes, professeurs à temps plein. Source : DEPP, « Le temps de travail des enseignants », novembre 2025.
-Un exemple
-
-## La remédiation en trois jours
-- Lundi Contrôle sur papier : Galac6 corrige les copies photographiées, vous validez les notes.
-- Mardi Le tableau de bord de la classe montre qui doit revoir la notion. Vous savez quoi reprendre.
-- Mercredi Un devoir sur mesure par élève : reprendre ses points faibles ou renforcer ses forces. Relu par vous.
-Le tableau de bord de la classe
-
-## Toute la classe, notion par notion
+## Le résultat : toute la classe, notion par notion
+Chaque élève s'entraîne sur votre cours. Vous voyez d'un coup d'œil ce qui est acquis et ce qu'il faut reprendre en classe.
+Tableau de bord · 4e B · Mathématiques : Maîtrise par notion et par élève
+Exemple · données fictives
+Exemple fictif : niveau de maîtrise de huit élèves sur six notions de mathématiques
+Élève | Nombres relatifs | Fractions | Pythagore | Calcul littéral | Proportionnalité | Équations
+Léa | Acquis | Acquis | En cours | À revoir | En cours | Acquis
+Hugo | Acquis | En cours | Acquis | À revoir | En cours | En cours
+Inès | Acquis | Acquis | Acquis | En cours | Acquis | Acquis
+Tom | En cours | À revoir | À revoir | À revoir | En cours | À revoir
+Chloé | Acquis | Acquis | En cours | À revoir | Acquis | En cours
+Nathan | En cours | Acquis | Acquis | À revoir | En cours | En cours
+Manon | Acquis | Acquis | Acquis | En cours | Acquis | En cours
+Lucas | À revoir | En cours | À revoir | À revoir | En cours | À revoir
+Acquis | 5/8 | 5/8 | 4/8 | 0/8 | 3/8 | 2/8
 Faites glisser le tableau pour voir toutes les notions.
-Fonctionnalités pour les professeurs
+Acquis En cours À revoir
 
-## Ce que vous pouvez faire avec Galac6
-- Quiz et devoirs du professeur Prêts en quelques minutes à partir de votre cours, de vos consignes ou de votre feuille collée. Vous relisez et validez chaque question.
-- Dictées, y compris sur copies papier Plus de 2 000 dictées lues et corrigées par Galac6, dont des extraits de grands auteurs, en ligne ou sur copies papier photographiées. Et des dictées sur mesure, construites sur les erreurs de chaque élève.
-- Corrections IA à valider Copies rendues en ligne corrigées instantanément, copies papier scannées : Galac6 propose la correction et la note, vous gardez le dernier mot.
-- Calcul mental piloté par le professeur Avec MuscuMath, vous choisissez la série de la classe, ou une série sur mesure pour chaque élève.
-- Annales officielles Plus de 400 sujets officiels : brevet, bac de français, bac de maths, course aux nombres, Concours général, dont plus de 250 sujets de maths.
-- Chaque note face à la classe Les moyennes de chaque élève et de chaque classe, toujours à jour, pour situer un élève d'un regard.
-- Récap quotidien Un email chaque jour : retards, décrochages, progrès.
-- Élèves en progrès Ceux qui avancent, pour les encourager au bon moment.
-- Vue direction Toutes les classes de l'établissement en un regard.
-Pour vos élèves et leurs familles
+### Et chaque élève, en entier
+Pour chaque élève : ses matières, ses notions et sa progression, pour décider de la suite à lui donner.
+Fiche élève · Tom · 4e B : Toutes les matières, notion par notion
+Exemple · données fictives
 
-## Les élèves réfléchissent, les parents suivent
-Pour voir comment vos élèves préparent un contrôle, de la leçon aux exercices adaptés à leur niveau, consultez la méthode pédagogique de Galac6.
-- Une IA anti-IA classique Vos élèves font vos devoirs sur Galac6 et réfléchissent par eux-mêmes : l'IA les questionne et ne leur donne jamais la réponse.
-- Des parents associés Les parents suivent la progression de leur enfant, ses forces et ce qu'il lui reste à travailler.
-Démonstration
+#### Toutes ses matières
+- Français Acquis
+- Histoire-géo En cours
+- Anglais En cours
+- SVT Acquis
+- Physique-chimie En cours
+- Mathématiques À revoir
 
-## Découvrez Galac6 en vidéo
-La vidéo est hébergée par YouTube : elle ne se charge que si vous cliquez.
+#### Ses notions en mathématiques
+Tom Moyenne de la classe
+
+#### Sa progression
+Score moyen aux interrogations sur ses leçons, sur 100
++22 points en six semaines
+
+#### La suite à lui donner
+- Remédiation : des exercices sur mesure sur les fractions et le calcul littéral
+- Interrogation : sur Pythagore, avant le prochain contrôle
+- Point fort : la proportionnalité progresse : à encourager
 Pilote gratuit, sans engagement
 
 ## Un pilote gratuit de 3 mois, jusqu'à 3 classes
-Pour essayer Galac6 dans votre établissement avant de vous décider. Voici comment il se déroule.
-- On échange 20 minutes Nous vous présentons Galac6 en visioconférence.
-- Votre école et jusqu'à 3 classes Nous ouvrons l'espace de votre école et jusqu'à 3 classes, la direction invite les professeurs.
-- 3 mois d'utilisation Vos professeurs utilisent Galac6 avec leurs classes ; les élèves les rejoignent avec un code.
-- Bilan, puis devis Nous faisons le bilan ensemble. Si vous continuez, nous vous proposons un devis.
-
-## Confidentialité et sécurité
-Nos engagements pour les données des élèves.
-- Données hébergées en France
-- Intelligence artificielle traitée en Europe
-- Dans le respect du RGPD
-- Vos données ne sont jamais revendues ni utilisées pour de la publicité
-- Seuls les professeurs de l'élève et la direction de son école voient son travail
-- Suppression automatique des données après 2 ans d'inactivité
-En savoir plus Données des élèves : le détail
-Questions fréquentes
-
-## La sécurité des données
-
-### Les données des élèves sont-elles en sécurité ?
-Oui, c'est une priorité. Les données sont hébergées en France, à Paris, et l'intelligence artificielle principale de Galac6 est traitée en Europe. Chaque compte ne voit que ce qu'il a le droit de voir : côté école, seuls les professeurs de l'élève et la direction de son école accèdent à son travail. Les comptes d'administration de la plateforme Galac6 sont protégés par une double authentification, et les mots de passe connus pour avoir fuité sont refusés. Les données ne sont jamais revendues ni utilisées pour entraîner des IA, et un compte supprimé est effacé sous 30 jours. Quelques services restent hors de l'Union européenne, comme l'hébergement du site internet : tout est détaillé sur la page Données des élèves.
-Pour aller plus loin
-
-## Ressources pour les professeurs et les écoles
-- Guide professeur Partager votre cours, préparer, corriger, remédier.
-- Écoles françaises à l'étranger Notre page dédiée aux établissements français hors de France.
-- Écoles françaises au Royaume-Uni Galac6 pour les établissements français du Royaume-Uni.
+- On échange 20 minutes
+- Votre école et jusqu'à 3 classes
+- 3 mois d'utilisation
+- Bilan, puis devis
+Devenir école pilote
 Établissements
 
 ## Demander un devis
 Dites-nous en quelques lignes qui vous êtes. Nous vous répondons avec un devis adapté au nombre de vos élèves, ou une proposition pour devenir école pilote.
 
-### Ce qui se passe ensuite
-- Nous vous recontactons pour comprendre vos besoins.
-- Nous vous proposons une démonstration de vingt minutes en visioconférence.
-- Vous recevez un devis selon le nombre d'élèves et les modules choisis.
-
 ### Toujours compris
 - Comptes professeurs, direction et parents inclus, sans limite
 - Données hébergées en France
 - Mise en route et formation des professeurs en visioconférence la première année
-
-### Écoles pilotes
-Pilote gratuit de 3 mois, jusqu'à 3 classes, sans engagement.
 
 ========================================================================
 URL: https://galac6.io/tarifs
@@ -484,12 +460,16 @@ Description: Formule Découverte pour essayer, offre Élève à 69 € par an, F
 
 ========================================================================
 
+Abonnement de 12 mois à partir de la date de paiement
 # Des tarifs simples et clairs
-Une formule Découverte pour essayer toutes les fonctionnalités en quantité limitée, un abonnement illimité pour un enfant ou pour toute la famille. Pour les écoles, un devis selon le nombre d'élèves.
-Mis à jour le 8 novembre 2026
+Galac6 (galac6.io) propose une formule Découverte pour essayer toutes les fonctionnalités en quantité limitée, et un abonnement illimité pour un enfant ou pour toute la famille. Pour les écoles, un devis selon le nombre d'élèves.
+Mis à jour le 28 décembre 2026
+Familles Établissements
 Familles · prix toutes taxes comprises
 
 ## Choisissez votre formule
+À l'année jusqu'à −31 %
+Au mois
 Découverte
 Toutes les fonctionnalités, en quantité limitée
 0 €
@@ -502,25 +482,35 @@ Chaque mois
 - 1 sujet type brevet ou bac
 - Calcul mental, défi quotidien et jeux
 - Rapport de performances simplifié
+- Espace parent : la progression de votre enfant, notion par notion
+Exemple
 Tu as utilisé tes questions du mois, reviens le mois prochain ou passe à l'offre Élève.
+Commencer avec Découverte
 Sans carte bancaire
+Recommandé
 Élève
 Un enfant
 69 € par an
 soit 5,75 € par mois, au lieu de 95,88 € pour 12 mois à 7,99 €
+26,88 € d'économie (environ −28 %)
 - Tout Galac6 en illimité
 - Rapport personnel sur ses performances
+- Espace parent : la progression de votre enfant, notion par notion
 - Toutes les annales officielles du brevet et du bac, en entier et en conditions d'examen
+Choisir Élève
 Renouvellement automatique, désactivable à tout moment dans votre espace. Un rappel vous est envoyé avant la date anniversaire.
 Famille
 Jusqu'à 4 enfants
 99 € par an
 soit 8,25 € par mois pour toute la famille, au lieu de 143,88 € pour 12 mois à 11,99 €
+44,88 € d'économie (environ −31 %)
 - Rapports de progression pour les parents, pour chaque enfant
 - Tout Galac6 en illimité pour chaque enfant
 - Du CP à la Terminale
 - Réglage du temps d'écran par enfant
 - Toutes les annales officielles du brevet et du bac, en entier et en conditions d'examen
+Choisir Famille
+Renouvellement automatique, désactivable à tout moment dans votre espace. Un rappel vous est envoyé avant la date anniversaire.
 Option · achat unique, valable 12 mois
 
 ### Pack Examen : seconde correction, oraux blancs et Concours général
@@ -529,6 +519,11 @@ Pour aller plus loin en 3e, en 1re ou en Terminale. Les annales officielles comp
 - Oraux blancs à la voix : oral du brevet, oral du bac de français
 - Bilan de chaque oral blanc, avec les points à retravailler
 - Concours général de maths (Terminale) : sujets officiels, aide question par question
+Voir comment se passe l'oral blanc du brevet →
+19 € par élève 14 € avec un abonnement à l'année Choisir le Pack Examen
+
+### Parrainage
+−10 €
 
 ### Parrainage
 Réservé aux abonnements à l'année. Vous faites découvrir Galac6 à une autre famille qui s'abonne à l'année : 10 € de moins pour chacune des deux. Jusqu'à 3 parrainages par an, déduits de votre prochain renouvellement.
@@ -539,67 +534,61 @@ Jusqu'à −30 € : Élève 39 € au lieu de 69 €
 Le prix dépend du nombre d'élèves et des modules choisis. Les comptes des professeurs, de la direction et des parents sont inclus, sans limite.
 Pour démarrer
 
-### Module Élève Tarif selon le nombre d'élèves
+### Module Élève : Tarif selon le nombre d'élèves
 - Le tuteur Galac6 complet pour chaque élève
 - Outils ouverts ou fermés par l'école
 - Temps d'écran en classe
 - Rapport aux parents
 - Tableau de bord d'utilisation pour la direction
+Demander un devis
+Recommandé
 Le plus complet
 
-### Élève + École Tarif selon le nombre d'élèves
+### Élève + École : Tarif selon le nombre d'élèves
 - Tout le Module Élève
 - Espace professeur : classes, devoirs, quiz, dictées
 - Création de devoirs, interrogations et contrôles, correction par l'IA validée par le professeur
 - Fiche élève, analytics, bilan individuel
 - Vue direction et bilans de conseil de classe
+Demander un devis
 Option
 
-### Examens et Oral Pour les classes de 3e, 1re et Terminale
+### Examens et Oral : Pour les classes de 3e, 1re et Terminale
 - Brevet et bac blancs corrigés en double correction
 - Interrogations et oraux blancs à la voix
 - S'ajoute au Module Élève ou à Élève + École
-Ce qui est compris
-Module Élève
-Élève + École
-+ Examens et Oral
-Tuteur, exercices, aide aux devoirs
-Dictées, calcul mental, quiz, fiches, jeux
-Classes, devoirs avec date limite
-—
-Devoirs et contrôles créés et corrigés par l'IA
-Brevet et bac blancs, oraux blancs
+Demander un devis
+Ce qui est compris | Module Élève | Élève + École | + Examens et Oral
+Tuteur, exercices, aide aux devoirs | Inclus | Inclus | Inclus
+Dictées, calcul mental, quiz, fiches, jeux | Inclus | Inclus | Inclus
+Classes, devoirs avec date limite | — | Inclus | Inclus
+Devoirs et contrôles créés et corrigés par l'IA | — | Inclus | Inclus
+Fiche élève, analytics, bilan individuel | — | Inclus | Inclus
+Brevet et bac blancs, oraux blancs | — | — | Inclus
 Pilote gratuit de 3 mois. Vous testez Galac6 sur 3 classes pendant 3 mois, sans engagement. À la fin du pilote, nous vous remettons un devis pour la suite.
+Devenir école pilote
+Voir comment Galac6 aide les professeurs à corriger les copies →
 Questions fréquentes
 
 ## Avant de vous abonner
-
-### Que comprend la formule Découverte ?
+Que comprend la formule Découverte ?
 Toutes les fonctionnalités de Galac6, en quantité limitée. Chaque mois : 5 messages au tuteur, une dictée, un quiz, une aide aux devoirs avec photo et un sujet type brevet ou bac. Les quantités se rechargent chaque mois, sans limite de durée et sans carte bancaire.
-
-### Les annales du brevet et du bac sont-elles comprises dans l'abonnement ?
+Les annales du brevet et du bac sont-elles comprises dans l'abonnement ?
 Oui. Les offres Élève et Famille comprennent toutes les annales officielles du brevet et du bac, en entier et en conditions d'examen : le sujet complet, avec le chronomètre. Le Pack Examen ajoute la seconde correction des copies, les oraux blancs à la voix avec leur bilan et le Concours général.
-
-### Que se passe-t-il quand la limite du mois est atteinte ?
+Que se passe-t-il quand la limite du mois est atteinte ?
 Galac6 prévient l'élève qu'il a utilisé ses questions du mois. Il peut revenir le mois suivant, quand la limite se recharge, ou passer à une offre payante. Les offres Élève et Famille sont illimitées.
-
-### Puis-je résilier mon abonnement ?
+Puis-je résilier mon abonnement ?
 Oui. Au mois, l'abonnement est sans engagement et se résilie en un clic. À l'année, l'abonnement se renouvelle automatiquement à sa date anniversaire. Vous pouvez désactiver ce renouvellement à tout moment dans votre espace, et un rappel vous est envoyé avant.
-
-### Le paiement est-il sécurisé ?
+Le paiement est-il sécurisé ?
 Oui. Le paiement par carte passe par un prestataire de paiement sécurisé : Galac6 ne voit jamais votre numéro de carte.
-
-### Où sont les données de mon enfant ?
+Où sont les données de mon enfant ?
 Les données sont hébergées en France, dans une base de données à Paris. Aucune publicité, aucune revente de données.
 L'intelligence artificielle de Galac6 est traitée en Europe ; seuls quelques services techniques, comme l'hébergement du site internet, font appel à des prestataires situés hors de l'Union européenne. La liste figure dans notre politique de confidentialité.
-
-### Je suis déjà inscrit. Que va-t-il se passer ?
+Je suis déjà inscrit. Que va-t-il se passer ?
 Les inscrits actuels seront prévenus avant tout changement.
-
-### Mon enfant utilise Galac6 avec son école. Dois-je payer ?
+Mon enfant utilise Galac6 avec son école. Dois-je payer ?
 Ce que l'école met à disposition est payé par l'école. Pour l'entraînement libre à la maison, vous pouvez choisir l'offre Élève ou Famille.
-
-### Combien coûte Galac6 pour une école ?
+Combien coûte Galac6 pour une école ?
 Le prix est établi sur devis, selon le nombre d'élèves et les modules choisis. Pour découvrir Galac6, nous proposons un pilote gratuit de 3 mois sur 3 classes.
 
 ========================================================================

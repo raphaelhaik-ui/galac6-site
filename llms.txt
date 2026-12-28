@@ -4,7 +4,7 @@
 
 Galac6 (galac6.io) is designed in France. It is designed for pupils and their parents at home, and for teachers and school leaders in schools that follow the French curriculum, in France and in French schools abroad. The web app is at https://galac6web.netlify.app/. Tagline: « L'IA au service de la pédagogie. »
 
-Last updated: 2026-12-03. A longer plain-text version of the key pages and FAQs is at https://galac6.io/llms-full.txt.
+Last updated: 2026-12-28. A longer plain-text version of the key pages and FAQs is at https://galac6.io/llms-full.txt.
 
 ## Identity
 
@@ -52,6 +52,7 @@ Prices for France, in euros, all taxes included (always check [Tarifs](https://g
 - Discovery plan (Découverte), €0, limited, to try Galac6: each month, 5 messages to the tutor, one dictation, one quiz, one homework help with a photo and one sample brevet or bac paper; no bank card. A full mock exam in exam conditions requires a paid plan.
 - Student plan (Élève, one child): €69 a year or €7.99 a month.
 - Family plan (Famille, up to 4 children): €99 a year or €11.99 a month.
+- Parent tracking (espace parent) is included in every plan, Discovery included: topics mastered, in progress and to review.
 - The Student and Family plans include all official brevet and bac past papers, in full and in exam conditions (whole paper, timer).
 - Exam Pack (one-off purchase, valid 12 months): second marking of papers, spoken mock orals (brevet oral, French bac oral) with their review, Concours général. €19 per pupil, €14 with a yearly plan.
 - Schools: pricing on quote, with a free 3-month pilot on 3 classes.

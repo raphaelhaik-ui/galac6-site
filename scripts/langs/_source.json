@@ -711,7 +711,8 @@
   "fr": "Professeur",
   "en": "Teacher",
   "pages": [
-   "ecole"
+   "ecole",
+   "index"
   ]
  },
  "ecole.f.fonction.o4": {
@@ -1460,7 +1461,8 @@
   "fr": "La vidéo est hébergée par YouTube : elle ne se charge que si vous cliquez.",
   "en": "The video is hosted by YouTube: it only loads when you click.",
   "pages": [
-   "ecole"
+   "ecole",
+   "index"
   ]
  },
  "ecole.video.play": {
@@ -2181,7 +2183,7 @@
   "fr": "Élève",
   "en": "Student",
   "pages": [
-   "familles"
+   "index"
   ]
  },
  "fam.pricing.fam.detail": {
@@ -2244,7 +2246,7 @@
   "fr": "Exemple · données fictives",
   "en": "Example · fictional data",
   "pages": [
-   "familles"
+   "ecole"
   ]
  },
  "fam.report.card.low": {
@@ -2827,7 +2829,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs",
@@ -2840,7 +2841,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs"
@@ -2850,7 +2850,6 @@
   "fr": "Établissements scolaires →",
   "en": "Schools →",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -2858,7 +2857,6 @@
   "fr": "Contact",
   "en": "Contact",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -2868,7 +2866,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs"
@@ -2878,7 +2875,6 @@
   "fr": "© 2026 Galac6. Tous droits réservés.",
   "en": "© 2026 Galac6. All rights reserved.",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -2895,7 +2891,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs",
@@ -2906,7 +2901,7 @@
   "fr": "Écoles françaises à l'étranger",
   "en": "French schools abroad",
   "pages": [
-   "familles",
+   "ecole",
    "index"
   ]
  },
@@ -2916,7 +2911,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs",
@@ -2933,6 +2927,14 @@
    "tarifs"
   ]
  },
+ "footer.faq": {
+  "fr": "Questions fréquentes",
+  "en": "FAQ",
+  "pages": [
+   "ecole",
+   "index"
+  ]
+ },
  "footer.hosted": {
   "fr": "Conçu en France · Données hébergées en France",
   "en": "Designed in France · Data hosted in France",
@@ -2946,7 +2948,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs"
@@ -2956,7 +2957,6 @@
   "fr": "CGU",
   "en": "Terms of use",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -2964,7 +2964,6 @@
   "fr": "CGV",
   "en": "Terms of sale",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -2974,7 +2973,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs"
@@ -2984,7 +2982,6 @@
   "fr": "Politique de confidentialité",
   "en": "Privacy policy",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -2992,7 +2989,6 @@
   "fr": "Légal",
   "en": "Legal",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -3002,7 +2998,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "tarifs"
   ]
@@ -3018,7 +3013,6 @@
   "fr": "Soutien scolaire par IA",
   "en": "AI tutoring",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -3026,7 +3020,6 @@
   "fr": "Réviser le Bac de Français",
   "en": "Revise for the French bac",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -3034,7 +3027,6 @@
   "fr": "Réviser le Brevet",
   "en": "Revise for the brevet",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -3042,7 +3034,6 @@
   "fr": "Primaire (CP au CM2)",
   "en": "Primary school (1st to 5th grade)",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -3050,7 +3041,6 @@
   "fr": "Réviser",
   "en": "Revise",
   "pages": [
-   "familles",
    "index"
   ]
  },
@@ -3058,7 +3048,6 @@
   "fr": "Galac6. L'IA au service de la pédagogie.",
   "en": "Galac6. AI in the service of teaching.",
   "pages": [
-   "familles",
    "index",
    "methode"
   ]
@@ -3912,14 +3901,14 @@
   "fr": "Acquis",
   "en": "Mastered",
   "pages": [
-   "index"
+   "ecole"
   ]
  },
  "home.m.c": {
   "fr": "En cours",
   "en": "In progress",
   "pages": [
-   "index"
+   "ecole"
   ]
  },
  "home.m.example": {
@@ -3933,7 +3922,7 @@
   "fr": "Français",
   "en": "French",
   "pages": [
-   "index"
+   "ecole"
   ]
  },
  "home.m.legend.r": {
@@ -3947,14 +3936,14 @@
   "fr": "Mathématiques",
   "en": "Maths",
   "pages": [
-   "index"
+   "ecole"
   ]
  },
  "home.m.r": {
   "fr": "À revoir",
   "en": "To review",
   "pages": [
-   "index"
+   "ecole"
   ]
  },
  "home.m.r1": {
@@ -3989,7 +3978,7 @@
   "fr": "Proportionnalité",
   "en": "Proportionality",
   "pages": [
-   "index"
+   "ecole"
   ]
  },
  "home.m.r6": {
@@ -4372,7 +4361,7 @@
  },
  "meta.ecole.description": {
   "fr": null,
-  "en": "Galac6 extends your teaching into the home: it helps your pupils with your lessons and helps you plan and mark; you approve. Free 3-month pilot.",
+  "en": "Galac6 extends your teaching into the home: it helps your pupils with your lessons and helps you plan and mark. Free 3-month pilot on 3 classes.",
   "pages": [
    "ecole"
   ]
@@ -4386,28 +4375,28 @@
  },
  "meta.ecole.og_title": {
   "fr": null,
-  "en": "Galac6 for schools: your teaching, extended into the home",
+  "en": "Galac6 for schools: take back ownership of your teaching",
   "pages": [
    "ecole"
   ]
  },
  "meta.ecole.title": {
   "fr": "Plateforme IA écoles et profs, programme officiel | Galac6",
-  "en": "AI platform for schools, official French curriculum | Galac6",
+  "en": "AI platform for schools, French curriculum | Galac6",
   "pages": [
    "ecole"
   ]
  },
  "meta.index.description": {
   "fr": null,
-  "en": "Galac6 extends the teacher's lessons into the home: pupils learn the lesson, get quizzed by an AI and practise right up to the test. Grades 1 to 12.",
+  "en": "Galac6 extends the teacher's lesson into the home: the pupil learns the lesson, is quizzed by an AI and practises up to the class test. From CP to Terminale.",
   "pages": [
    "index"
   ]
  },
  "meta.index.og_description": {
   "fr": null,
-  "en": "Galac6 extends the teacher's lessons into the home: pupils learn the lesson, get quizzed by an AI and practise right up to the test. Grades 1 to 12.",
+  "en": "Galac6 extends the teacher's lesson into the home: the pupil learns the lesson, is quizzed by an AI and practises up to the class test. From CP to Terminale.",
   "pages": [
    "index"
   ]
@@ -4421,7 +4410,7 @@
  },
  "meta.index.title": {
   "fr": null,
-  "en": "Galac6: AI tutor for the French curriculum, grades 1-12",
+  "en": "Galac6: AI tutor from CP to Terminale, French curriculum",
   "pages": [
    "index"
   ]
@@ -5027,7 +5016,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs",
@@ -5040,7 +5028,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs",
@@ -5077,13 +5064,24 @@
    "vote"
   ]
  },
+ "nav.parents": {
+  "fr": "Parents",
+  "en": "Parents",
+  "pages": [
+   "about",
+   "ecole",
+   "index",
+   "methode",
+   "tarifs",
+   "vote"
+  ]
+ },
  "nav.pricing": {
   "fr": "Tarifs",
   "en": "Pricing",
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs",
@@ -5096,7 +5094,6 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
    "index",
    "methode",
    "tarifs",
@@ -5109,7 +5106,18 @@
   "pages": [
    "about",
    "ecole",
-   "familles",
+   "index",
+   "methode",
+   "tarifs",
+   "vote"
+  ]
+ },
+ "nav.students": {
+  "fr": "Élèves",
+  "en": "Students",
+  "pages": [
+   "about",
+   "ecole",
    "index",
    "methode",
    "tarifs",
@@ -6840,6 +6848,13 @@
    "tarifs"
   ]
  },
+ "tarifs.parent": {
+  "fr": "Espace parent : la progression de votre enfant, notion par notion",
+  "en": "Parent area: your child's progress, topic by topic",
+  "pages": [
+   "tarifs"
+  ]
+ },
  "tarifs.pilot.cta": {
   "fr": "Devenir école pilote",
   "en": "Become a pilot school",
@@ -7034,6 +7049,679 @@
   "en": "Simple, <span class=\"grad\">clear pricing</span>",
   "pages": [
    "tarifs"
+  ]
+ },
+ "v3.home.a7": {
+  "fr": "Vidéo de présentation de Galac6",
+  "en": "Galac6 introduction video",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.a8": {
+  "fr": "Fermer la vidéo",
+  "en": "Close the video",
+  "pages": [
+   "ecole",
+   "index"
+  ]
+ },
+ "v3.home.s1.1": {
+  "fr": "Galac6 est un tuteur IA français pour les élèves du CP à la Terminale, construit sur le programme de l'Éducation nationale. Le professeur partage son cours dans Galac6. À la maison, l'élève apprend sa leçon, fait ses devoirs et prépare ses contrôles sur ce même cours.",
+  "en": "Galac6 is a French AI tutor for pupils from CP to Terminale (grades 1 to 12), built on the French national curriculum. The teacher shares their lesson in Galac6. At home, the pupil learns the lesson, does their homework and prepares for class tests from that same lesson.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s1.2": {
+  "fr": "Pas de cours partagé ? L'élève prend sa leçon en photo, ou utilise une fiche Galac6 alignée sur le programme officiel.",
+  "en": "No shared lesson? The pupil takes a photo of their lesson, or uses a Galac6 revision sheet aligned with the official curriculum.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s1.3": {
+  "fr": "<a href=\"/methode-pedagogique\">Voir la méthode pédagogique</a>",
+  "en": "<a href=\"/methode-pedagogique\">See the teaching method</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s1.h": {
+  "fr": "Un tuteur IA qui part du cours du professeur",
+  "en": "An AI tutor that starts from the teacher's lesson",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s2.1": {
+  "fr": "<b>Apprendre sa leçon.</b> Une <a href=\"/fiches-revision-ia\">fiche de révision</a>, puis Galac6 interroge l'élève et lui montre ce qu'il doit encore apprendre.",
+  "en": "<b>Learn the lesson.</b> A <a href=\"/fiches-revision-ia\">revision sheet</a>, then Galac6 quizzes the pupil and shows them what they still need to learn.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s2.2": {
+  "fr": "<b>Faire ses devoirs.</b> L'<a href=\"/soutien-scolaire-ia\">aide aux devoirs</a> guide par des questions, sans jamais donner la réponse.",
+  "en": "<b>Do homework.</b> The <a href=\"/soutien-scolaire-ia\">homework help</a> guides with questions, without ever giving the answer.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s2.3": {
+  "fr": "<b>S'entraîner chaque jour.</b> Plus de 2 000 <a href=\"/dictee-en-ligne\">dictées</a> lues et corrigées, et du <a href=\"/calcul-mental-en-ligne\">calcul mental</a>.",
+  "en": "<b>Practise every day.</b> Over 2,000 <a href=\"/dictee-en-ligne\">French dictations</a>, read aloud and marked, and <a href=\"/calcul-mental-en-ligne\">mental maths</a>.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s2.4": {
+  "fr": "<b>Préparer un examen.</b> Plus de 400 sujets officiels, dont plus de 200 <a href=\"/annales-brevet-bac\">annales du brevet et du bac</a>, et des examens blancs corrigés.",
+  "en": "<b>Prepare for an exam.</b> Over 400 official papers, including over 200 <a href=\"/annales-brevet-bac\">brevet and bac past papers</a>, and marked mock exams.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s2.h": {
+  "fr": "De la leçon au contrôle",
+  "en": "From the lesson to the class test",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s3.1": {
+  "fr": "<a href=\"/primaire\">Primaire, du CP au CM2</a>",
+  "en": "<a href=\"/primaire\">Primary school, from CP to CM2</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s3.2": {
+  "fr": "<a href=\"/soutien-scolaire-college\">Collège, de la 6e à la 3e</a>",
+  "en": "<a href=\"/soutien-scolaire-college\">Middle school, from 6e to 3e</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s3.3": {
+  "fr": "<a href=\"/reviser-brevet\">Brevet</a>",
+  "en": "<a href=\"/reviser-brevet\">Brevet</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s3.4": {
+  "fr": "<a href=\"/reviser-bac-francais\">Bac de français</a>",
+  "en": "<a href=\"/reviser-bac-francais\">French bac</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s3.5": {
+  "fr": "<a href=\"/reviser-bac-maths\">Bac de maths</a>",
+  "en": "<a href=\"/reviser-bac-maths\">Maths bac</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s3.6": {
+  "fr": "<a href=\"/familles-francaises-etranger\">Familles à l'étranger</a>",
+  "en": "<a href=\"/familles-francaises-etranger\">Families abroad</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s3.h": {
+  "fr": "Pour chaque niveau",
+  "en": "For every level",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s4.1": {
+  "fr": "L'offre Découverte, à 0 € et sans carte bancaire, permet d'essayer toutes les fonctionnalités en quantité limitée chaque mois. Pour un accès illimité, l'offre Élève coûte 69 € par an et l'offre Famille, jusqu'à 4 enfants, 99 € par an. Pour les écoles, le tarif est sur devis, après un pilote gratuit de 3 mois sur 3 classes.",
+  "en": "The Discovery plan, at €0 and with no bank card, lets you try every feature in limited amounts each month. For unlimited access, the Student plan costs €69 a year and the Family plan, for up to 4 children, €99 a year. For schools, the price is on quote, after a free 3-month pilot on 3 classes.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s4.2": {
+  "fr": "<a href=\"/tarifs\">Voir les tarifs</a>",
+  "en": "<a href=\"/tarifs\">See pricing</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s4.h": {
+  "fr": "Combien coûte Galac6 ?",
+  "en": "How much does Galac6 cost?",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.1": {
+  "fr": "Galac6 fait-il les devoirs à la place de l'élève ?",
+  "en": "Does Galac6 do the homework for the pupil?",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.2": {
+  "fr": "Non. Il pose des questions et donne des indices, pour que l'élève trouve la réponse lui-même.",
+  "en": "No. It asks questions and gives hints, so that the pupil finds the answer themselves.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.3": {
+  "fr": "Quelle différence avec ChatGPT ?",
+  "en": "How is it different from ChatGPT?",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.4": {
+  "fr": "ChatGPT est une IA généraliste. Galac6 est conçu pour l'école : il suit le programme français, part du cours du professeur et montre ce qui est acquis et ce qui reste à travailler. <a href=\"/alternative-chatgpt-devoirs\">Lire la comparaison</a>",
+  "en": "ChatGPT is a general-purpose AI. Galac6 is designed for school: it follows the French curriculum, starts from the teacher's lesson and shows what has been mastered and what still needs work. <a href=\"/alternative-chatgpt-devoirs\">Read the comparison</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.5": {
+  "fr": "Où sont les données des élèves ?",
+  "en": "Where is pupils' data stored?",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.6": {
+  "fr": "Elles sont hébergées en France, et l'IA est traitée en Europe. Elles ne sont jamais revendues. Avant 15 ans, l'accord d'un parent est obligatoire. <a href=\"/donnees-eleves\">Tout savoir sur les données</a>",
+  "en": "It is hosted in France, and the AI is processed in Europe. It is never sold. Under 15, a parent's consent is required. <a href=\"/donnees-eleves\">All about pupils' data</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.7": {
+  "fr": "Quelles matières sont couvertes ?",
+  "en": "Which subjects are covered?",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.8": {
+  "fr": "Le français, les maths, l'histoire-géographie, les sciences, l'anglais et d'autres encore, du CP à la Terminale.",
+  "en": "French, maths, history-geography, sciences, English and more, from CP to Terminale.",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.9": {
+  "fr": "<a href=\"/questions\">Toutes les questions</a>",
+  "en": "<a href=\"/questions\">All the questions</a>",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.s5.h": {
+  "fr": "Questions fréquentes",
+  "en": "Frequently asked questions",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t1": {
+  "fr": "Galac6 (galac6.io), le tuteur IA du CP à la Terminale",
+  "en": "Galac6 (galac6.io), the AI tutor from CP to Terminale",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t10": {
+  "fr": "Corriger des copies avec l'IA",
+  "en": "Marking papers with AI",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t2": {
+  "fr": "Je réussis mes contrôles",
+  "en": "I ace my class tests",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t3": {
+  "fr": "Parent",
+  "en": "Parent",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t4": {
+  "fr": "Je vois ses progrès",
+  "en": "I see their progress",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t5": {
+  "fr": "Je reprends la main sur ma pédagogie",
+  "en": "I take back control of my teaching",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t6": {
+  "fr": "La vidéo, 1 min 35",
+  "en": "The video, 1 min 35",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.home.t9": {
+  "fr": "Oral du brevet",
+  "en": "Brevet oral",
+  "pages": [
+   "index"
+  ]
+ },
+ "v3.sch.a57": {
+  "fr": "Vidéo de démonstration de Galac6",
+  "en": "Galac6 demo video",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.h1": {
+  "fr": "Réappropriez‑vous votre <span class=\"grad\">pédagogie.</span>",
+  "en": "Take back ownership of your <span class=\"grad\">teaching.</span>",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.h18": {
+  "fr": "Sources (en anglais) : <a href=\"https://doi.org/10.3102/0013189X013006004\" rel=\"noopener\" target=\"_blank\">Bloom, 1984</a> · <a href=\"https://doi.org/10.1038/s41598-025-97652-6\" rel=\"noopener\" target=\"_blank\">Kestin et al., 2025</a> · <a href=\"https://doi.org/10.1111/j.1467-9280.2006.01693.x\" rel=\"noopener\" target=\"_blank\">Roediger et Karpicke, 2006</a> · <a href=\"https://doi.org/10.1080/0969595980050102\" rel=\"noopener\" target=\"_blank\">Black et Wiliam, 1998</a>",
+  "en": "Sources: <a href=\"https://doi.org/10.3102/0013189X013006004\" rel=\"noopener\" target=\"_blank\">Bloom, 1984</a> · <a href=\"https://doi.org/10.1038/s41598-025-97652-6\" rel=\"noopener\" target=\"_blank\">Kestin et al., 2025</a> · <a href=\"https://doi.org/10.1111/j.1467-9280.2006.01693.x\" rel=\"noopener\" target=\"_blank\">Roediger and Karpicke, 2006</a> · <a href=\"https://doi.org/10.1080/0969595980050102\" rel=\"noopener\" target=\"_blank\">Black and Wiliam, 1998</a>",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.h47": {
+  "fr": "<i class=\"fe-k cls\"></i>Moyenne de la classe",
+  "en": "<i class=\"fe-k cls\"></i>Class average",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.h54": {
+  "fr": "<b>Remédiation</b>des exercices sur mesure sur les fractions et le calcul littéral",
+  "en": "<b>Remediation</b>tailored exercises on fractions and algebra",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.h55": {
+  "fr": "<b>Interrogation</b>sur Pythagore, avant le prochain contrôle",
+  "en": "<b>Quiz</b>on Pythagoras, before the next class test",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.h56": {
+  "fr": "<b>Point fort</b>la proportionnalité progresse : à encourager",
+  "en": "<b>Strength</b>proportionality is improving: worth encouraging",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t10": {
+  "fr": "Guidés par un tuteur IA conçu sur des principes pédagogiques, des étudiants ont progressé plus de deux fois plus qu'en cours actif.",
+  "en": "Guided by an AI tutor built on teaching principles, students learned more than twice as much as in active-learning lessons.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t11": {
+  "fr": "Dans Galac6 : un tuteur patient, qui guide par des questions.",
+  "en": "In Galac6: a patient tutor that guides with questions.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t12": {
+  "fr": "Roediger et Karpicke, 2006",
+  "en": "Roediger and Karpicke, 2006",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t13": {
+  "fr": "Se tester sur une leçon la fait mieux retenir, sur la durée, que la relire.",
+  "en": "Testing yourself on a lesson helps you remember it longer than rereading it.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t14": {
+  "fr": "Dans Galac6 : l'élève est interrogé sur sa leçon, puis s'entraîne.",
+  "en": "In Galac6: pupils are quizzed on their lesson, then practise.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t15": {
+  "fr": "Black et Wiliam, 1998",
+  "en": "Black and Wiliam, 1998",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t16": {
+  "fr": "Savoir où en est chaque élève, et ajuster son enseignement en conséquence, fait nettement progresser la classe.",
+  "en": "Knowing where each pupil stands, and adjusting your teaching accordingly, clearly raises the whole class.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t17": {
+  "fr": "Dans Galac6 : vous voyez chaque élève, notion par notion.",
+  "en": "In Galac6: you see each pupil, topic by topic.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t19": {
+  "fr": "Dans votre classe",
+  "en": "In your classroom",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t2": {
+  "fr": "Votre cours, votre pédagogie, une vision innovante de la classe et un tuteur IA pour que vos élèves réussissent vos contrôles.",
+  "en": "Your lessons, your teaching, an innovative view of your class and an AI tutor so your pupils succeed in your tests.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t20": {
+  "fr": "Ce que Galac6 vous apporte",
+  "en": "What Galac6 gives you",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t21": {
+  "fr": "Un assistant IA pour votre cours",
+  "en": "An AI assistant for your lessons",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t22": {
+  "fr": "Il l’améliore et vous fait des suggestions.",
+  "en": "It improves them and makes suggestions.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t23": {
+  "fr": "Un assistant IA pour vos évaluations",
+  "en": "An AI assistant for your assessments",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t24": {
+  "fr": "Exercices, QCM, quiz, évaluations et contrôles.",
+  "en": "Exercises, multiple-choice questions, quizzes, assessments and class tests.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t25": {
+  "fr": "Un assistant IA pour corriger les copies",
+  "en": "An AI assistant for marking papers",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t26": {
+  "fr": "Il propose la correction, vous validez.",
+  "en": "It suggests the marking, you approve.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t27": {
+  "fr": "Une vision innovante de chaque classe et de chaque élève",
+  "en": "An innovative view of every class and every pupil",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t28": {
+  "fr": "Pour redonner tout son sens à la pédagogie.",
+  "en": "To put meaning back at the heart of teaching.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t29": {
+  "fr": "Différenciation et remédiation",
+  "en": "Differentiation and remediation",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t3": {
+  "fr": "Voir la démonstration",
+  "en": "Watch the demo",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t30": {
+  "fr": "Des exercices sur mesure pour chaque élève.",
+  "en": "Tailored exercises for every pupil.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t31": {
+  "fr": "Données hébergées en France, IA traitée en Europe : nos engagements →",
+  "en": "Data hosted in France, AI processed in Europe: our commitments →",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t32": {
+  "fr": "Un exemple concret",
+  "en": "A real example",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t33": {
+  "fr": "Le résultat : toute la classe, notion par notion",
+  "en": "The result: the whole class, topic by topic",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t34": {
+  "fr": "Chaque élève s'entraîne sur votre cours. Vous voyez d'un coup d'œil ce qui est acquis et ce qu'il faut reprendre en classe.",
+  "en": "Every pupil practises on your lesson. You see at a glance what has been mastered and what needs revisiting in class.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t35": {
+  "fr": "Et chaque élève, en entier",
+  "en": "And every pupil, in full",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t36": {
+  "fr": "Pour chaque élève : ses matières, ses notions et sa progression, pour décider de la suite à lui donner.",
+  "en": "For each pupil: their subjects, their topics and their progress, so you can decide on next steps.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t37": {
+  "fr": "Fiche élève · Tom · 4e B",
+  "en": "Pupil profile · Tom · Year 9 B",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t38": {
+  "fr": "Toutes les matières, notion par notion",
+  "en": "Every subject, topic by topic",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t39": {
+  "fr": "Toutes ses matières",
+  "en": "All their subjects",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t4": {
+  "fr": "Ce que dit la recherche",
+  "en": "What the research says",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t40": {
+  "fr": "Histoire-géo",
+  "en": "History-geography",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t41": {
+  "fr": "Anglais",
+  "en": "English",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t42": {
+  "fr": "SVT",
+  "en": "Biology",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t43": {
+  "fr": "Physique-chimie",
+  "en": "Physics-chemistry",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t44": {
+  "fr": "Ses notions en mathématiques",
+  "en": "Their maths topics",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t45": {
+  "fr": "Les notions de Tom en mathématiques, comparées à la classe",
+  "en": "Tom's maths topics, compared with the class",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t46": {
+  "fr": "Tom (données fictives) est en cours sur les nombres relatifs et la proportionnalité, et doit revoir les fractions, Pythagore, le calcul littéral et les équations. La moyenne de la classe est plus haute sur toutes les notions.",
+  "en": "Tom (fictional data) is in progress on negative numbers and proportionality, and needs to review fractions, Pythagoras, algebra and equations. The class average is higher on every topic.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t48": {
+  "fr": "Sa progression",
+  "en": "Their progress",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t49": {
+  "fr": "Score moyen aux interrogations sur ses leçons, sur 100",
+  "en": "Average score in quizzes on their lessons, out of 100",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t5": {
+  "fr": "Une pédagogie fondée sur les preuves",
+  "en": "Evidence-based teaching",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t50": {
+  "fr": "Progression de Tom sur six semaines",
+  "en": "Tom's progress over six weeks",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t51": {
+  "fr": "Score moyen de Tom aux interrogations sur ses leçons (données fictives) : 32, 35, 41, 44, 50 puis 54 sur 100, de la semaine 1 à la semaine 6.",
+  "en": "Tom's average score in quizzes on his lessons (fictional data): 32, 35, 41, 44, 50 then 54 out of 100, from week 1 to week 6.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t52": {
+  "fr": "+22 points en six semaines",
+  "en": "+22 points in six weeks",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t53": {
+  "fr": "La suite à lui donner",
+  "en": "Next steps for him",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t6": {
+  "fr": "Bloom, 1984",
+  "en": "Bloom, 1984",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t7": {
+  "fr": "Un élève suivi par un tuteur individuel fait mieux que 98 % des élèves d'une classe classique.",
+  "en": "A pupil with a one-to-one tutor outperforms 98% of pupils in a conventional class.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t8": {
+  "fr": "Dans Galac6 : un tuteur IA pour chaque élève, sur votre cours.",
+  "en": "In Galac6: an AI tutor for every pupil, on your lesson.",
+  "pages": [
+   "ecole"
+  ]
+ },
+ "v3.sch.t9": {
+  "fr": "Kestin et al., Harvard, 2025",
+  "en": "Kestin et al., Harvard, 2025",
+  "pages": [
+   "ecole"
   ]
  },
  "vote.a1.h3": {

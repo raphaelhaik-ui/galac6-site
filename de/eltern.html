@@ -354,6 +354,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "Wir möchten die Besuche dieser Website (Google Analytics) und die Ergebnisse unserer Werbung (Google Ads, Meta) messen. Diese Dienste setzen Cookies und werden nur geladen, wenn Sie zustimmen. Sie können Ihre Entscheidung jederzeit über den Link „Cookie-Einstellungen“ unten auf jeder Seite ändern.", "plus": "Mehr erfahren", "refuser": "Alle ablehnen", "perso": "Anpassen", "accepter": "Alle akzeptieren", "titrePerso": "Cookies auswählen", "audienceTitre": "Reichweitenmessung", "audienceTexte": "Google Analytics: zählt die Besuche und die aufgerufenen Seiten, um die Website zu verbessern.", "pubTitre": "Werbung", "pubTexte": "Google Ads und Meta (Facebook, Instagram): messen die Ergebnisse unserer Werbung.", "enregistrer": "Auswahl speichern", "necessaires": "Die Website speichert außerdem Ihre Sprache und diese Auswahl auf Ihrem Gerät (notwendig, ohne Einwilligung).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -431,6 +452,61 @@
 <div><span class="bigico"><svg aria-hidden="true" class="ico"><use href="#i-lock"></use></svg></span><span>Daten in Frankreich gehostet</span></div>
 </div>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>Was Sie in Ihrem Elternbereich sehen</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li>Die Themen, die sitzen, in Arbeit sind oder wiederholt werden müssen, Fach für Fach.</li>
+<li>Woran Ihr Kind gearbeitet hat und seine Fortschritte, Woche für Woche.</li>
+<li>Seine Schwachstellen, damit Sie wissen, wo Sie vor der nächsten Klassenarbeit helfen können.</li>
+</ul>
+<p>Dieser Einblick ist in allen Tarifen enthalten, auch in Entdecken.</p>
+</div>
+</section>
+<section class="tx">
+<h2>Eine Hausaufgabenhilfe, die zum Nachdenken bringt</h2>
+<div class="tx-body">
+<p>Eine allgemeine KI kann die Hausaufgabe anstelle Ihres Kindes schreiben. Galac6 macht das Gegenteil: Es stellt Fragen, gibt einen Hinweis, erklärt den Fehler und lässt das Thema dann noch einmal üben. Es stützt sich auf den Kurs der Lehrkraft, wenn er geteilt wurde, sonst auf ein Foto der Lektion oder auf ein Lernblatt, das am offiziellen französischen Lehrplan ausgerichtet ist.</p>
+<p><a href="/blog/ia-devoirs-enfant-sans-reponses" hreflang="fr">Welche KI für Hausaufgaben, ohne die Antworten zu geben?</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>Von der 1. bis zur 12. Klasse, je nach Alter Ihres Kindes</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>In der Grundschule:</b> Diktate, Kopfrechnen und Lektionen, <a href="/primaire" hreflang="fr">CP bis CM2</a>.</li>
+<li><b>Im Collège:</b> Klassenarbeiten, Hausaufgaben und Brevet, <a href="/soutien-scolaire-college" hreflang="fr">6e bis 3e</a>.</li>
+<li><b>Im Lycée:</b> <a href="/reviser-bac-francais" hreflang="fr">Bac in Französisch</a>, <a href="/reviser-bac-maths" hreflang="fr">Bac in Mathematik</a> und Schwerpunktfächer.</li>
+<li><b>Im Ausland:</b> <a href="/de/franzoesischer-lehrplan">der französische Lehrplan</a>, wo auch immer Sie leben.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>Was kostet das?</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>Entdecken, 0 €:</b> alle Funktionen, jeden Monat in begrenztem Umfang, ohne Kreditkarte.</li>
+<li><b>Schüler, 69 € pro Jahr</b> oder 7,99 € pro Monat: ein Kind, ohne Begrenzung.</li>
+<li><b>Familie, 99 € pro Jahr</b> oder 11,99 € pro Monat: bis zu 4 Kinder, ohne Begrenzung, mit einem Überblick für jedes Kind.</li>
+</ul>
+<p>Die Tarife Schüler und Familie enthalten die offiziellen Brevet- und Bac-Prüfungen. <a href="/de/tarifs">Tarife vergleichen</a></p>
+</div>
+</section>
+<section class="tx">
+<h2>Ihre Fragen</h2>
+<div class="tx-body">
+<h3>Ersetzt Galac6 eine Lehrkraft oder Einzelunterricht?</h3>
+<p>Galac6 ersetzt die Lehrkraft nicht. Es hilft Ihrem Kind, wenn es allein vor seinen Hausaufgaben sitzt, zum Beispiel am Abend. <a href="/cours-particulier-en-ligne" hreflang="fr">Mit Einzelunterricht vergleichen</a></p>
+<h3>Sind die Daten meines Kindes geschützt?</h3>
+<p>Ja. Sie werden in Frankreich gehostet, nie weiterverkauft und nie für Werbung genutzt. Die KI wird in Europa verarbeitet; einige technische Dienste, etwa das Hosting der Website, liegen außerhalb der Europäischen Union. Unter 15 Jahren ist Ihre Zustimmung Pflicht. <a href="/donnees-eleves" hreflang="fr">Die Einzelheiten</a></p>
+<h3>Kann ich jederzeit aufhören?</h3>
+<p>Ja. Der Monatstarif hat keine Mindestlaufzeit. Beim Jahrestarif können Sie die automatische Verlängerung jederzeit abschalten, und Sie erhalten vorher eine Erinnerung.</p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 </main>
 <!-- ═══ FOOTER ═══ -->
 <!-- intl-banner --><!-- /intl-banner -->

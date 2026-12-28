@@ -53,7 +53,7 @@
         "@id": "https://galac6.io/#organization"
       },
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03"
+      "dateModified": "2026-12-28"
     },
     {
       "@type": "BreadcrumbList",
@@ -344,6 +344,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+  <style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -417,6 +438,53 @@
       <a href="/annales-brevet-bac"><span class="bigico"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg></span><span data-i18n="v3.stu.t12">Brevet et bac blancs, à l'écrit et à l'oral</span></a>
     </nav>
   </div>
+  <!-- textes -->
+  <div class="tx-wrap">
+    <section class="tx">
+      <h2 data-i18n="v3.stu.s1.h">Comment Galac6 t'aide à préparer un contrôle</h2>
+      <div class="tx-body">
+        <ul class="tx-list">
+          <li data-i18n-html="v3.stu.s1.1"><b>Tu pars de ton cours.</b> Celui que ton professeur a partagé, ou ta leçon en photo.</li>
+          <li data-i18n-html="v3.stu.s1.2"><b>Tu apprends ta leçon.</b> Galac6 t'interroge, à l'écrit ou à l'oral, et te montre ce qu'il te reste à apprendre.</li>
+          <li data-i18n-html="v3.stu.s1.3"><b>Tu t'entraînes.</b> Des exercices et des quiz à ton niveau, sur tes points faibles.</li>
+          <li data-i18n-html="v3.stu.s1.4"><b>Tu es prêt.</b> Un plan de travail t'accompagne jusqu'au jour du contrôle.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.stu.s2.h">Un tuteur IA qui ne te donne pas la réponse</h2>
+      <div class="tx-body">
+        <p data-i18n="v3.stu.s2.1">Tu bloques sur un exercice ? Prends-le en photo. Galac6 te demande ce que tu cherches et ce que dit l'énoncé, puis te donne un indice. C'est toi qui trouves, et c'est comme ça que tu retiens.</p>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.stu.s3.h">Tout ce que tu peux faire</h2>
+      <div class="tx-body">
+        <ul class="tx-list">
+          <li data-i18n-html="v3.stu.s3.1"><a href="/fiches-revision-ia">Des fiches de révision</a> à partir de ton cours en photo.</li>
+          <li data-i18n-html="v3.stu.s3.2"><a href="/dictee-en-ligne">Des dictées</a> lues à voix haute, avec chaque faute expliquée.</li>
+          <li data-i18n-html="v3.stu.s3.3"><a href="/calcul-mental-en-ligne">Du calcul mental</a>, à l'écrit ou à la voix.</li>
+          <li data-i18n-html="v3.stu.s3.4"><a href="/reviser-maths">Des exercices de maths</a>, du CP à la Terminale.</li>
+          <li data-i18n-html="v3.stu.s3.5"><a href="/reviser-brevet">Des brevets blancs</a> et <a href="/oral-du-brevet">l'oral du brevet</a>, notés sur 20.</li>
+          <li data-i18n-html="v3.stu.s3.6"><a href="/reviser-bac-francais">Le bac de français</a> et <a href="/reviser-bac-maths">le bac de maths</a>, sur des sujets officiels.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.stu.s4.h">Tes questions</h2>
+      <div class="tx-body">
+        <h3 data-i18n="v3.stu.s4.1">Est-ce que c'est de la triche ?</h3>
+        <p data-i18n-html="v3.stu.s4.2">Non. Galac6 ne fait pas tes devoirs, il t'aide à les faire toi-même. <a href="/blog/ia-devoirs-sans-tricher">Utiliser l'IA sans tricher</a></p>
+        <h3 data-i18n="v3.stu.s4.3">Combien de temps par jour ?</h3>
+        <p data-i18n="v3.stu.s4.4">15 à 30 minutes suffisent. Mieux vaut quelques séances courtes dans la semaine qu'une longue la veille du contrôle.</p>
+        <h3 data-i18n="v3.stu.s4.5">C'est pour quelles classes ?</h3>
+        <p data-i18n-html="v3.stu.s4.6">Du CP à la Terminale, sur le programme français : <a href="/primaire">primaire</a>, <a href="/soutien-scolaire-college">collège</a> et lycée.</p>
+        <h3 data-i18n="v3.stu.s4.7">Combien ça coûte ?</h3>
+        <p data-i18n-html="v3.stu.s4.8">Tu peux essayer avec l'offre Découverte, à 0 € et limitée chaque mois. L'offre Élève, illimitée, coûte 69 € par an. <a href="/tarifs">Voir les tarifs</a></p>
+      </div>
+    </section>
+  </div>
+  <!-- /textes -->
   </main>
 
 

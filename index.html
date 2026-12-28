@@ -261,7 +261,7 @@
       "publisher": {
         "@id": "https://galac6.io/#organization"
       },
-      "dateModified": "2026-12-03"
+      "dateModified": "2026-12-28"
     }
   ]
 }
@@ -498,6 +498,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+  <style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -546,6 +567,63 @@
     </div>
     <button type="button" class="video-link" id="video-open"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></span><span data-i18n="v3.home.t6">La vidéo, 1 min 35</span></button>
   </div>
+  <!-- textes -->
+  <div class="tx-wrap">
+    <section class="tx">
+      <h2 data-i18n="v3.home.s1.h">Un tuteur IA qui part du cours du professeur</h2>
+      <div class="tx-body">
+        <p data-i18n="v3.home.s1.1">Galac6 est un tuteur IA français pour les élèves du CP à la Terminale, construit sur le programme de l'Éducation nationale. Le professeur partage son cours dans Galac6. À la maison, l'élève apprend sa leçon, fait ses devoirs et prépare ses contrôles sur ce même cours.</p>
+        <p data-i18n="v3.home.s1.2">Pas de cours partagé ? L'élève prend sa leçon en photo, ou utilise une fiche Galac6 alignée sur le programme officiel.</p>
+        <p data-i18n-html="v3.home.s1.3"><a href="/methode-pedagogique">Voir la méthode pédagogique</a></p>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.home.s2.h">De la leçon au contrôle</h2>
+      <div class="tx-body">
+        <ul class="tx-list">
+          <li data-i18n-html="v3.home.s2.1"><b>Apprendre sa leçon.</b> Une <a href="/fiches-revision-ia">fiche de révision</a>, puis Galac6 interroge l'élève et lui montre ce qu'il doit encore apprendre.</li>
+          <li data-i18n-html="v3.home.s2.2"><b>Faire ses devoirs.</b> L'<a href="/soutien-scolaire-ia">aide aux devoirs</a> guide par des questions, sans jamais donner la réponse.</li>
+          <li data-i18n-html="v3.home.s2.3"><b>S'entraîner chaque jour.</b> Plus de 2 000 <a href="/dictee-en-ligne">dictées</a> lues et corrigées, et du <a href="/calcul-mental-en-ligne">calcul mental</a>.</li>
+          <li data-i18n-html="v3.home.s2.4"><b>Préparer un examen.</b> Plus de 400 sujets officiels, dont plus de 200 <a href="/annales-brevet-bac">annales du brevet et du bac</a>, et des examens blancs corrigés.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.home.s3.h">Pour chaque niveau</h2>
+      <div class="tx-body">
+        <ul class="tx-chips">
+          <li data-i18n-html="v3.home.s3.1"><a href="/primaire">Primaire, du CP au CM2</a></li>
+          <li data-i18n-html="v3.home.s3.2"><a href="/soutien-scolaire-college">Collège, de la 6e à la 3e</a></li>
+          <li data-i18n-html="v3.home.s3.3"><a href="/reviser-brevet">Brevet</a></li>
+          <li data-i18n-html="v3.home.s3.4"><a href="/reviser-bac-francais">Bac de français</a></li>
+          <li data-i18n-html="v3.home.s3.5"><a href="/reviser-bac-maths">Bac de maths</a></li>
+          <li data-i18n-html="v3.home.s3.6"><a href="/familles-francaises-etranger">Familles à l'étranger</a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.home.s4.h">Combien coûte Galac6 ?</h2>
+      <div class="tx-body">
+        <p data-i18n="v3.home.s4.1">L'offre Découverte, à 0 € et sans carte bancaire, permet d'essayer toutes les fonctionnalités en quantité limitée chaque mois. Pour un accès illimité, l'offre Élève coûte 69 € par an et l'offre Famille, jusqu'à 4 enfants, 99 € par an. Pour les écoles, le tarif est sur devis, après un pilote gratuit de 3 mois sur 3 classes.</p>
+        <p data-i18n-html="v3.home.s4.2"><a href="/tarifs">Voir les tarifs</a></p>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.home.s5.h">Questions fréquentes</h2>
+      <div class="tx-body">
+        <h3 data-i18n="v3.home.s5.1">Galac6 fait-il les devoirs à la place de l'élève ?</h3>
+        <p data-i18n="v3.home.s5.2">Non. Il pose des questions et donne des indices, pour que l'élève trouve la réponse lui-même.</p>
+        <h3 data-i18n="v3.home.s5.3">Quelle différence avec ChatGPT ?</h3>
+        <p data-i18n-html="v3.home.s5.4">ChatGPT est une IA généraliste. Galac6 est conçu pour l'école : il suit le programme français, part du cours du professeur et montre ce qui est acquis et ce qui reste à travailler. <a href="/alternative-chatgpt-devoirs">Lire la comparaison</a></p>
+        <h3 data-i18n="v3.home.s5.5">Où sont les données des élèves ?</h3>
+        <p data-i18n-html="v3.home.s5.6">Elles sont hébergées en France, et l'IA est traitée en Europe. Elles ne sont jamais revendues. Avant 15 ans, l'accord d'un parent est obligatoire. <a href="/donnees-eleves">Tout savoir sur les données</a></p>
+        <h3 data-i18n="v3.home.s5.7">Quelles matières sont couvertes ?</h3>
+        <p data-i18n="v3.home.s5.8">Le français, les maths, l'histoire-géographie, les sciences, l'anglais et d'autres encore, du CP à la Terminale.</p>
+        <p data-i18n-html="v3.home.s5.9"><a href="/questions">Toutes les questions</a></p>
+      </div>
+    </section>
+  </div>
+  <!-- /textes -->
   <dialog data-i18n-aria="v3.home.a7" class="video-dialog" id="video-dialog" aria-label="Vidéo de présentation de Galac6">
     <button data-i18n-aria="v3.home.a8" type="button" class="video-close" id="video-close" aria-label="Fermer la vidéo">×</button>
     <div class="video-box" id="video-box"></div>

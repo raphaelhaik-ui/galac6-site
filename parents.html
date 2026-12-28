@@ -53,7 +53,7 @@
         "@id": "https://galac6.io/#organization"
       },
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03"
+      "dateModified": "2026-12-28"
     },
     {
       "@type": "BreadcrumbList",
@@ -344,6 +344,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+  <style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -419,6 +440,61 @@
       <div><span class="bigico"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span><span data-i18n="ecole.side.incl.l2">Données hébergées en France</span></div>
     </div>
   </div>
+  <!-- textes -->
+  <div class="tx-wrap">
+    <section class="tx">
+      <h2 data-i18n="v3.par.s1.h">Ce que vous voyez dans votre espace parent</h2>
+      <div class="tx-body">
+        <ul class="tx-list">
+          <li data-i18n="v3.par.s1.1">Les notions acquises, en cours et à revoir, matière par matière.</li>
+          <li data-i18n="v3.par.s1.2">Ce que votre enfant a travaillé et sa progression, semaine après semaine.</li>
+          <li data-i18n="v3.par.s1.3">Ses points faibles, pour savoir où l'aider avant le prochain contrôle.</li>
+        </ul>
+        <p data-i18n="v3.par.s1.4">Ce suivi est compris dans toutes les offres, même Découverte.</p>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.par.s2.h">Une aide aux devoirs qui fait réfléchir</h2>
+      <div class="tx-body">
+        <p data-i18n="v3.par.s2.1">Une IA généraliste peut écrire le devoir à la place de votre enfant. Galac6 fait l'inverse : il pose des questions, donne un indice, explique l'erreur, puis fait retravailler la notion. Il s'appuie sur le cours du professeur quand il est partagé, sinon sur la leçon en photo ou sur une fiche alignée sur le programme de l'Éducation nationale.</p>
+        <p data-i18n-html="v3.par.s2.2"><a href="/blog/ia-devoirs-enfant-sans-reponses">Quelle IA pour les devoirs, sans donner les réponses ?</a></p>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.par.s3.h">Du CP à la Terminale, selon l'âge de votre enfant</h2>
+      <div class="tx-body">
+        <ul class="tx-list">
+          <li data-i18n-html="v3.par.s3.1"><b>Au primaire :</b> dictées, calcul mental et leçons, <a href="/primaire">du CP au CM2</a>.</li>
+          <li data-i18n-html="v3.par.s3.2"><b>Au collège :</b> contrôles, devoirs et brevet, <a href="/soutien-scolaire-college">de la 6e à la 3e</a>.</li>
+          <li data-i18n-html="v3.par.s3.3"><b>Au lycée :</b> <a href="/reviser-bac-francais">bac de français</a>, <a href="/reviser-bac-maths">bac de maths</a> et spécialités.</li>
+          <li data-i18n-html="v3.par.s3.4"><b>À l'étranger :</b> <a href="/familles-francaises-etranger">le programme français</a>, où que vous viviez.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.par.s4.h">Combien ça coûte ?</h2>
+      <div class="tx-body">
+        <ul class="tx-list">
+          <li data-i18n-html="v3.par.s4.1"><b>Découverte, 0 € :</b> toutes les fonctionnalités, en quantité limitée chaque mois, sans carte bancaire.</li>
+          <li data-i18n-html="v3.par.s4.2"><b>Élève, 69 € par an</b> ou 7,99 € par mois : un enfant, en illimité.</li>
+          <li data-i18n-html="v3.par.s4.3"><b>Famille, 99 € par an</b> ou 11,99 € par mois : jusqu'à 4 enfants, en illimité, avec un suivi pour chacun.</li>
+        </ul>
+        <p data-i18n-html="v3.par.s4.4">Les offres Élève et Famille comprennent les annales officielles du brevet et du bac. <a href="/tarifs">Comparer les offres</a></p>
+      </div>
+    </section>
+    <section class="tx">
+      <h2 data-i18n="v3.par.s5.h">Vos questions</h2>
+      <div class="tx-body">
+        <h3 data-i18n="v3.par.s5.1">Galac6 remplace-t-il un professeur ou un cours particulier ?</h3>
+        <p data-i18n-html="v3.par.s5.2">Il ne remplace pas le professeur. Il aide votre enfant quand il est seul devant ses devoirs, le soir par exemple. <a href="/cours-particulier-en-ligne">Comparer avec un cours particulier</a></p>
+        <h3 data-i18n="v3.par.s5.3">Les données de mon enfant sont-elles protégées ?</h3>
+        <p data-i18n-html="v3.par.s5.4">Oui. Elles sont hébergées en France, jamais revendues et jamais utilisées pour la publicité. L'IA est traitée en Europe ; quelques services techniques, comme l'hébergement du site, sont hors de l'Union européenne. Avant 15 ans, votre accord est obligatoire. <a href="/donnees-eleves">Le détail</a></p>
+        <h3 data-i18n="v3.par.s5.5">Puis-je arrêter quand je veux ?</h3>
+        <p data-i18n="v3.par.s5.6">Oui. Au mois, l'offre est sans engagement. À l'année, vous pouvez désactiver le renouvellement automatique à tout moment, et un rappel vous est envoyé avant.</p>
+      </div>
+    </section>
+  </div>
+  <!-- /textes -->
   </main>
 
 

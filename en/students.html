@@ -354,6 +354,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "We would like to measure visits to this site (Google Analytics) and the results of our ads (Google Ads, Meta). These services set cookies and are only loaded if you agree. You can change your mind at any time with the “Manage cookies” link at the bottom of each page.", "plus": "Learn more", "refuser": "Refuse all", "perso": "Customise", "accepter": "Accept all", "titrePerso": "Choose your cookies", "audienceTitre": "Audience measurement", "audienceTexte": "Google Analytics: counts visits and the pages viewed, to improve the site.", "pubTitre": "Advertising", "pubTexte": "Google Ads and Meta (Facebook, Instagram): measure the results of our ads.", "enregistrer": "Save my choices", "necessaires": "The site also remembers your language and this choice on your device (required, no consent needed).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -429,6 +450,53 @@
 <a href="/en/brevet-bac-past-papers"><span class="bigico"><svg aria-hidden="true" class="ico"><use href="#i-exam"></use></svg></span><span>Mock brevet and bac exams, written and oral</span></a>
 </nav>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>How Galac6 helps you prepare for a class test</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>You start from your own lesson.</b> The one your teacher shared, or a photo of your lesson.</li>
+<li><b>You learn your lesson.</b> Galac6 quizzes you, in writing or out loud, and shows you what you still need to learn.</li>
+<li><b>You practise.</b> Exercises and quizzes at your level, on your weak points.</li>
+<li><b>You're ready.</b> A work plan takes you right up to the day of the test.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>An AI tutor that doesn't give you the answer</h2>
+<div class="tx-body">
+<p>Stuck on an exercise? Take a photo of it. Galac6 asks you what you are looking for and what the question says, then gives you a hint. You are the one who finds the answer, and that is how you remember it.</p>
+</div>
+</section>
+<section class="tx">
+<h2>Everything you can do</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><a href="/en/ai-revision-notes">Revision sheets</a> made from a photo of your lesson.</li>
+<li><a href="/en/french-dictation-online">French dictations</a> read aloud, with every mistake explained.</li>
+<li><a href="/en/mental-math-online">Mental maths</a>, typed or spoken.</li>
+<li><a href="/reviser-maths" hreflang="fr">Maths exercises</a>, from CP to Terminale.</li>
+<li><a href="/en/brevet-revision">Mock brevet papers</a> and <a href="/oral-du-brevet" hreflang="fr">the brevet oral</a>, marked out of 20.</li>
+<li><a href="/reviser-bac-francais" hreflang="fr">The French bac</a> and <a href="/reviser-bac-maths" hreflang="fr">the maths bac</a>, on official papers.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>Your questions</h2>
+<div class="tx-body">
+<h3>Is it cheating?</h3>
+<p>No. Galac6 doesn't do your homework, it helps you do it yourself. <a href="/blog/ia-devoirs-sans-tricher" hreflang="fr">Using AI without cheating</a></p>
+<h3>How much time per day?</h3>
+<p>15 to 30 minutes is enough. A few short sessions during the week work better than one long session the day before the test.</p>
+<h3>Which classes is it for?</h3>
+<p>From CP to Terminale, on the French curriculum: <a href="/primaire" hreflang="fr">primary school</a>, <a href="/soutien-scolaire-college" hreflang="fr">middle school</a> and lycée.</p>
+<h3>How much does it cost?</h3>
+<p>You can try it with the Discovery plan, at €0 and limited each month. The Student plan, unlimited, costs €69 a year. <a href="/en/tarifs">See pricing</a></p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 </main>
 <!-- ═══ FOOTER ═══ -->
 <!-- intl-banner --><div class="g6-intl-banner" dir="ltr" id="g6-intl-banner" lang="en" role="note"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>Galac6 follows the French national curriculum, for French schools and families in France and abroad. Want Galac6 for your country’s curriculum? <a href="/international">Send a request →</a></span></div><script id="g6-banner-js">(function(){var b=document.getElementById('g6-intl-banner');if(!b)return;var r=document.documentElement;function h(){r.style.setProperty('--g6-banner-h',b.offsetHeight+'px');}h();if(window.ResizeObserver)new ResizeObserver(h).observe(b);else window.addEventListener('resize',h);})();</script><!-- /intl-banner -->

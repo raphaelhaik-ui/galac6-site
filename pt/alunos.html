@@ -354,6 +354,27 @@
       .d3 .say { font-size: 1.15rem; } .d3 .go { margin: 0 0 0 auto; flex: none; }
     }
   </style>
+<style>
+    /* Textes sous le haut de page (28/12/2026) */
+    .tx-wrap { max-width: 1100px; margin: 0 auto; padding: 0 2rem 4rem; }
+    .tx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.2rem 3rem; padding: 3rem 0; border-top: 1px solid var(--border); text-align: left; }
+    .tx h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+    .tx h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; margin-top: 1.5rem; }
+    .tx-body > :first-child { margin-top: 0; }
+    .tx-body p, .tx-body li { color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; }
+    .tx-body p { margin-top: .9rem; }
+    .tx-body h3 + p { margin-top: .35rem; }
+    .tx-body b { color: var(--text); font-weight: 700; }
+    .tx-body a { color: var(--primary-light); text-decoration: underline; text-underline-offset: 3px; }
+    .tx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+    .tx-list li { padding-left: 1.4rem; position: relative; }
+    .tx-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary-light); }
+    .tx-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .tx-chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+    .tx-chips a:hover { border-color: var(--primary); }
+    .tx-body a[hreflang="fr"]::after { content: "\00a0(FR)"; font-size: .8em; opacity: .8; }
+    @media (max-width: 760px) { .tx-wrap { padding: 0 1rem 2.5rem; } .tx { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; } }
+  </style>
 <script>window.G6_COOKIE_TXT = {"texte": "Gostaríamos de medir as visitas a este site (Google Analytics) e os resultados dos nossos anúncios (Google Ads, Meta). Estes serviços instalam cookies e só são carregados com o seu consentimento. Pode mudar de opinião a qualquer momento com a ligação «Gerir os cookies» no rodapé de cada página.", "plus": "Saber mais", "refuser": "Recusar tudo", "perso": "Personalizar", "accepter": "Aceitar tudo", "titrePerso": "Escolha os seus cookies", "audienceTitre": "Medição de audiência", "audienceTexte": "Google Analytics: conta as visitas e as páginas vistas, para melhorar o site.", "pubTitre": "Publicidade", "pubTexte": "Google Ads e Meta (Facebook, Instagram): medem os resultados dos nossos anúncios.", "enregistrer": "Guardar as minhas escolhas", "necessaires": "O site também guarda o seu idioma e esta escolha no seu dispositivo (indispensável, sem necessidade de consentimento).", "lien": "/mentions-legales#cookies-en"};</script>
 <style id="g6-lang-css">
     /* Bandeau d'information des pages es/it/de/pt/nl, sous le menu (généré par scripts/build-langs.py) */
@@ -429,6 +450,53 @@
 <a href="/annales-brevet-bac" hreflang="fr"><span class="bigico"><svg aria-hidden="true" class="ico"><use href="#i-exam"></use></svg></span><span>Simulações do brevet e do bac, escritas e orais</span></a>
 </nav>
 </div>
+<!-- textes -->
+<div class="tx-wrap">
+<section class="tx">
+<h2>Como o Galac6 te ajuda a preparar um teste</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><b>Partes da tua matéria.</b> A que o teu professor partilhou, ou uma foto da tua lição.</li>
+<li><b>Estudas a lição.</b> O Galac6 faz-te perguntas, por escrito ou em voz alta, e mostra-te o que ainda te falta aprender.</li>
+<li><b>Treinas.</b> Exercícios e quizzes ao teu nível, sobre os teus pontos fracos.</li>
+<li><b>Estás pronto.</b> Um plano de trabalho acompanha-te até ao dia do teste.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>Um tutor de IA que não te dá a resposta</h2>
+<div class="tx-body">
+<p>Estás bloqueado num exercício? Tira-lhe uma foto. O Galac6 pergunta-te o que procuras e o que diz o enunciado e, depois, dá-te uma pista. És tu que encontras a resposta, e é assim que a memorizas.</p>
+</div>
+</section>
+<section class="tx">
+<h2>Tudo o que podes fazer</h2>
+<div class="tx-body">
+<ul class="tx-list">
+<li><a href="/fiches-revision-ia" hreflang="fr">Fichas de revisão</a> a partir de uma foto da tua matéria.</li>
+<li><a href="/dictee-en-ligne" hreflang="fr">Ditados em francês</a> lidos em voz alta, com cada erro explicado.</li>
+<li><a href="/calcul-mental-en-ligne" hreflang="fr">Cálculo mental</a>, por escrito ou por voz.</li>
+<li><a href="/reviser-maths" hreflang="fr">Exercícios de matemática</a>, do CP à Terminale.</li>
+<li><a href="/reviser-brevet" hreflang="fr">Simulações do brevet</a> e <a href="/oral-du-brevet" hreflang="fr">a prova oral do brevet</a>, com nota de 0 a 20.</li>
+<li><a href="/reviser-bac-francais" hreflang="fr">O bac de francês</a> e <a href="/reviser-bac-maths" hreflang="fr">o bac de matemática</a>, com exames oficiais.</li>
+</ul>
+</div>
+</section>
+<section class="tx">
+<h2>As tuas perguntas</h2>
+<div class="tx-body">
+<h3>Isto é fazer batota?</h3>
+<p>Não. O Galac6 não faz os teus trabalhos de casa, ajuda-te a fazê-los tu mesmo. <a href="/blog/ia-devoirs-sans-tricher" hreflang="fr">Usar a IA sem fazer batota</a></p>
+<h3>Quanto tempo por dia?</h3>
+<p>Bastam 15 a 30 minutos. Mais valem algumas sessões curtas durante a semana do que uma longa na véspera do teste.</p>
+<h3>É para que anos?</h3>
+<p>Do CP à Terminale, segundo o currículo francês: <a href="/primaire" hreflang="fr">primário</a>, <a href="/soutien-scolaire-college" hreflang="fr">collège</a> e liceu.</p>
+<h3>Quanto custa?</h3>
+<p>Podes experimentar com o plano Descoberta, a 0 € e limitado todos os meses. O plano Aluno, sem limites, custa 69 € por ano. <a href="/pt/tarifs">Ver os preços</a></p>
+</div>
+</section>
+</div>
+<!-- /textes -->
 </main>
 <!-- ═══ FOOTER ═══ -->
 <!-- intl-banner --><!-- /intl-banner -->
