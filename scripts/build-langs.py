@@ -158,15 +158,15 @@ ORG_DESC = {
     'nl': "Galac6 (galac6.io) zet de didactiek van de leerkracht thuis voort. De leerling maakt zijn huiswerk, leert zijn les en bereidt zijn toetsen voor op basis van de cursus van zijn leerkracht: een AI overhoort hem over de les en een pedagogische chat begeleidt hem zonder hem ooit het antwoord te geven. Galac6 helpt ook de leerkracht voorbereiden en verbeteren, en geeft hem tijd terug voor remediëring en differentiatie. Elke leerling kan ook dictees oefenen, met meer dan 2.000 teksten, hoofdrekenen trainen en oude examens van het brevet en het bac maken. Van CP tot Terminale, volgens het Franse curriculum. Gegevens gehost in Frankrijk, AI verwerkt in Europa.",
 }
 # Slogan officiel, toujours avec son point (03/11/2026)
-SLOGAN = "L'IA au service de la pédagogie."
+SLOGAN = "La pédagogie change de dimension."
 PERSON_ID = SITE + '/about#raphael-haik'
 JOB_TITLE = {'fr': 'Fondateur de Galac6', 'en': 'Founder of Galac6', 'es': 'Fundador de Galac6', 'it': 'Fondatore di Galac6',
              'de': 'Gründer von Galac6', 'pt': 'Fundador do Galac6', 'nl': 'Oprichter van Galac6'}
 # Texte alternatif de l'image de partage (og:image:alt), par langue (03/11/2026)
-OG_ALT = {'fr': "Galac6, l'IA au service de la pédagogie.", 'en': 'Galac6, AI in the service of teaching.',
-          'es': 'Galac6, la IA al servicio de la pedagogía.', 'it': "Galac6, l'IA al servizio della pedagogia.",
-          'de': 'Galac6, KI im Dienst der Pädagogik.', 'pt': 'Galac6, a IA ao serviço da pedagogia.',
-          'nl': 'Galac6, AI in dienst van de pedagogiek.', 'he': 'Galac6'}
+OG_ALT = {'fr': "Galac6. La pédagogie change de dimension.", 'en': 'Galac6. Teaching enters a new dimension.',
+          'es': 'Galac6. La pedagogía cambia de dimensión.', 'it': 'Galac6. La didattica cambia dimensione.',
+          'de': 'Galac6. Unterricht in einer neuen Dimension.', 'pt': 'Galac6. A pedagogia muda de dimensão.',
+          'nl': 'Galac6. Lesgeven krijgt een nieuwe dimensie.', 'he': 'Galac6'}
 EMOJI = re.compile('[\U0001F000-\U0001FAFF☀-➿⭐️\U0001F1E6-\U0001F1FF]\\s?')
 
 GLOBE = ('<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
@@ -1206,7 +1206,9 @@ def ld_core(x):
         t = x.get('@type')
         if set(t if isinstance(t, list) else [t]) & SHARED_LD:
             return {'@id': x.get('@id')}
-        return {k: ld_core(v) for k, v in x.items() if not k.startswith('date')}
+        # légende du logo (slogan) : commune à tout le site, pas un contenu de la page
+        return {k: ld_core(v) for k, v in x.items() if not k.startswith('date')
+                and not (k == 'caption' and str(v).startswith('Galac6'))}
     if isinstance(x, list):
         return [ld_core(v) for v in x]
     return x

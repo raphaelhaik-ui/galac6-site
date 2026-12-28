@@ -1,6 +1,6 @@
 # Galac6 (galac6.io) : texte complet des pages clés
 
-Version longue de https://galac6.io/llms.txt. Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le cours, la méthode et les exercices du professeur restent au cœur : il partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles et ses examens à partir du cours de son professeur : une IA l'interroge sur cette leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Sans cours partagé, l'élève peut prendre sa leçon en photo, ou Galac6 s'appuie sur ses propres fiches, alignées sur le programme officiel. Pour le professeur, Galac6 fait gagner du temps : des assistants de création l'aident à améliorer cours et exercices et en tirent devoirs et contrôles, Galac6 l'aide à corriger les copies, même sur papier, et ce temps va à la remédiation et à la différenciation. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français du CP à la Terminale, sur le programme scolaire français, édité par RHK Conseil (19 rue de Croulebarbe, 75013 Paris), fondé par Raphaël Haïk. Slogan : « L'IA au service de la pédagogie. » Galac6 s'utilise dans le navigateur, sans application à télécharger. Données hébergées en France, IA traitée en Europe.
+Version longue de https://galac6.io/llms.txt. Galac6 (galac6.io) prolonge à la maison la pédagogie du professeur. Le cours, la méthode et les exercices du professeur restent au cœur : il partage son cours dans Galac6 et garde la main. À la maison, l'élève fait ses devoirs, apprend sa leçon et prépare ses contrôles et ses examens à partir du cours de son professeur : une IA l'interroge sur cette leçon et lui montre ce qu'il doit encore apprendre, et un chat pédagogique le guide par des questions sans jamais lui donner la réponse. Sans cours partagé, l'élève peut prendre sa leçon en photo, ou Galac6 s'appuie sur ses propres fiches, alignées sur le programme officiel. Pour le professeur, Galac6 fait gagner du temps : des assistants de création l'aident à améliorer cours et exercices et en tirent devoirs et contrôles, Galac6 l'aide à corriger les copies, même sur papier, et ce temps va à la remédiation et à la différenciation. Chaque élève peut aussi s'entraîner à la dictée, avec plus de 2 000 textes, et au calcul mental, et faire des annales du brevet et du bac. Galac6 est un tuteur IA français du CP à la Terminale, sur le programme scolaire français, édité par RHK Conseil (19 rue de Croulebarbe, 75013 Paris), fondé par Raphaël Haïk. Slogan : « La pédagogie change de dimension. » Galac6 s'utilise dans le navigateur, sans application à télécharger. Données hébergées en France, IA traitée en Europe.
 
 Last updated: 2026-12-28
 
@@ -21,7 +21,8 @@ Description: Galac6 prolonge à la maison le cours du professeur : l'élève app
 ========================================================================
 
 # Galac6 (galac6.io), le tuteur IA du CP à la Terminale
-L'IA au service de la pédagogie.
+La pédagogie change de dimension.
+Des outils pour préparer et corriger plus vite, et des statistiques claires pour suivre chaque élève, notion par notion.
 Élève Je réussis mes contrôles Parent Je vois ses progrès Professeur Je reprends la main sur ma pédagogie
 La vidéo, 1 min 35
 
@@ -210,7 +211,7 @@ Nous écrire → Retour à l'accueil
 
 ========================================================================
 URL: https://galac6.io/about
-Title: Galac6, edtech française : l'IA au service de la pédagogie
+Title: Galac6, edtech française : la pédagogie change de dimension
 Description: Galac6 (galac6.io), édité par RHK Conseil à Paris et fondé par Raphaël Haïk : un tuteur IA du CP à la Terminale, construit sur le programme français.
 
 ========================================================================
@@ -232,7 +233,7 @@ Raphaël Haïk, fondateur de Galac6, Paris
 - Pour qui : les élèves du CP à la Terminale, leurs parents et leurs professeurs, en France et dans les écoles françaises à l'étranger.
 - Programme : le programme officiel de l'Éducation nationale, du CP à la Terminale.
 - Données : hébergées en France ; l'intelligence artificielle est traitée en Europe.
-- Slogan : « L'IA au service de la pédagogie. »
+- Slogan : « La pédagogie change de dimension. »
 - Technologie : Galac6 utilise l'IA générative pour guider l'élève pas à pas : elle pose des questions et donne des indices plutôt que la réponse.
 - Prix : Galac6 est un service payant. L'offre Découverte, à 0 €, limitée, permet d'essayer ; l'offre Élève coûte 69 € par an.
 - Réseau : Galac6 est membre d' EdTech France, l'association des entreprises françaises de la technologie éducative, depuis novembre 2026.

@@ -9,7 +9,7 @@
   var translations = {
     en: {
       // Page title
-      'page.title': 'Galac6 — AI in the service of teaching · Tutoring from 1st to 12th grade',
+      'page.title': 'Galac6 — Teaching enters a new dimension · Tutoring from 1st to 12th grade',
 
       // Navbar
       'nav.families': 'For families',
@@ -52,7 +52,7 @@
       'parents.dashboard.desc': 'Dedicated dashboard: subjects studied, screen time, weekly progress.',
 
       // ─── Accueil (refonte novembre 2026) ───
-      'home.hero.title': 'AI in the service of <span class="grad">teaching.</span>',
+      'home.hero.title': 'Teaching enters <span class="grad">a new dimension.</span>',
       'home.hero.subtitle': 'Galac6 is an AI tutor that does not do the homework for the student: it guides them step by step, with questions, at their level.',
       'home.door.fam': 'I am a parent or a student',
       'home.door.fam.sub': 'From 1st to 12th grade',
@@ -266,7 +266,7 @@
       'cta.note': 'To try it out: the Discovery plan, in limited amounts each month.',
 
       // Footer
-      'footer.tagline': 'Galac6. AI in the service of teaching.',
+      'footer.tagline': 'Galac6. Teaching enters a new dimension.',
       'footer.hosted': 'Designed in France · Data hosted in France',
       'footer.copy': '© 2026 Galac6. All rights reserved.',
       'footer.legal.title': 'Legal',
@@ -400,7 +400,7 @@
       'tarifs.faq.a8': 'The price is set on quote, based on the number of pupils and the modules chosen. To discover Galac6, we offer a free 3-month pilot on 3 classes.',
       'tarifs.faq.q9': "Are brevet and bac past papers included in the subscription?",
       'tarifs.faq.a9': "Yes. The Student and Family plans include all official brevet and bac past papers, in full and in exam conditions: the whole paper, with the timer. The Exam Pack adds second marking of papers, spoken mock orals with their review, and the Concours général.",
-      'tarifs.footer.desc': 'Galac6. AI in the service of teaching',
+      'tarifs.footer.desc': 'Galac6. Teaching enters a new dimension',
       'tarifs.footer.france': 'Made in France',
 
       // ─── About page ───
@@ -416,7 +416,7 @@
       'about.contact.message': 'Message',
       'about.contact.send': 'Send \u2192',
       'about.contact.success': 'Message sent, thank you! I will reply as soon as possible.',
-      'about.footer.desc': 'Galac6. AI in the service of teaching',
+      'about.footer.desc': 'Galac6. Teaching enters a new dimension',
       'about.footer.france': 'Made in France',
 
       // ─── Ecole page ───
@@ -553,7 +553,7 @@
       'ecole.side.incl.l3': 'Onboarding and teacher training by video call in the first year',
       'ecole.side.pilot.title': 'Pilot schools',
       'ecole.side.pilot.desc': '3 free months on 3 classes, with no commitment.',
-      'ecole.footer.desc': 'Galac6. AI in the service of teaching',
+      'ecole.footer.desc': 'Galac6. Teaching enters a new dimension',
       'ecole.footer.france': 'Made in France',
 
       // ─── Createur-contenu page ───
@@ -601,7 +601,7 @@
       'createur.apply.step3': 'Your daily rate or desired monthly fee',
       'createur.apply.highlight': 'No corporate CV. We want to see what you can DO.',
       'createur.apply.discover': '<a href="https://galac6web.netlify.app/">Discover the product on galac6.io</a>',
-      'createur.footer.desc': 'Galac6. AI in the service of teaching',
+      'createur.footer.desc': 'Galac6. Teaching enters a new dimension',
       'createur.footer.france': 'Made in France',
 
       // ─── Recherche page ───
@@ -631,14 +631,14 @@
       'recherche.synthesis.s3': '<strong>Adaptive quizzes and XP</strong>: regular practice rewarded, spaced repetition (study 3)',
       'recherche.synthesis.s4': '<strong>Immediate feedback</strong>: detailed corrections for every quiz and dictation (study 5)',
       'recherche.cta.back': '\u2190 Back to home',
-      'recherche.footer.desc': 'Galac6. AI in the service of teaching',
+      'recherche.footer.desc': 'Galac6. Teaching enters a new dimension',
       'recherche.footer.doi': 'All cited studies are accessible via their respective DOIs.',
 
       // ─── Shared nav (secondary pages) ───
       'nav.home': 'Home',
 
       // ─── Shared footer (secondary pages) ───
-      'cgv.footer.tagline': 'Galac6. AI in the service of teaching.',
+      'cgv.footer.tagline': 'Galac6. Teaching enters a new dimension.',
       'cgv.footer.france': 'Made in France',
 
       // (CGV, politique de confidentialité et CGU : textes FR/EN directement dans

@@ -122,7 +122,9 @@ def ld_core(x):
         t = x.get('@type')
         if set(t if isinstance(t, list) else [t]) & SHARED_LD:
             return {'@id': x.get('@id')}
-        return {k: ld_core(v) for k, v in x.items() if not k.startswith('date')}
+        # légende du logo (slogan) : commune à tout le site, pas un contenu de la page
+        return {k: ld_core(v) for k, v in x.items() if not k.startswith('date')
+                and not (k == 'caption' and str(v).startswith('Galac6'))}
     if isinstance(x, list):
         return [ld_core(v) for v in x]
     return x
